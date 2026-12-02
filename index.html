@@ -182,6 +182,9 @@ header.top .wrap{justify-content:space-between}
 .thanks h3{font-family:var(--display);font-weight:800;font-size:24px;margin:0}
 .thanks p{margin:0;color:var(--muted);max-width:34ch}
 .thanks .acts{width:100%}
+.badge.out{background:var(--muted);color:var(--surface)}
+.row.agot .ic,.row.agot .t{opacity:.55}
+.ask{font:700 13px var(--body);color:var(--brand);text-decoration:underline;white-space:nowrap}
 /* calculadora */
 .rc{display:flex;gap:6px;flex-wrap:wrap}
 .qtyrow{display:flex;align-items:center;gap:12px;justify-content:space-between;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px}
@@ -382,6 +385,9 @@ const CONFIG = {
   linkMercadoPago: "",
   aliasMP: "",
   actualizado: "19/11/2026",
+  /* Planilla del catálogo (Google Sheets → Archivo → Compartir → Publicar en la web → CSV).
+     Si está cargada, los productos, precios, rubros y el stock salen de ahí. Si está vacía, se usa la lista de abajo. */
+  planilla: "",
   registro: "https://script.google.com/macros/s/AKfycbzhNaj96dDFzlVwScGSZ8RBC7MgL_RTIMDJtGrBNcMG58lUCK3hhNL4p1Ov3u5DUquICw/exec"   // dirección del script de Google que guarda cada pedido en la planilla
 };
 /* ============================= */
@@ -818,6 +824,7 @@ const icon = i => PHOTOS[i.id] ? `<img src="${PHOTOS[i.id]}" alt="" loading="laz
 const $ = s => document.querySelector(s);
 const fmt = n => "$ " + Math.round(n).toLocaleString("es-AR");
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const TODOS = DATA.items.slice();   /* todos los artículos cargados en la app, también los ocultos */
 DATA.items = DATA.items.filter(i=>!AJUSTES.ocultar.includes(i.id));
 const byId = Object.fromEntries(DATA.items.map(i=>[i.id,i]));
 /* Cambios de Gonzalo (20/11): nombres, precios, rubro y presentaciones.
@@ -829,14 +836,79 @@ DATA.items.forEach(i=>i.k = norm(i.n+" "+i.c));
 const esc = s => String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const store = { get(k,d){ try{ const v=localStorage.getItem(k); return v?JSON.parse(v):d; }catch(e){ return d; } }, set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} } };
 
+/* ===== Catálogo desde la planilla de Google =====
+   Columnas (el orden no importa): Código · Producto · Precio · Rubro · Sin stock · Kilos del bulto · Se fracciona
+   - Producto y Precio son obligatorios. Los productos que no están en la planilla no se muestran.
+   - Código: el de la app (así conserva foto y fraccionado). Para un producto nuevo se puede dejar vacío.
+   - Sin stock: "sí" o "x" → se ve en el catálogo pero no se puede pedir.
+   - Kilos del bulto / Se fracciona ("sí"/"no"): opcionales; vacíos = como estaba. */
+const PLAN_KEY = "im-planilla";
+const BASE = Object.fromEntries(TODOS.map(i=>[i.id,{...i}]));
+function parseCSV(t){
+  const rows=[]; let row=[], f="", q=false;
+  for(let i=0;i<t.length;i++){ const c=t[i];
+    if(q){ if(c==='"'){ if(t[i+1]==='"'){ f+='"'; i++; } else q=false; } else f+=c; }
+    else if(c==='"') q=true;
+    else if(c===','){ row.push(f); f=""; }
+    else if(c==='\n'||c==='\r'){ if(c==='\r'&&t[i+1]==='\n') i++; row.push(f); rows.push(row); row=[]; f=""; }
+    else f+=c; }
+  if(f||row.length){ row.push(f); rows.push(row); }
+  return rows;
+}
+/* números escritos a la argentina: "$ 13.500", "13500", "13.500,00", "2,5" */
+const numAR = s => { s=String(s||"").replace(/[^\d.,]/g,""); if(!s) return NaN; return parseFloat(s.includes(",") ? s.replace(/\./g,"").replace(",",".") : (/\.\d{3}$/.test(s) ? s.replace(/\./g,"") : s)); };
+const siNo = s => { s=norm(String(s||"").trim()); return !s ? null : /^(si|s|x|1|true|verdadero)$/.test(s) ? true : /^(no|n|0|false|falso)$/.test(s) ? false : null; };
+function leerPlanilla(txt){
+  const rows=parseCSV(txt||"").filter(r=>r.some(c=>c.trim()));
+  if(rows.length<2) return null;
+  const h=rows[0].map(c=>norm(c.trim()));
+  const col=(...ns)=>h.findIndex(x=>ns.some(n=>x.startsWith(n)));
+  const C={id:col("codigo","id"), n:col("producto","nombre"), p:col("precio"), c:col("rubro","categoria"), st:col("sin stock","agotado"), w:col("kilos"), fr:col("se fracciona","fracciona")};
+  if(C.n<0||C.p<0) return null;
+  const g=(r,k)=>C[k]>=0 ? String(r[C[k]]||"").trim() : "";
+  const out=[];
+  for(const r of rows.slice(1)){ const n=g(r,"n"), p=Math.round(numAR(g(r,"p"))); if(!n || !(p>0)) continue;
+    out.push({id:g(r,"id"), n, p, c:g(r,"c"), st:g(r,"st"), w:g(r,"w"), fr:g(r,"fr")}); }
+  return out.length>=20 ? out : null;   /* planilla vacía o rota: se sigue usando la lista anterior */
+}
+function aplicarPlanilla(rows){
+  const items=[], vistos=new Set();
+  for(const r of rows){
+    const id = r.id || "S-"+norm(r.n).replace(/[^a-z0-9]+/g,"-").slice(0,48);
+    if(vistos.has(id)) continue; vistos.add(id);
+    const b = BASE[id] || {};
+    const i = {...b, id, n:r.n, p:r.p, c:r.c || b.c || "Almacén"};
+    const w = numAR(r.w); if(w>0) i.w = w;
+    const fr = siNo(r.fr); if(fr===false) delete i.f; else if(fr===true && i.w && !i.f) i.f=[500,250];
+    if(siNo(r.st)===true) i.agotado = true;
+    if(AJUSTES.banados.ids.includes(id) && !i.w) i.w = 1;
+    if(AJUSTES.soloBulto.includes(id)) delete i.f;
+    const of = AJUSTES.ofertas[id]; if(of && of < i.p){ i.op=i.p; i.p=of; }
+    i.k = norm(i.n+" "+i.c);
+    items.push(i);
+  }
+  return items;
+}
+function usarItems(items){
+  DATA.items = items;
+  for(const k in byId) delete byId[k];
+  items.forEach(i=>byId[i.id]=i);
+  DATA.cats = [...new Set([...DATA.cats.filter(c=>items.some(i=>i.c===c)), ...items.map(i=>i.c)])];
+}
+let fechaPrecios = CONFIG.actualizado;
+{ const pl = CONFIG.planilla && store.get(PLAN_KEY,null);
+  const rows = pl && leerPlanilla(pl.t);
+  if(rows){ usarItems(aplicarPlanilla(rows)); fechaPrecios = pl.d; } }
+
 /* Ofertas: el precio de lista queda en i.op */
 for(const id in AJUSTES.ofertas){ const i=byId[id]; if(i && AJUSTES.ofertas[id] < i.p){ i.op=i.p; i.p=AJUSTES.ofertas[id]; } }
 /* Semana actual (arranca cada lunes, hora del celular del cliente) */
 const SEMANA = (()=>{ const d=new Date(); const dia=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5); return Math.floor((dia-4)/7) - 2968; })(); /* 0 = semana del 23/11/2026 */
-const HOT = AJUSTES.calientesSemana.map(g=>{ const ok=g.filter(id=>byId[id]); return ok.length ? ok[((SEMANA % ok.length) + ok.length) % ok.length] : null; }).filter(Boolean);
+const HOT = AJUSTES.calientesSemana.map(g=>{ const ok=g.filter(id=>byId[id] && !byId[id].agotado); return ok.length ? ok[((SEMANA % ok.length) + ok.length) % ok.length] : null; }).filter(Boolean);
 const OFS = Object.keys(AJUSTES.ofertas).filter(id=>byId[id] && byId[id].op);
 /* Puratos va al final, como línea profesional */
-const CATS = [...DATA.cats.filter(c=>c!=="Puratos"), ...(DATA.cats.includes("Puratos")?["Puratos"]:[])];
+const ordenCats = () => [...DATA.cats.filter(c=>c!=="Puratos"), ...(DATA.cats.includes("Puratos")?["Puratos"]:[])];
+const CATS = ordenCats();
 const catTitle = c => c==="Puratos" ? "Puratos · línea profesional" : c;
 
 const RECARGO = AJUSTES.fraccion.recargo; /* recargo por fraccionar */
@@ -867,7 +939,7 @@ const vprice = (i,v) => v==="b" ? i.p : fprice(i.p,i,v);
 const kgtxt = w => (Math.round(w*100)/100).toString().replace(".",",") + " kg";
 const vlabel = (i,v) => v==="b" ? (i.w > 1 ? "Bulto " + kgtxt(i.w) : "1 kg") : (+v>=1000 ? kgtxt(v/1000) : v + " g");
 const split = k => { const [id,v="b"] = k.split("~"); return [id, v==="b" ? "b" : +v]; };
-const validKey = k => { const [id,v]=split(k); const i=byId[id]; return !!i && (VARS(i).includes(v) || frOk(i,v)); };
+const validKey = k => { const [id,v]=split(k); const i=byId[id]; return !!i && !i.agotado && (VARS(i).includes(v) || frOk(i,v)); };
 const sel = {};
 let cart = {}; let view = "home"; let cat = null;
 { const c = store.get("im-cart",{}); for(const k in c){ if(validKey(k) && c[k]>0) cart[k]=c[k]; } }
@@ -898,10 +970,11 @@ function rowRight(i){
 }
 const heart = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>`;
 function row(i, hotBadge){
+  if(i.agotado) return `<div class="row agot" data-row="${i.id}"><div class="ic">${icon(i)}</div><div class="nm"><div class="nmw"><div class="t"><span class="badge out">Sin stock</span>${esc(i.n)}</div><button class="fav" data-fav="${i.id}" aria-pressed="${favs.has(i.id)}" aria-label="Favorito">${heart}</button></div></div><div class="rt"><span class="pr">${fmt(i.p)}</span><a class="ask" href="${waLink("Hola InsuMasa, ¿cuándo vuelven a tener "+i.n+"?")}" target="_blank" rel="noopener">Consultar</a></div></div>`;
   const b = (i.op?`<span class="badge">Oferta</span>`:"") + (hotBadge&&HOT.includes(i.id)&&!i.op?`<span class="badge hot">Lo más pedido</span>`:"");
   return `<div class="row" data-row="${i.id}"><div class="ic">${icon(i)}</div><div class="nm"><div class="nmw"><div class="t">${b}${esc(i.n)}</div><button class="fav" data-fav="${i.id}" aria-pressed="${favs.has(i.id)}" aria-label="Favorito">${heart}</button></div>${vsel(i)}</div><div class="rt">${rowRight(i)}</div></div>`;
 }
-const section = (title, items, extra="", lead="", hb=false) => items.length ? `<section class="sec"><h2>${title}${extra}<small>${items.length}</small></h2>${lead?`<p class="lead">${lead}</p>`:""}${items.map(i=>row(i,hb)).join("")}</section>` : "";
+const section = (title, items, extra="", lead="", hb=false) => (items = items.filter(Boolean).sort((a,b)=>(a.agotado?1:0)-(b.agotado?1:0))).length ? `<section class="sec"><h2>${title}${extra}<small>${items.length}</small></h2>${lead?`<p class="lead">${lead}</p>`:""}${items.map(i=>row(i,hb)).join("")}</section>` : "";
 
 function heroCards(){
   let h="";
@@ -1179,6 +1252,7 @@ function totals(){
   return {n,sub,envio,t};
 }
 function setQty(k,d){
+  if(d>0 && !validKey(k)) return;
   cart[k]=(cart[k]||0)+d; if(cart[k]<=0) delete cart[k];
   save(); totals(); refreshRow(split(k)[0]);
   if(!$("#sheet").hidden) renderCart();
@@ -1212,7 +1286,7 @@ function suggestions(){
   const inCart = new Set(Object.keys(cart).map(k=>split(k)[0]));
   const names = [...inCart].map(id=>byId[id].n).join(" | ");
   const out=[];
-  for(const [re,ids] of COMBOS){ if(re.test(names)) for(const id of ids){ if(byId[id] && !inCart.has(id) && !out.includes(id)) out.push(id); } if(out.length>=3) break; }
+  for(const [re,ids] of COMBOS){ if(re.test(names)) for(const id of ids){ if(byId[id] && !byId[id].agotado && !inCart.has(id) && !out.includes(id)) out.push(id); } if(out.length>=3) break; }
   return out.slice(0,3);
 }
 function renderCart(){
@@ -1338,7 +1412,7 @@ $("#menu").addEventListener("click",e=>{
 let rec = RECETAS[0], recN = rec.def; const recSel = {};
 function packOptions(it, opt){
   /* cada presentación posible: [clave del carrito, tamaño en g o unidades, precio] */
-  const [id,,manual] = opt; const i=byId[id]; if(!i) return [];
+  const [id,,manual] = opt; const i=byId[id]; if(!i || i.agotado) return [];
   if(manual) return [[id+"~b", manual.g||manual.u, i.p]];
   if(i.w){ const ps=VARS(i).map(v=>[id+"~"+v, v==="b"? i.w*1000 : v, vprice(i,v)]); if(FR(i)) ps.flex=i; return ps; }
   return [[id+"~b", 1000, i.p]];
@@ -1427,9 +1501,32 @@ if("serviceWorker" in navigator && !framed && location.protocol==="https:") navi
 
 /* ---------- Arranque ---------- */
 $("#waq").href = waLink("Hola InsuMasa, tengo una consulta");
-$("#upd").textContent = `Precios al ${CONFIG.actualizado} · Sujetos a cambios y a disponibilidad`;
+function mostrarFecha(){
+  $("#upd").textContent = `Precios al ${fechaPrecios} · Sujetos a cambios y a disponibilidad`;
+  $("#foot").textContent=`${DATA.items.length} productos · Precios finales, actualizados al ${fechaPrecios}. Los productos con botones de peso se venden también fraccionados. Pueden cambiar sin aviso; confirmamos el total al responder tu pedido.`;
+}
 $("#envSmall").textContent = `Gratis desde ${fmt(AJUSTES.envioGratisDesde)} · si no, ${fmt(AJUSTES.costoEnvio)}`;
-$("#foot").textContent=`${DATA.items.length} productos · Precios finales, actualizados al ${CONFIG.actualizado}. Los productos con botones de peso se venden también fraccionados. Pueden cambiar sin aviso; confirmamos el total al responder tu pedido.`;
-render(); totals(); formSync();
+mostrarFecha(); render(); totals(); formSync();
+
+/* Trae la planilla al abrir. Si cambió algo desde la última vez, actualiza la lista en el momento. */
+async function traerPlanilla(){
+  if(!CONFIG.planilla) return;
+  try{
+    const r = await fetch(CONFIG.planilla, {cache:"no-store"}); if(!r.ok) return;
+    const t = await r.text(); const rows = leerPlanilla(t); if(!rows) return;
+    const antes = store.get(PLAN_KEY,null);
+    fechaPrecios = new Date().toLocaleDateString("es-AR",{day:"2-digit",month:"2-digit",year:"numeric"});
+    store.set(PLAN_KEY, {t, d:fechaPrecios});
+    if(!antes || antes.t !== t){
+      usarItems(aplicarPlanilla(rows));
+      CATS.splice(0, CATS.length, ...ordenCats());
+      HOT.splice(0, HOT.length, ...AJUSTES.calientesSemana.map(g=>{ const ok=g.filter(id=>byId[id] && !byId[id].agotado); return ok.length ? ok[((SEMANA % ok.length) + ok.length) % ok.length] : null; }).filter(Boolean));
+      for(const k in cart) if(!validKey(k)) delete cart[k];
+      save(); render(); totals(); if(!$("#sheet").hidden) renderCart();
+    }
+    mostrarFecha();
+  }catch(e){}
+}
+traerPlanilla();
 </script>
 </body></html>
