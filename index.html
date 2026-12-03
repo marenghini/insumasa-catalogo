@@ -1236,7 +1236,7 @@ function horario(){ const h=val("hora"); return h==="Otro" ? ($("#otro").value.t
 function payNote(){
   const t=totals().t;
   $("#payNote").innerHTML = val("pago")==="Transferencia"
-    ? `Transferí <b>${fmt(t)}</b> al alias <b>${CONFIG.alias}</b> y mandanos el comprobante por WhatsApp.`
+    ? `Cuando ${val("ent")==="Envío"?"recibas":"retires"} tu pedido, transferí <b>${fmt(t)}</b> al alias <b>${CONFIG.alias}</b> y mandanos el comprobante por WhatsApp.`
     : `Pagás <b>${fmt(t)}</b> en efectivo ${val("ent")==="Envío"?"al recibir":"al retirar"}.`;
 }
 let orderId=null;
