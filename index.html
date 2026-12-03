@@ -45,13 +45,13 @@ header.top .wrap{display:flex;align-items:center;gap:12px;padding-block:14px 12p
 .brand p{margin:4px 0 0;font-size:12.5px;opacity:.85}
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar .wrap{padding-block:10px 0}
-.search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:0 12px}
-.search:focus-within{border-color:var(--brand)}
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);border:2.5px solid var(--wheat);border-radius:12px;padding:0 12px;box-shadow:0 0 0 3px rgb(232 184 102 / .18)}
+.search:focus-within{border-color:var(--wheat);box-shadow:0 0 0 4px rgb(232 184 102 / .35)}
 .search input{flex:1;min-width:0;border:0;background:transparent;color:var(--fg);font:inherit;font-size:16px;padding:11px 0;outline:none}
 .search svg{flex:none;color:var(--muted)}
 .chips{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none;margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px))) 0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:16px}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:none;border:1.5px solid var(--brand);background:var(--surface);color:var(--brand);font:700 14px var(--body);padding:8px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.chip{flex:none;border:1.5px solid var(--brand);background:var(--surface);color:var(--brand);font:800 15px var(--display);letter-spacing:.01em;padding:8px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
 .chip[aria-pressed="true"]{background:var(--head);border-color:var(--head);color:var(--wheat)}
 .chip:focus-visible,.btn:focus-visible,.step button:focus-visible,.add:focus-visible{outline:2px solid var(--wheat);outline-offset:2px}
 main .wrap{padding-block:6px 24px}
@@ -75,6 +75,10 @@ main .wrap{padding-block:6px 24px}
 .step button{border:0;background:transparent;color:inherit;font:700 17px var(--body);width:34px;height:32px;cursor:pointer}
 .step span{min-width:24px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
 .empty{color:var(--muted);text-align:center;padding:40px 0}
+.nores p{margin:0 0 14px}.nores .hint{margin:12px 0 0;font-size:13px}
+.wabig{display:inline-flex;align-items:center;gap:12px;background:#1F9D55;color:#fff;text-decoration:none;border-radius:14px;padding:14px 22px;text-align:left;box-shadow:0 4px 14px rgb(31 157 85 / .3)}
+.wabig svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.wabig b{display:block;font-size:17px}.wabig small{display:block;font-size:14px;opacity:.95}
 .cartbar{position:fixed;left:0;right:0;bottom:0;z-index:25;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));padding-top:10px;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -6px 18px rgb(0 0 0 / .12)}
 @media (prefers-color-scheme: dark){.cartbar{box-shadow:0 -6px 18px rgb(0 0 0 / .45)}.cartbar .btn.main{background:var(--brand);color:#fff}}
 .cartbar .wrap{display:flex}
@@ -199,7 +203,7 @@ header.top .wrap{justify-content:space-between}
 .src a{color:var(--brand)}
 .inst{position:fixed;left:12px;right:12px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:24;max-width:736px;margin:0 auto}
 
-.chip{font-size:13.5px;padding:8px 12px}
+.chip{font-size:14.5px;padding:8px 12px}
 .brand p{font-size:12px}
 .sl{margin-top:8px;background:var(--chip);border-radius:12px;padding:8px 10px;display:flex;flex-direction:column;gap:2px}
 .sltop,.slbot,.slact{display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -239,7 +243,7 @@ button.ship u{font-weight:700;color:var(--brand);white-space:nowrap}
 .card.calc .ct{min-width:0}
 .card.calc small{grid-column:1 / -1}
 .chips{gap:5px}
-.chip{font-size:12.5px;padding:7px 8px}
+.chip{font-size:13.5px;padding:7px 10px}
 
 .rchead{display:flex;gap:10px;align-items:center;margin:10px 0 4px}
 .rchead img{width:88px;height:88px;border-radius:12px;object-fit:cover;flex:none;background:#eee}
@@ -263,9 +267,8 @@ button.ship u{font-weight:700;color:var(--brand);white-space:nowrap}
     <input id="q" type="search" placeholder="Buscar: harina, levadura, dulce de leche…" autocomplete="off" aria-label="Buscar productos">
   </div>
   <div class="chips" id="chips" role="toolbar" aria-label="Secciones">
-    <button class="chip" data-view="hot" aria-pressed="false">Lo más pedido</button>
-    <button class="chip" data-view="pur" aria-pressed="false">Puratos</button>
     <button class="chip" id="catBtn" aria-pressed="false" aria-haspopup="dialog">☰ Categorías</button>
+    <button class="chip" data-view="pur" aria-pressed="false">Puratos</button>
   </div>
 </div></div>
 
@@ -409,7 +412,7 @@ const AJUSTES = {
   ofertas: {},
   ofertasHasta: "26/11/2026",
   /* Productos que no se venden (no aparecen en el catálogo) */
-  ocultar: ["D-RCMG007-212", "D-RCMV002-213", "P-TP_000539", "P-TP_000540", "D-D219-219", "D-PRPM005-132", "D-PRCH122-55", "P-TP_000120", "M-146", "P-TP_000587", "M-806", "M-533", "M-754", "P-NuevoA0100", "D-LSAM001-71", "P-NuevoA0126", "D-RCLV001-194", "M-259", "M-814", "P-TP_000434", "P-TP_000567", "M-237", "P-TP_000097", "P-TP_000096", "P-TP_000168", "D-CIGL001-32", "P-TP_000369", "P-TP_000407", "P-TP_000405", "P-TP_000448", "P-TP_000447", "P-NuevoA0105", "D-EGOL002-224", "M-300", "M-343", "P-NuevoA0011", "M-694", "P-NuevoA0248", "M-171", "M-774", "M-48", "P-TP_000563", "P-NuevoA0030", "M-500", "D-PVFR002-110", "P-NuevoA0204"],
+  ocultar: ["D-RCMG007-212", "D-RCMV002-213", "P-TP_000539", "P-TP_000540", "D-D219-219", "D-PRPM005-132", "D-PRCH122-55", "P-TP_000120", "M-146", "P-TP_000587", "M-806", "M-533", "M-754", "P-NuevoA0100", "D-LSAM001-71", "P-NuevoA0126", "D-RCLV001-194", "M-259", "M-814", "P-TP_000434", "P-TP_000567", "M-237", "P-TP_000097", "P-TP_000096", "P-TP_000168", "D-CIGL001-32", "P-TP_000369", "P-TP_000407", "P-TP_000405", "P-TP_000448", "P-TP_000447", "P-NuevoA0105", "D-EGOL002-224", "M-300", "M-343", "P-NuevoA0011", "M-694", "P-NuevoA0248", "M-171", "M-774", "M-48", "P-TP_000563", "P-NuevoA0030", "M-500", "D-PVFR002-110", "P-NuevoA0204", "P-NuevoA01288", "P-NuevoA0198", "P-TP_000592", "P-NuevoA0196", "P-NuevoA0197", "P-NuevoA0068", "P-TP_000378", "P-TP_000476", "P-NuevoA0287", "P-TP_000254", "P-TP_000264", "P-TP_000267", "P-NuevoA0003", "P-1398", "P-TP_000265", "P-NuevoA0182", "P-TP_000262", "P-NuevoA0137", "M-749", "M-641", "P-NuevoA0256", "P-75866", "P-TP_000307", "P-TP_000308", "P-TP_000311", "P-TP_000309", "P-TP_000312", "P-TP_000313", "P-NuevoA0180", "M-1000", "M-102", "M-128", "M-147", "M-15", "M-198", "M-202", "M-204", "M-218", "M-220", "M-223", "M-225", "M-233", "M-252", "M-265", "M-266", "M-270", "M-306", "M-322", "M-33", "M-374", "M-381", "M-382", "M-385", "M-387", "M-388", "M-390", "M-41", "M-410", "M-412", "M-421", "M-424", "M-428", "M-5", "M-501", "M-523", "M-53", "M-530", "M-546", "M-557", "M-562", "M-574", "M-581", "M-585", "M-594", "M-626", "M-629", "M-634", "M-639", "M-66", "M-672", "M-688", "M-69", "M-696", "M-713", "M-73", "M-779", "M-789", "M-810", "M-812", "M-813", "M-9", "M-93"],
   /* Fraccionado con barra: de 100 g a 1 kg, de a 50 g */
   fraccion: {min:100, max:1000, paso:50, recargo:0.30},
   /* Frutos secos bañados: se fraccionan de 100 g a 500 g con 25% de recargo (precio cargado = 1 kg) */
@@ -818,6 +821,10 @@ const icon = i => PHOTOS[i.id] ? `<img src="${PHOTOS[i.id]}" alt="" loading="laz
 const $ = s => document.querySelector(s);
 const fmt = n => "$ " + Math.round(n).toLocaleString("es-AR");
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+/* Mismo producto en otra lista (oculto en el catálogo). Lo usa solo el panel privado para decir dónde conviene comprar. */
+const ALTERNATIVAS = {"P-NuevoA0092": ["M-1000", "M-93"], "P-TP_000090": ["M-1000", "M-93"], "P-NuevoA0161": ["M-102"], "P-TP_000411": ["M-128"], "P-TP_000285": ["M-147"], "P-TP_000398": ["M-15"], "P-TP_000412": ["M-198"], "P-TP_000092": ["M-202"], "P-NuevoA0209": ["M-204"], "P-NuevoA0022": ["M-218"], "P-TP_000217": ["M-220", "M-9"], "P-TP_000219": ["M-220", "M-9"], "P-NuevoA0070": ["M-223"], "P-NuevoA0027": ["M-225"], "P-TP_000557": ["M-233"], "P-TP_000397": ["M-252"], "P-TP_000157": ["M-265", "M-266"], "P-TP_000126": ["M-270"], "P-TP_000136": ["M-270"], "P-TP_000104": ["M-306"], "P-1008": ["M-322"], "P-TP_000271": ["M-33"], "P-NuevoA0155": ["M-374"], "P-NuevoA0096": ["M-381", "M-382", "M-385", "M-812", "M-813"], "P-2015364": ["M-381", "M-382", "M-385", "M-812", "M-813"], "P-NuevoA0050": ["M-387"], "P-NuevoA0148": ["M-388"], "P-NuevoA0045": ["M-390"], "P-TP_000111": ["M-41"], "P-TP_000381": ["M-412", "M-696"], "P-NuevoA0223": ["M-421"], "P-NuevoA0210": ["M-424"], "P-TP_000473": ["M-428"], "P-TP_000033": ["M-428"], "P-TP_000371": ["M-5"], "P-NuevoA0025": ["M-501"], "P-TP_000472": ["M-523"], "P-TP_000016": ["M-53"], "P-TP_000297": ["M-530"], "P-TP_000415": ["M-546", "M-789"], "P-TP_000331": ["M-557"], "P-NuevoA0087": ["M-574"], "P-TP_000335": ["M-634"], "P-NuevoA0231": ["M-562"], "P-1063": ["M-581"], "P-1006": ["M-585"], "P-NuevoA0233": ["M-594"], "P-TP_000410": ["M-626"], "P-TP_000035": ["M-629"], "P-TP_000037": ["M-713"], "P-TP_000548": ["M-639"], "P-TP_000608": ["M-66"], "P-NuevoA0071": ["M-672"], "P-NuevoA0214": ["M-672"], "P-TP_000600": ["M-69"], "P-TP_000023": ["M-73"], "P-NuevoA0207": ["M-779"], "P-TP_000287": ["M-810"], "P-NuevoA0012": ["M-300"], "P-NuevoA0015": ["M-343"], "P-TP_000577": ["M-48"], "P-NuevoA0014": ["M-171"], "P-NuevoA0010": ["M-774"], "P-NuevoA0009": ["M-694"]};
+const LISTA = id => ({P:"Peppino",M:"Dismac",D:"Districar"})[id[0]] || "Otro";
+const TODOS = Object.fromEntries(DATA.items.map(i=>[i.id,{n:i.n,p:i.p}]));
 DATA.items = DATA.items.filter(i=>!AJUSTES.ocultar.includes(i.id));
 const byId = Object.fromEntries(DATA.items.map(i=>[i.id,i]));
 /* Cambios de Gonzalo (20/11): nombres, precios, rubro y presentaciones.
@@ -898,7 +905,7 @@ function rowRight(i){
 }
 const heart = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9-9a4.8 4.8 0 0 1 9-3 4.8 4.8 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg>`;
 function row(i, hotBadge){
-  const b = (i.op?`<span class="badge">Oferta</span>`:"") + (hotBadge&&HOT.includes(i.id)&&!i.op?`<span class="badge hot">Lo más pedido</span>`:"");
+  const b = (i.op?`<span class="badge">Oferta</span>`:"") + "";
   return `<div class="row" data-row="${i.id}"><div class="ic">${icon(i)}</div><div class="nm"><div class="nmw"><div class="t">${b}${esc(i.n)}</div><button class="fav" data-fav="${i.id}" aria-pressed="${favs.has(i.id)}" aria-label="Favorito">${heart}</button></div>${vsel(i)}</div><div class="rt">${rowRight(i)}</div></div>`;
 }
 const section = (title, items, extra="", lead="", hb=false) => items.length ? `<section class="sec"><h2>${title}${extra}<small>${items.length}</small></h2>${lead?`<p class="lead">${lead}</p>`:""}${items.map(i=>row(i,hb)).join("")}</section>` : "";
@@ -1106,6 +1113,8 @@ function coincide(i, conds, modo){       // modo 0: palabras cortas enteras · 1
    (así "sal" no trae salsa ni salame); si no aparece nada, busca por comienzo de palabra,
    y como último recurso, la palabra en cualquier parte del nombre. */
 function buscarArticulos(items, q){
+  /* "levadura" sola: solo levaduras frescas y secas (pedido de Gonzalo, 03/12) */
+  if (/^\s*levaduras?\s*$/.test(norm(q))) return items.filter(i => norm(i.n).startsWith("levadura"));
   const conds = armarConsulta(q);
   if (!conds.length) return items;
   for (const modo of [0,1,2]){
@@ -1122,9 +1131,7 @@ function render(){
   if(words.length){
     const list=buscarArticulos(DATA.items, raw);
     for(const c of CATS) html+=section(catTitle(c), list.filter(i=>i.c===c),"","",true);
-    if(!html) html=`<p class="empty">No encontramos productos con “${esc(raw)}”.<br>Probá con otra palabra o <a href="${waLink("Hola InsuMasa, ¿tienen "+raw+"?")}" target="_blank" rel="noopener">preguntanos por WhatsApp</a>.</p>`;
-  } else if(view==="hot"){
-    html=section("🔥 Lo más pedido", HOT.map(id=>byId[id]), "", "Lo que más sale en panaderías y pastelerías.");
+    if(!html) html=`<div class="empty nores"><p>No encontramos “${esc(raw)}” en el catálogo.</p><a class="wabig" href="${waLink("Hola InsuMasa, ¿tienen "+raw+"?")}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg><span><b>¿No lo encontrás?</b><small>Preguntanos por WhatsApp</small></span></a><p class="hint">Te respondemos si lo conseguimos.</p></div>`;
   } else if(view==="fav"){
     html=section("♥ Mis favoritos", [...favs].map(id=>byId[id])) || `<p class="empty">Todavía no marcaste favoritos.<br>Tocá el corazón de un producto y lo vas a encontrar acá.</p>`;
   } else if(view==="pur"){
@@ -1134,11 +1141,10 @@ function render(){
   } else {
     html=heroCards();
     if(favs.size) html+=section("♥ Mis favoritos", [...favs].map(id=>byId[id]));
-    html+=section("🔥 Lo más pedido", HOT.map(id=>byId[id]), "", "Lo que más sale en panaderías y pastelerías.");
     for(const c of CATS) html+=section(catTitle(c), DATA.items.filter(i=>i.c===c),"","",true);
   }
   if(words.length || view!=="home"){
-    const tit = words.length ? `Resultados para “${esc(raw)}”` : view==="hot" ? "🔥 Lo más pedido" : view==="pur" ? "Puratos · línea profesional" : view==="fav" ? "♥ Mis favoritos" : catTitle(cat);
+    const tit = words.length ? `Resultados para “${esc(raw)}”` : view==="pur" ? "Puratos · línea profesional" : view==="fav" ? "♥ Mis favoritos" : catTitle(cat);
     html = `<div class="backbar"><button type="button" class="back" id="goHome" aria-label="Volver al inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div><small>Volver a todos los productos</small><b>${tit}</b></div></div>` + html;
   }
   $("#list").innerHTML = html;
@@ -1250,7 +1256,14 @@ function registrarPedido(){
   const {sub,envio,t}=totals();
   const items=Object.keys(cart).map(k=>{ const [id,v]=split(k); const i=byId[id], p=vprice(i,v), q=cart[k];
     const W = i.w>1 ? i.w : 1;
-    return {codigo:id, producto:i.n, rubro:i.c, presentacion: v==="b" ? "Bulto" : vlabel(i,v), cantidad:q, precio:p, subtotal:p*q, bultos: v==="b" ? q : Math.round(q*v/1000/W*1000)/1000}; });
+    const bultos = v==="b" ? q : Math.round(q*v/1000/W*1000)/1000;
+    /* dónde conviene comprarlo: la lista más barata entre este producto y sus equivalentes ocultos */
+    const base = i.op || i.p;   /* precio de lista (sin oferta) */
+    let mejor = {codigo:id, lista:LISTA(id), nombre:i.n, precio:base};
+    (ALTERNATIVAS[id]||[]).forEach(a=>{ const o=TODOS[a]; if(!o) return; const pa=(CAMBIOS[a]&&CAMBIOS[a].p)||o.p; if(pa < mejor.precio) mejor={codigo:a, lista:LISTA(a), nombre:(CAMBIOS[a]&&CAMBIOS[a].n)||o.n, precio:pa}; });
+    const ahorro = Math.round((base - mejor.precio) * bultos);
+    return {codigo:id, producto:i.n, rubro:i.c, presentacion: v==="b" ? "Bulto" : vlabel(i,v), cantidad:q, precio:p, subtotal:p*q, bultos,
+      lista:LISTA(id), comprarEn:mejor.lista, comprarProducto:mejor.nombre, comprarPrecio:mejor.precio, ahorro}; });
   const env = val("ent")==="Envío";
   const body = JSON.stringify({id:orderId, nombre:$("#nom").value.trim(), entrega:val("ent"), direccion: env?$("#dir").value.trim():"", horario: env?horario():"",
     pago:val("pago"), subtotal:sub, envio, total:t, comentarios:$("#obs").value.trim(), items});
@@ -1324,7 +1337,7 @@ $("#catBtn").onclick=()=>{
     b(`data-m="fav"`,"♥ Mis favoritos",favs.size,view==="fav") +
     b(`data-m="rec"`,"🧮 Calculadora de recetas","",false) +
     `<div class="sep">Rubros</div>` +
-    CATS.map(c=>b(`data-m="cat" data-c="${esc(c)}"`, catTitle(c), cnt(c), view==="cat"&&cat===c)).join("");
+    CATS.filter(c=>cnt(c)>0).map(c=>b(`data-m="cat" data-c="${esc(c)}"`, catTitle(c), cnt(c), view==="cat"&&cat===c)).join("");
   openSheet("#catSheet");
 };
 $("#menu").addEventListener("click",e=>{
