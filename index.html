@@ -37,6 +37,9 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--head)}
 .gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:760px;margin:0 auto}
+/* Banda del descuento de la historia */
+.promo{background:var(--wheat);color:var(--wheat-ink);text-align:center;font-weight:600;font-size:14px;padding:9px 16px;line-height:1.3}
+.sums .desc{color:var(--ok);font-weight:600}
 header.top{background:var(--head);color:var(--head-ink);padding-top:env(safe-area-inset-top,0px)}
 header.top .wrap{display:flex;align-items:center;gap:12px;padding-block:14px 12px}
 .mark{width:52px;height:52px;flex:none;border-radius:50%;display:block}
@@ -268,6 +271,7 @@ button.ship u{font-weight:700;color:var(--brand);white-space:nowrap}
   </div>
   <a class="waq" id="waq" href="#" target="_blank" rel="noopener" aria-label="Consultas por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Consultas</a>
 </div></header>
+<div class="promo" id="promo" hidden></div>
 
 <div class="bar"><div class="wrap gut">
   <div class="search">
@@ -404,6 +408,10 @@ const RECIMG={"alfa": "img/d7c3c8fff914.webp", "brownie": "img/59f51c0e6829.webp
 /* ===== AJUSTES DE INSUMASA (se cambian acá) ===== */
 const AJUSTES = {
   envioGratisDesde: 50000,
+  /* Descuento de la historia (10/12): quien toca insumasa.netlify.app/?ref=historia un DÍA DE PROMO tiene pct% en todo el pedido
+     durante "horas" desde que tocó el link. Días de promo: "desde" y después cada "cadaDias" días. Para apagarlo: pct:0.
+     El envío gratis se calcula sobre el subtotal antes del descuento. */
+  promoHistoria: {pct:5, horas:24, ref:"historia", desde:"2026-12-14", cadaDias:14},
   costoEnvio: 3000,
   horarios: [["Mañana","9 a 13 h"],["Tarde","16 a 20 h"]],
   /* Lo más pedido: 1 producto de cada grupo, en este orden. Cambia solo cada lunes
@@ -850,6 +858,16 @@ const store = { get(k,d){ try{ const v=localStorage.getItem(k); return v?JSON.pa
 const REF_HOY = (()=>{ try{ return (new URLSearchParams(location.search).get("ref")||"").toLowerCase().replace(/[^a-z0-9-]/g,"").slice(0,40); }catch(e){ return ""; } })();
 if(REF_HOY) store.set("im-ref", REF_HOY);
 const ORIGEN = REF_HOY || store.get("im-ref","directo");
+/* Descuento de la historia: se activa solo si entra con el link un día de promo, y vence a las 24 h del primer toque */
+const PROMO = (()=>{ const P=AJUSTES.promoHistoria; if(!P||!P.pct) return null;
+  const diaN = d => Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);
+  const hoy = diaN(new Date()), [y,m,d] = P.desde.split("-").map(Number), d0 = Math.floor(Date.UTC(y,m-1,d)/864e5);
+  const esDiaPromo = hoy>=d0 && (hoy-d0) % P.cadaDias === 0;
+  const g0 = store.get("im-promo",null);
+  if(REF_HOY===P.ref && esDiaPromo && !(g0 && g0.dia===hoy)) store.set("im-promo",{dia:hoy, hasta:Date.now()+P.horas*36e5});
+  const g = store.get("im-promo",null);
+  return g && Date.now()<g.hasta ? {pct:P.pct, hasta:g.hasta} : null; })();
+const promoOn = () => !!(PROMO && Date.now()<PROMO.hasta);
 /* Apagado hasta que el panel de Google tenga la pestaña "Visitas" (si no, cada visita se cargaría como pedido) */
 const CONTAR_VISITAS = false;
 (()=>{ try{ if(sessionStorage.getItem("im-visita")) return; sessionStorage.setItem("im-visita","1"); }catch(e){}
@@ -1202,7 +1220,8 @@ const val = n => (document.querySelector(`input[name="${n}"]:checked`)||{}).valu
 function totals(){
   let n=0,sub=0; for(const k in cart){ const [id,v]=split(k); n+=cart[k]; sub+=cart[k]*vprice(byId[id],v); }
   const envio = val("ent")==="Envío" && n ? (sub >= AJUSTES.envioGratisDesde ? 0 : AJUSTES.costoEnvio) : 0;
-  const t = sub + envio;
+  const desc = n && promoOn() ? Math.round(sub*PROMO.pct/100) : 0;
+  const t = sub - desc + envio;
   $("#cnt").textContent=n; $("#tot1").textContent=fmt(t); $("#tot2").textContent=fmt(t);
   $("#openCart").disabled = n===0;
   const falta = AJUSTES.envioGratisDesde - sub;
@@ -1210,8 +1229,8 @@ function totals(){
   for(const s of [$("#ship1"),$("#ship2")]){ s.hidden=!n || (s.id==="ship2" && val("ent")!=="Envío"); s.innerHTML=shipTxt; s.classList.toggle("ok", n>0 && falta<=0); }
   if(n && falta>0) $("#ship2").innerHTML += ` <u>Sumar productos ›</u><span class="prog" style="display:block;margin-top:5px"><i style="width:${Math.min(100,sub/AJUSTES.envioGratisDesde*100)}%"></i></span>`;
   $("#ship2").disabled = !(n && falta>0);
-  $("#sums").innerHTML = n ? `<div><span>Productos</span><span>${fmt(sub)}</span></div><div><span>Envío</span><span>${val("ent")!=="Envío"?"Retirás vos":envio?fmt(envio):"Gratis"}</span></div>` : "";
-  return {n,sub,envio,t};
+  $("#sums").innerHTML = n ? `<div><span>Productos</span><span>${fmt(sub)}</span></div>${desc?`<div class="desc"><span>🎁 Descuento historia ${PROMO.pct}%</span><span>-${fmt(desc)}</span></div>`:""}<div><span>Envío</span><span>${val("ent")!=="Envío"?"Retirás vos":envio?fmt(envio):"Gratis"}</span></div>` : "";
+  return {n,sub,desc,envio,t};
 }
 function setQty(k,d){
   cart[k]=(cart[k]||0)+d; if(cart[k]<=0) delete cart[k];
@@ -1272,9 +1291,10 @@ let orderId=null;
 const nuevoId = () => (Date.now().toString(36).slice(-5) + Math.floor(Math.random()*36).toString(36)).toUpperCase();
 function orderText(){
   if(!orderId) orderId=nuevoId();
-  const {sub,envio,t}=totals(); const L=[`*Pedido InsuMasa #${orderId}*`,""];
+  const {sub,desc,envio,t}=totals(); const L=[`*Pedido InsuMasa #${orderId}*`,""];
   for(const k in cart){ const [id,v]=split(k); const i=byId[id]; L.push(`${cart[k]} x ${i.n}${v!=="b"?` · ${vlabel(i,v)} fraccionado`:""}${i.op?" (oferta)":""} — ${fmt(vprice(i,v)*cart[k])}`); }
   L.push("",`Productos: ${fmt(sub)}`);
+  if(desc) L.push(`Descuento historia ${PROMO.pct}%: -${fmt(desc)}`);
   if(val("ent")==="Envío") L.push(`Envío: ${envio?fmt(envio):"gratis"}`);
   L.push(`*Total: ${fmt(t)}*`,"",`Entrega: ${val("ent")}`);
   if(val("ent")==="Envío"){ L.push(`Dirección: ${$("#dir").value.trim()||"(a confirmar)"}`); L.push(`Horario: ${horario()}`); }
@@ -1284,7 +1304,7 @@ function orderText(){
 }
 function registrarPedido(){
   if(!CONFIG.registro || CONFIG.registro.startsWith("__")) return;
-  const {sub,envio,t}=totals();
+  const {sub,desc,envio,t}=totals();
   const items=Object.keys(cart).map(k=>{ const [id,v]=split(k); const i=byId[id], p=vprice(i,v), q=cart[k];
     const W = i.w>1 ? i.w : 1;
     const bultos = v==="b" ? q : Math.round(q*v/1000/W*1000)/1000;
@@ -1297,7 +1317,7 @@ function registrarPedido(){
       lista:LISTA(id), comprarEn:mejor.lista, comprarProducto:mejor.nombre, comprarPrecio:mejor.precio, ahorro}; });
   const env = val("ent")==="Envío";
   const body = JSON.stringify({id:orderId, nombre:$("#nom").value.trim(), entrega:val("ent"), direccion: env?$("#dir").value.trim():"", horario: env?horario():"",
-    pago:val("pago"), subtotal:sub, envio, total:t, comentarios:$("#obs").value.trim(), origen:ORIGEN, items});
+    pago:val("pago"), subtotal:sub, descuento:desc, envio, total:t, comentarios:$("#obs").value.trim(), origen:ORIGEN, items});
   try{ fetch(CONFIG.registro,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain;charset=utf-8"},body}).catch(()=>{}); }
   catch(err){ try{ navigator.sendBeacon(CONFIG.registro, new Blob([body],{type:"text/plain"})); }catch(e2){} }
 }
@@ -1471,6 +1491,9 @@ if("serviceWorker" in navigator && !framed && location.protocol==="https:") navi
 
 /* ---------- Arranque ---------- */
 $("#waq").href = waLink("Hola InsuMasa, tengo una consulta");
+if(promoOn()){ const h=new Date(PROMO.hasta), hh=h.toLocaleTimeString("es-AR",{hour:"2-digit",minute:"2-digit",hour12:false})+" h";
+  const cuando = new Date().toDateString()===h.toDateString() ? `hoy a las ${hh}` : `mañana a las ${hh}`;
+  $("#promo").innerHTML = `🎁 Viniste desde la historia: <b>${PROMO.pct}% off</b> en todo tu pedido · vence ${cuando}`; $("#promo").hidden=false; }
 $("#upd").textContent = `Precios al ${CONFIG.actualizado} · Sujetos a cambios y a disponibilidad`;
 $("#envSmall").textContent = `Gratis desde ${fmt(AJUSTES.envioGratisDesde)} · si no, ${fmt(AJUSTES.costoEnvio)}`;
 $("#foot").textContent=`${DATA.items.length} productos · Precios finales, actualizados al ${CONFIG.actualizado}. Los productos con botones de peso se venden también fraccionados. Pueden cambiar sin aviso; confirmamos el total al responder tu pedido.`;
