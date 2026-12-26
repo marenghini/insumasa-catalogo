@@ -68,6 +68,8 @@ items = [dict(i) for i in DATA["items"] if va_app(i)]
 RENOMBRE = {"Galletitas y bizcochuelos": "Galletitas y alfajores", "Margarinas y grasas": "Aceites y aderezos"}
 for i in items:   # rubros con otro nombre en escuelas
     c = CAMBIOS.get(i["id"], {}).get("c", i["c"])
+    if c == "Almacén" and re.search(r"^(aceite|rocio)", norm(CAMBIOS.get(i["id"], {}).get("n", i["n"]))):
+        i["c"] = "Aceites y aderezos"; CAMBIOS.get(i["id"], {}).pop("c", None); continue
     if c in RENOMBRE:
         i["c"] = RENOMBRE[c]; CAMBIOS.get(i["id"], {}).pop("c", None)
 
@@ -239,6 +241,9 @@ sub('<button class="chip" data-view="pur" aria-pressed="false">Puratos</button>\
 # sin calculadora de recetas Puratos
 e = re.sub(r"\n  h\+=`<div class=\"card calc\">.*?`;", "", e, count=1)
 sub('    b(`data-m="rec"`,"🧮 Calculadora de recetas","",false) +\n', "")
+# el buscador mira solo el nombre del producto (si no, "arroz" trae todos los fideos del rubro "Arroz, fideos y legumbres")
+sub('DATA.items.forEach(i=>i.k = norm(i.n+" "+i.c));', 'DATA.items.forEach(i=>i.k = norm(i.n));')
+sub('function claveBusqueda(i){ return " " + _tokens(i.n + " " + i.c).join(" ") + " "; }', 'function claveBusqueda(i){ return " " + _tokens(i.n).join(" ") + " "; }')
 # carrito, favoritos y datos aparte de la app principal
 for k in ["im-cart", "im-datos", "im-favs", "im-last", "im-inst-x"]:
     e = e.replace('"%s"' % k, '"ie-%s"' % k[3:])
