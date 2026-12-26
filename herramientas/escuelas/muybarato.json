@@ -1,0 +1,6674 @@
+[
+{
+"cod": "4774",
+"n": "FRITOLIM CLASICO COCINERO x 120 GRS",
+"p": 3535.76,
+"uxb": 12,
+"top": "ACEITES",
+"sub": "ACEITE AEROSOL"
+},
+{
+"cod": "429",
+"n": "ROCIO VEGETAL COSTA DEL SOL x 120 cc",
+"p": 3828.5,
+"uxb": 6,
+"top": "ACEITES",
+"sub": "ACEITE AEROSOL"
+},
+{
+"cod": "6163",
+"n": "ACEITE GIRASOL \"AZIZE\" x 900cc",
+"p": 2738.73,
+"uxb": 15,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "6264",
+"n": "ACEITE GIRASOL \"CAÑUELAS\" x 5Lt",
+"p": 20325.96,
+"uxb": 4,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "5062",
+"n": "ACEITE GIRASOL \"LEGITIMO\" x 1.5 Lt",
+"p": 6276.99,
+"uxb": 12,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "5364",
+"n": "ACEITE GIRASOL \"LEGITIMO\" x 3 Lt",
+"p": 12857.46,
+"uxb": 6,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "5436",
+"n": "ACEITE GIRASOL \"LEGITIMO\" x 5 Lt",
+"p": 21306.64,
+"uxb": 4,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "5363",
+"n": "ACEITE GIRASOL \"LEGITIMO\" x 900 cc",
+"p": 4087.01,
+"uxb": 12,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "6045",
+"n": "ACEITE GIRASOL \"NATURA\" x 1500cc",
+"p": 6539.65,
+"uxb": 12,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "6046",
+"n": "ACEITE GIRASOL \"NATURA\" x 3000cc",
+"p": 12817.38,
+"uxb": 6,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "6047",
+"n": "ACEITE GIRASOL \"NATURA\" x 5000cc",
+"p": 21362.31,
+"uxb": 4,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "6044",
+"n": "ACEITE GIRASOL \"NATURA\" x 900cc",
+"p": 4130.39,
+"uxb": 15,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "5020",
+"n": "ACEITE GIRASOL COCINERO x 900 cc",
+"p": 3853.97,
+"uxb": 15,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "566",
+"n": "ACEITE GIRASOL COSTA DEL SOL x 1.5 Lt",
+"p": 6244.25,
+"uxb": 12,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "427",
+"n": "ACEITE GIRASOL COSTA DEL SOL x 5 Lt",
+"p": 20427.61,
+"uxb": 4,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "487",
+"n": "ACEITE GIRASOL COSTA DEL SOL x 900 cc",
+"p": 3723.84,
+"uxb": 15,
+"top": "ACEITES",
+"sub": "ACEITE GIRASOL"
+},
+{
+"cod": "2204",
+"n": "ACEITE MEZCLA COMODORO x 900CC.",
+"p": 3023.99,
+"uxb": 15,
+"top": "ACEITES",
+"sub": "ACEITE MEZCLA"
+},
+{
+"cod": "6222",
+"n": "ACEITE DE OLIVA \"FAMILIA BONADEO\" E.VIRGEN x500ml",
+"p": 14899.98,
+"uxb": 12,
+"top": "ACEITES",
+"sub": "ACEITE OLIVA"
+},
+{
+"cod": "6051",
+"n": "ACEITE DE OLIVA BI \"NATURA\" SUAVE PET x500cc",
+"p": 12881.88,
+"uxb": 12,
+"top": "ACEITES",
+"sub": "ACEITE OLIVA"
+},
+{
+"cod": "5978",
+"n": "CALDO \"KNORR\" CARNE x 2 CUBOS",
+"p": 545.39,
+"uxb": 24,
+"top": "CALDOS Y SOPAS",
+"sub": "CALDOS"
+},
+{
+"cod": "6118",
+"n": "CALDO \"KNORR\" GALLINA x 12 CUBOS",
+"p": 2560.95,
+"uxb": 80,
+"top": "CALDOS Y SOPAS",
+"sub": "CALDOS"
+},
+{
+"cod": "5977",
+"n": "CALDO \"KNORR\" GALLINA x 2 CUBOS",
+"p": 551.25,
+"uxb": 24,
+"top": "CALDOS Y SOPAS",
+"sub": "CALDOS"
+},
+{
+"cod": "6119",
+"n": "CALDO \"KNORR\" VERDURA C/VEG. x 12 CUBOS",
+"p": 2560.95,
+"uxb": 80,
+"top": "CALDOS Y SOPAS",
+"sub": "CALDOS"
+},
+{
+"cod": "5980",
+"n": "CALDO \"KNORR\" VERDURA x 6 CUBOS",
+"p": 1401.51,
+"uxb": 10,
+"top": "CALDOS Y SOPAS",
+"sub": "CALDOS"
+},
+{
+"cod": "3575",
+"n": "CALDO CUBO CARNE \"MOLTO\" x 12 un.",
+"p": 1564.35,
+"uxb": 80,
+"top": "CALDOS Y SOPAS",
+"sub": "CALDOS"
+},
+{
+"cod": "3574",
+"n": "CALDO CUBO VERDURA \"MOLTO\" x 12 un.",
+"p": 1564.35,
+"uxb": 80,
+"top": "CALDOS Y SOPAS",
+"sub": "CALDOS"
+},
+{
+"cod": "6184",
+"n": "SOPA \"KNORR\" CREMA DE ZAPALLO x 70gr",
+"p": 2160.28,
+"uxb": 10,
+"top": "CALDOS Y SOPAS",
+"sub": "SOPAS"
+},
+{
+"cod": "6183",
+"n": "SOPA \"KNORR\" POLLO C/ CABELLO DE ANGEL x 105,6gr",
+"p": 2071.49,
+"uxb": 10,
+"top": "CALDOS Y SOPAS",
+"sub": "SOPAS"
+},
+{
+"cod": "6121",
+"n": "SOPA \"KNORR\" VEGETALES C/FIDEOS LETRAS x 107,5gr",
+"p": 2114.2,
+"uxb": 10,
+"top": "CALDOS Y SOPAS",
+"sub": "SOPAS"
+},
+{
+"cod": "6120",
+"n": "SOPA \"KNORR\" VEGETALES C/FIDEOS TRICOLOR x 107,5gr",
+"p": 2114.2,
+"uxb": 10,
+"top": "CALDOS Y SOPAS",
+"sub": "SOPAS"
+},
+{
+"cod": "3536",
+"n": "COPOS AZUCARADOS TRES ARROYOS x 200 gr",
+"p": 1532.25,
+"uxb": 26,
+"top": "CEREALES",
+"sub": "AZUCARADOS"
+},
+{
+"cod": "5119",
+"n": "COPOS AZUCARADOS TRES ARROYOS x 500 gr.",
+"p": 3515.92,
+"uxb": 22,
+"top": "CEREALES",
+"sub": "AZUCARADOS"
+},
+{
+"cod": "1478",
+"n": "COPOS DE MAIZ TRES ARROYOS x 150 gr.",
+"p": 1248.36,
+"uxb": 26,
+"top": "CEREALES",
+"sub": "AZUCARADOS"
+},
+{
+"cod": "5471",
+"n": "BARRA DE CEREAL ARANDANOS \"FELICITE\" x 40 gr",
+"p": 1254.95,
+"uxb": 96,
+"top": "CEREALES",
+"sub": "BARRAS"
+},
+{
+"cod": "5472",
+"n": "BARRA DE CEREAL CHOCOLATE \"FELICITE\" x 40 gr",
+"p": 1254.95,
+"uxb": 96,
+"top": "CEREALES",
+"sub": "BARRAS"
+},
+{
+"cod": "5120",
+"n": "COPOS DE MAIZ TRES ARROYOS x 400 gr.",
+"p": 2911.6,
+"uxb": 22,
+"top": "CEREALES",
+"sub": "BASICOS"
+},
+{
+"cod": "5245",
+"n": "BOLITAS CHOCOLATE \"LASFOR\" x 180 gr",
+"p": 1439.12,
+"uxb": 18,
+"top": "CEREALES",
+"sub": "CHOCOLATE CEREAL"
+},
+{
+"cod": "3470",
+"n": "BOLITAS CHOCOLATE \"LASFOR\" x 2 kg",
+"p": 14084.39,
+"uxb": 5,
+"top": "CEREALES",
+"sub": "CHOCOLATE CEREAL"
+},
+{
+"cod": "5244",
+"n": "ARITOS FRUTADOS \"LASFOR\" x 180 gr",
+"p": 1439.12,
+"uxb": 18,
+"top": "CEREALES",
+"sub": "FRUTADOS Y MIEL"
+},
+{
+"cod": "1474",
+"n": "ARITOS FRUTADOS \"TRES ARROYOS\" x 160gr",
+"p": 1389.88,
+"uxb": 20,
+"top": "CEREALES",
+"sub": "FRUTADOS Y MIEL"
+},
+{
+"cod": "3884",
+"n": "ARITOS FRUTALES \"LASFOR\" x 2 Kg",
+"p": 13129.0,
+"uxb": 5,
+"top": "CEREALES",
+"sub": "FRUTADOS Y MIEL"
+},
+{
+"cod": "3473",
+"n": "GRANOLA \"LASFOR\" x 1,5 Kg",
+"p": 13383.26,
+"uxb": 6,
+"top": "CEREALES",
+"sub": "FRUTADOS Y MIEL"
+},
+{
+"cod": "4417",
+"n": "ALMOHADITAS AVELLANA \"LASFOR\" x 200 gr",
+"p": 2225.68,
+"uxb": 18,
+"top": "CEREALES",
+"sub": "INFLADOS"
+},
+{
+"cod": "2339",
+"n": "ALMOHADITAS CHOCOLATE SUIZO \"LASFOR\" x 200 gr",
+"p": 2225.68,
+"uxb": 18,
+"top": "CEREALES",
+"sub": "INFLADOS"
+},
+{
+"cod": "3885",
+"n": "ALMOHADITAS FRUTILLA \"LASFOR\" x 2,5 Kg",
+"p": 21531.09,
+"uxb": 5,
+"top": "CEREALES",
+"sub": "INFLADOS"
+},
+{
+"cod": "2338",
+"n": "ALMOHADITAS FRUTILLA \"LASFOR\" x 200 gr",
+"p": 2225.68,
+"uxb": 18,
+"top": "CEREALES",
+"sub": "INFLADOS"
+},
+{
+"cod": "2340",
+"n": "ALMOHADITAS MOUSSE LIMON \"LASFOR\" x 200 gr",
+"p": 2225.68,
+"uxb": 18,
+"top": "CEREALES",
+"sub": "INFLADOS"
+},
+{
+"cod": "6186",
+"n": "CEREAL INFANTIL \"NESTUM\" MULTICEREAL S/AZ. x 125gr",
+"p": 2360.64,
+"uxb": 10,
+"top": "CEREALES",
+"sub": "MULTICEREAL"
+},
+{
+"cod": "6187",
+"n": "CEREAL INFANTIL \"NESTUM\" MULTICEREAL S/AZ. x 225gr",
+"p": 6233.84,
+"uxb": 12,
+"top": "CEREALES",
+"sub": "MULTICEREAL"
+},
+{
+"cod": "5952",
+"n": "ARROZ \"GALLO\" PARBOIL x 1kg",
+"p": 2779.44,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "5953",
+"n": "ARROZ \"GALLO\" PARBOIL x 500gr",
+"p": 1463.68,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "5122",
+"n": "ARROZ \"MOLINOS ALA\" LARGO FINO x 500 Grs",
+"p": 840.82,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "5123",
+"n": "ARROZ \"MOLINOS ALA\" PARBOIL x 1 Kg",
+"p": 1687.47,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "5124",
+"n": "ARROZ \"MOLINOS ALA\" PARBOIL x 500 Grs",
+"p": 967.79,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "6289",
+"n": "ARROZ INTEGRAL \"GALLO\" x 500gr",
+"p": 1170.02,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "5433",
+"n": "ARROZ LARGO A. LAMINADO D.CAROLINA \"MOCOVI\" x1kg",
+"p": 2277.42,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "5432",
+"n": "ARROZ LARGO A. LAMINADO D.CAROLINA \"MOCOVI\" x500gr",
+"p": 1196.83,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "526",
+"n": "ARROZ LARGO F. \"VINCHA DE ORO\" x 1kg",
+"p": 1610.12,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "5430",
+"n": "ARROZ LARGO F. LAMINADO \"MOCOVI\" x 1kg",
+"p": 1821.07,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "5431",
+"n": "ARROZ LARGO F. LAMINADO \"MOCOVI\" x 500gr",
+"p": 957.18,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "210",
+"n": "ARROZ LARGO FINO 0000 OKARA x 1 kg",
+"p": 1200.78,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "211",
+"n": "ARROZ LARGO FINO 0000 OKITA x 500 gr",
+"p": 652.01,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "ARROZ"
+},
+{
+"cod": "504",
+"n": "ARVEJA PARTIDA DOROTEO x 400 gr",
+"p": 676.74,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "LEGUMBRES SECAS"
+},
+{
+"cod": "4644",
+"n": "LENTEJAS \"ELIO\" x 400 gr",
+"p": 1244.87,
+"uxb": 20,
+"top": "CEREALES Y VEGET",
+"sub": "LEGUMBRES SECAS"
+},
+{
+"cod": "4157",
+"n": "LENTEJAS \"OLINTO\" x 400 gr",
+"p": 1080.72,
+"uxb": 20,
+"top": "CEREALES Y VEGET",
+"sub": "LEGUMBRES SECAS"
+},
+{
+"cod": "5671",
+"n": "MAIZ PISADO BLANCO \"ELIO\" x 400 gr",
+"p": 1717.4,
+"uxb": 10,
+"top": "CEREALES Y VEGET",
+"sub": "LEGUMBRES SECAS"
+},
+{
+"cod": "4159",
+"n": "MAIZ PISINGALLO \"ELIO\" x 400 gr",
+"p": 754.1,
+"uxb": 20,
+"top": "CEREALES Y VEGET",
+"sub": "LEGUMBRES SECAS"
+},
+{
+"cod": "5753",
+"n": "AJI MOLIDO \"AGRIGENTO\" x 20 gr",
+"p": 482.81,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5754",
+"n": "AJO TRITURADO \"AGRIGENTO\" x 20 gr",
+"p": 871.12,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5755",
+"n": "CHIMICHURRI \"AGRIGENTO\" x 20 gr",
+"p": 646.04,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "2673",
+"n": "COBERTURA P/PIZZA \"DELICIAS RIOJANAS\" x 1 Kg",
+"p": 9194.89,
+"uxb": 6,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5756",
+"n": "COMINO MOLIDO \"AGRIGENTO\" x 20 gr",
+"p": 579.03,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5455",
+"n": "COND. P / CARNES \"ALICANTE\" x 25 gr",
+"p": 1258.51,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5456",
+"n": "COND. P / PIZZA \"ALICANTE\" x 25 gr",
+"p": 1007.77,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5457",
+"n": "COND. P / TUCO \"ALICANTE\" x 25 gr",
+"p": 929.16,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5778",
+"n": "COND. P/ ARROZ \"ALICANTE\" x 25 gr",
+"p": 1081.5,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5453",
+"n": "COND. P/ CHIMICHURRI \"ALICANTE\" x 25 gr",
+"p": 1258.28,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5757",
+"n": "CONDIMENTO P/ ARROZ \"AGRIGENTO\" x 20 gr",
+"p": 579.03,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5758",
+"n": "CONDIMENTO P/ CARNES \"AGRIGENTO\" x 20 gr",
+"p": 664.94,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5759",
+"n": "CONDIMENTO P/ PIZZA \"AGRIGENTO\" x 20 gr",
+"p": 582.46,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5760",
+"n": "CONDIMENTO P/ SALSAS \"AGRIGENTO\" x 20 gr",
+"p": 551.54,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5450",
+"n": "ESP. AJI TRITURADO \"ALICANTE\" x 25 gr",
+"p": 923.36,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5451",
+"n": "ESP. AJO TRITURADO \"ALICANTE\" x 50 gr",
+"p": 1526.1,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5468",
+"n": "ESP. ALBAHACA \"ALICANTE\" x 20 gr",
+"p": 970.04,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5777",
+"n": "ESP. COMINO MOLIDO \"ALICANTE\" x 25 gr",
+"p": 1142.86,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5779",
+"n": "ESP. NUEZ MOSCADA \"ALICANTE\" x 25 gr",
+"p": 2328.45,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5460",
+"n": "ESP. OREGANO \"ALICANTE\" x 25 gr",
+"p": 1442.82,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5469",
+"n": "ESP. OREGANO \"ALICANTE\" x 50 gr",
+"p": 2597.21,
+"uxb": 25,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5461",
+"n": "ESP. PEREJIL DESHIDRATADO \"ALICANTE\" x 25 gr",
+"p": 1639.47,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5464",
+"n": "ESP. PIMENTON \"ALICANTE\" x 25 gr",
+"p": 973.51,
+"uxb": 24,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5780",
+"n": "ESP. PIMENTON \"ALICANTE\" x 50 gr",
+"p": 1752.44,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5462",
+"n": "ESP. PIMIENTA BLANCA MOLIDA \"ALICANTE\" x 25 gr",
+"p": 1929.88,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5880",
+"n": "ESP. PIMIENTA NEGRA GRANO \"ALICANTE\" x 25 gr",
+"p": 1403.63,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5463",
+"n": "ESP. PIMIENTA NEGRA MOLIDA \"ALICANTE\" x 25 gr",
+"p": 1367.2,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5465",
+"n": "ESP. PROVENZAL \"ALICANTE\" x 25 gr",
+"p": 1307.34,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5470",
+"n": "ESP. PROVENZAL \"ALICANTE\" x 50 gr",
+"p": 2354.26,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5466",
+"n": "ESP. ROMERO \"ALICANTE\" x 15 gr",
+"p": 994.47,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5458",
+"n": "ESP. SURTIDAS \"ALICANTE\" x 25 gr",
+"p": 1601.87,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5761",
+"n": "ESPECIAS SURTIDAS \"AGRIGENTO\" x 20 gr",
+"p": 888.3,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5762",
+"n": "NUEZ MOSCADA MOLIDA \"AGRIGENTO\" x 20 gr",
+"p": 1324.73,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5763",
+"n": "OREGANO DESHIDRATADO \"AGRIGENTO\" x 20 gr",
+"p": 750.85,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5764",
+"n": "PIMENTON \"AGRIGENTO\" x 20 gr",
+"p": 496.55,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5765",
+"n": "PIMIENTA BLANCA MOLIDA \"AGRIGENTO\" x 20 gr",
+"p": 1371.12,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "1121",
+"n": "PIMIENTA NEGRA JUMALA x 25 gr",
+"p": 670.42,
+"uxb": 5,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5766",
+"n": "PIMIENTA NEGRA MOLIDA \"AGRIGENTO\" x 20 gr",
+"p": 895.18,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5767",
+"n": "PROVENZAL \"AGRIGENTO\" x 20 gr",
+"p": 716.48,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5452",
+"n": "REP. BICARBONATO \"ALICANTE\" x 50 gr",
+"p": 664.29,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5776",
+"n": "REP. CANELA MOLIDA \"ALICANTE\" x 25 gr",
+"p": 1553.73,
+"uxb": 12,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5454",
+"n": "REP. COCO RALLADO \"ALICANTE\" x 50 gr",
+"p": 1870.63,
+"uxb": 25,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5774",
+"n": "SAB. DE ALBAHACA / AJO \"ALICANTE\" FLOWPACK 4x7,5gr",
+"p": 1360.83,
+"uxb": 40,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5770",
+"n": "SAB. DE CARNE \"ALICANTE\" FLOWPACK 4x7,5gr",
+"p": 1182.43,
+"uxb": 40,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5775",
+"n": "SAB. DE CREMA / VERDEO \"ALICANTE\" FLOWPACK 4x7,5gr",
+"p": 1360.83,
+"uxb": 40,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5772",
+"n": "SAB. DE FINAS HIERBAS \"ALICANTE\" FLOWPACK 4x7,5gr",
+"p": 1360.83,
+"uxb": 40,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5773",
+"n": "SAB. DE PANC./ HIERBAS \"ALICANTE\" FLOWPACK 4x7,5gr",
+"p": 1360.83,
+"uxb": 40,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "5771",
+"n": "SAB. DE VERDURA \"ALICANTE\" FLOWPACK 4x7,5gr",
+"p": 1182.43,
+"uxb": 40,
+"top": "CONDIMENTOS",
+"sub": "ESPECIAS"
+},
+{
+"cod": "36",
+"n": "SAL ENTREFINA BOLSA TRESAL x 1 Kg",
+"p": 800.57,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "SAL"
+},
+{
+"cod": "35",
+"n": "SAL ENTREFINA ESTUCHE TRESAL x 500 gr",
+"p": 1026.38,
+"uxb": 24,
+"top": "CONDIMENTOS",
+"sub": "SAL"
+},
+{
+"cod": "33",
+"n": "SAL FINA BOLSA TRESAL x 500 gr",
+"p": 464.24,
+"uxb": 20,
+"top": "CONDIMENTOS",
+"sub": "SAL"
+},
+{
+"cod": "34",
+"n": "SAL FINA ESTUCHE TRESAL x 500 gr",
+"p": 1086.38,
+"uxb": 24,
+"top": "CONDIMENTOS",
+"sub": "SAL"
+},
+{
+"cod": "5162",
+"n": "SAL FINA SALERO TRESAL x 500 gr",
+"p": 2192.76,
+"uxb": 15,
+"top": "CONDIMENTOS",
+"sub": "SAL"
+},
+{
+"cod": "37",
+"n": "SAL GRUESA BOLSA TRESAL x 1 Kg",
+"p": 787.94,
+"uxb": 10,
+"top": "CONDIMENTOS",
+"sub": "SAL"
+},
+{
+"cod": "677",
+"n": "SAL GRUESA ESTUCHE TRESAL x 500 gr",
+"p": 993.22,
+"uxb": 24,
+"top": "CONDIMENTOS",
+"sub": "SAL"
+},
+{
+"cod": "2830",
+"n": "SALERO ENTREFINA \"TRESAL\" x 750 gr",
+"p": 2891.24,
+"uxb": 15,
+"top": "CONDIMENTOS",
+"sub": "SAL"
+},
+{
+"cod": "2829",
+"n": "SALERO FINA \"TRESAL\" x 250 gr",
+"p": 1613.78,
+"uxb": 15,
+"top": "CONDIMENTOS",
+"sub": "SAL"
+},
+{
+"cod": "264",
+"n": "SALSA BLANCA JUMALA x 40 gr",
+"p": 164.94,
+"uxb": 5,
+"top": "CONDIMENTOS",
+"sub": "SALSAS"
+},
+{
+"cod": "4375",
+"n": "PATE DE FOIE \"LA BLANCA\" x 90 gr",
+"p": 996.96,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "CARNE CONSERV"
+},
+{
+"cod": "5698",
+"n": "PATE DE FOIE \"SWIFT\" x 90 gr",
+"p": 1052.17,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "CARNE CONSERV"
+},
+{
+"cod": "4374",
+"n": "PICADILLO DE CARNE \"LA BLANCA\" x 90 gr",
+"p": 996.96,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "CARNE CONSERV"
+},
+{
+"cod": "5697",
+"n": "PICADILLO DE CARNE \"SWIFT\" x 90 gr",
+"p": 1052.17,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "CARNE CONSERV"
+},
+{
+"cod": "1363",
+"n": "COCTEL DE CUATRO FRUTAS \"ALCYONE\" x 820gr",
+"p": 3553.19,
+"uxb": 12,
+"top": "CONSERVAS",
+"sub": "FRUTAS CONSERV"
+},
+{
+"cod": "2713",
+"n": "DURAZNO EN MITADES \"REINA DEL VALLE\" x 800 gr",
+"p": 3471.49,
+"uxb": 12,
+"top": "CONSERVAS",
+"sub": "FRUTAS CONSERV"
+},
+{
+"cod": "5636",
+"n": "ATUN DESME. AL NATURAL \"GOMES DA COSTA\" x 170gr",
+"p": 2246.08,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "5635",
+"n": "ATUN DESME. EN ACEITE \"GOMES DA COSTA\" x 170gr",
+"p": 2246.08,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "353",
+"n": "ATUN DESMENUZADO EN ACEITE \"CARACAS\" x 170 gr",
+"p": 1457.8,
+"uxb": 48,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "342",
+"n": "ATUN DESMENUZADO NATURAL \"CARACAS\" x 170 gr",
+"p": 1457.8,
+"uxb": 48,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "5634",
+"n": "ATUN EN TROZOS AL NATURAL \"GOMES DA COSTA\" x 170gr",
+"p": 3126.66,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "5633",
+"n": "ATUN EN TROZOS EN ACEITE \"GOMES DA COSTA\" x 170gr",
+"p": 3126.66,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "5637",
+"n": "CABALLA EN ACEITE \"GOMES DA COSTA\" x 380gr",
+"p": 6137.77,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "485",
+"n": "FILET DE ANCHOA \"DON MARIO\" 30 SOBRES x 3 FILETS",
+"p": 26311.99,
+"uxb": 9,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "591",
+"n": "FILET DE ANCHOA \"DON MARIO\" x 100gr",
+"p": 7135.7,
+"uxb": 12,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "6237",
+"n": "LOMITO DE ATUN AL NATURAL \"E D SUR\" x170gr",
+"p": 2469.17,
+"uxb": 48,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "5991",
+"n": "LOMITO DE ATUN EN ACEITE Y AGUA \"E D SUR\" x170gr",
+"p": 2541.27,
+"uxb": 48,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "3940",
+"n": "LOMITO DE ATUN EN ACEITE Y AGUA \"MAROLIO\" x 170 gr",
+"p": 3872.41,
+"uxb": 48,
+"top": "CONSERVAS",
+"sub": "PESCADO CONSERVA"
+},
+{
+"cod": "5827",
+"n": "EXTRACTO \"INALPA\" x 150 gr",
+"p": 1578.47,
+"uxb": 15,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "5185",
+"n": "PURE DE TOMATE \"ARCOR\" x 530 gr",
+"p": 1126.02,
+"uxb": 12,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "5241",
+"n": "PURE DE TOMATE \"BIG C\" x 1040 gr",
+"p": 1298.17,
+"uxb": 12,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "5284",
+"n": "PURE DE TOMATE \"BIG C\" x 210 gr",
+"p": 343.81,
+"uxb": 18,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "3759",
+"n": "PURE DE TOMATE \"DOÑA PUPA\" x 520 gr",
+"p": 694.78,
+"uxb": 12,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "4868",
+"n": "PURE DE TOMATE MAROLIO x 520 gr",
+"p": 873.43,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "1231",
+"n": "PURE DE TOMATE VIGENTE x 520 gr",
+"p": 694.52,
+"uxb": 12,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "4616",
+"n": "SALSA FILETTO VIGENTE X 520 gr",
+"p": 136.69,
+"uxb": 12,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "5618",
+"n": "SALSA PIZZA \"ARCOR\" x 340 gr",
+"p": 1555.53,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "544",
+"n": "SALSA PIZZA VANOLI x 360 gr",
+"p": 1175.45,
+"uxb": 12,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "5617",
+"n": "SALSA POMAROLA \"ARCOR\" x 340 gr",
+"p": 1555.53,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "5620",
+"n": "SALSA PORTUGUESA \"ARCOR\" x 340 gr",
+"p": 1555.53,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "5622",
+"n": "SALSA TUCO \"ARCOR\" x 340 gr",
+"p": 1555.53,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "5826",
+"n": "TOMATE PERITA \"INALPA\" x 400 gr",
+"p": 1306.78,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "2258",
+"n": "TOMATE TRITURADO PERLAS DE NIEVE x 1KG",
+"p": 1612.95,
+"uxb": 8,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "4867",
+"n": "TOMATE TRITURADO RM X 950 gr",
+"p": 1741.5,
+"uxb": 8,
+"top": "CONSERVAS",
+"sub": "TOMATES CONSERV"
+},
+{
+"cod": "5375",
+"n": "ARVEJAS TETRA \"MONTENEVI\" x 340 gr",
+"p": 607.08,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "349",
+"n": "CHAMPIGNON EN TROZOS \"CARACAS\" x 400 gr",
+"p": 3183.44,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "1432",
+"n": "CHOCLO CREMOSO AMARILLO INALPA x 205 gr",
+"p": 811.54,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "155",
+"n": "CHOCLO CREMOSO BLANCO INALPA x 350 gr",
+"p": 925.2,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "6233",
+"n": "CHOCLO GRANO AMARILLO \"CARACAS\" x 300 gr",
+"p": 1680.09,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "370",
+"n": "CHOCLO GRANO INALPA x 350 gr",
+"p": 1560.22,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "2099",
+"n": "GARBANZO INALPA x 350 gr",
+"p": 869.92,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "5378",
+"n": "GARBANZOS TETRA \"MONTENEVI\" x 340 gr",
+"p": 757.88,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "156",
+"n": "JARDINERA INALPA x 350 gr",
+"p": 1035.96,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "158",
+"n": "LENTEJA INALPA x 350 gr",
+"p": 995.86,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "5376",
+"n": "LENTEJAS TETRA \"MONTENEVI\" x 340 gr",
+"p": 799.55,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "3276",
+"n": "MIX DE ZANAHORIAS Y ARVEJAS INALPA X 205 gr",
+"p": 930.72,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "508",
+"n": "PIMIENTOS MORRONES ENTEROS \"CARACAS\" x 750 gr",
+"p": 5051.22,
+"uxb": 12,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "961",
+"n": "PIMIENTOS MORRONES ENTEROS CARACAS x 185 gr",
+"p": 1883.15,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "4801",
+"n": "PIMIENTOS MORRONES ENTEROS CARACAS x 210 gr",
+"p": 1883.15,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "1289",
+"n": "POROTO EN LATA INALPA x 205 gr",
+"p": 1050.84,
+"uxb": 24,
+"top": "CONSERVAS",
+"sub": "VEG CONSERV"
+},
+{
+"cod": "6349",
+"n": "ROLLO DE PAPEL \"PRACTY ROLL\" ALUMINIO 28cm x 4m",
+"p": 1313.0,
+"uxb": 30,
+"top": "DESCARTABLES",
+"sub": "BOLSAS MULTIUSO"
+},
+{
+"cod": "6348",
+"n": "ROLLO DE PAPEL \"PRACTY ROLL\" FILM 30cm x 15m",
+"p": 1317.78,
+"uxb": 30,
+"top": "DESCARTABLES",
+"sub": "BOLSAS MULTIUSO"
+},
+{
+"cod": "6350",
+"n": "ROLLO DE PAPEL \"PRACTY ROLL\" MANTECA 30cm x 5m",
+"p": 2342.33,
+"uxb": 30,
+"top": "DESCARTABLES",
+"sub": "BOLSAS MULTIUSO"
+},
+{
+"cod": "6291",
+"n": "FILTROS DE PAPEL Nº4 \"LA VIRGINIA\" P/CAFE x 40uni.",
+"p": 4722.07,
+"uxb": 10,
+"top": "DESCARTABLES",
+"sub": "FILTROS DE PAPEL"
+},
+{
+"cod": "6214",
+"n": "DULCE BATATA \"EMETH\" POUCH x 500 gr",
+"p": 1538.15,
+"uxb": 12,
+"top": "DULCES",
+"sub": "DE PASTA"
+},
+{
+"cod": "4385",
+"n": "DULCE BATATA C/CHOC SERRA x 500 GR",
+"p": 1489.37,
+"uxb": 10,
+"top": "DULCES",
+"sub": "DE PASTA"
+},
+{
+"cod": "6215",
+"n": "DULCE BATATA C/CHOC. \"EMETH\" POUCH x 500 gr",
+"p": 1615.32,
+"uxb": 12,
+"top": "DULCES",
+"sub": "DE PASTA"
+},
+{
+"cod": "4384",
+"n": "DULCE BATATA SERRA x 500 GR",
+"p": 1489.37,
+"uxb": 10,
+"top": "DULCES",
+"sub": "DE PASTA"
+},
+{
+"cod": "4383",
+"n": "DULCE MEMBRILLO SERRA x 500 GR",
+"p": 1916.1,
+"uxb": 10,
+"top": "DULCES",
+"sub": "DE PASTA"
+},
+{
+"cod": "5320",
+"n": "DULCE DE LECHE CLASICO \"LS\" x400gr",
+"p": 3632.99,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "DULCE DE LECHE"
+},
+{
+"cod": "5479",
+"n": "DULCE DE LECHE CON STEVIA \"FELICITE\" x 400 gr",
+"p": 8746.91,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "DULCE DE LECHE"
+},
+{
+"cod": "1688",
+"n": "DULCE DE LECHE FLIAR \"FRANZ\" x1Kg",
+"p": 7054.61,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "DULCE DE LECHE"
+},
+{
+"cod": "1721",
+"n": "DULCE DE LECHE FLIAR \"FRANZ\" x400gr",
+"p": 2612.7,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "DULCE DE LECHE"
+},
+{
+"cod": "6104",
+"n": "DULCE DE LECHE LIVIANO \"FRANZ\" x400gr",
+"p": 2482.07,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "DULCE DE LECHE"
+},
+{
+"cod": "2832",
+"n": "DULCE DE LECHE REPOSTERO \"FRANZ\" x 400 gr",
+"p": 2645.68,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "DULCE DE LECHE"
+},
+{
+"cod": "1798",
+"n": "DULCE DE LECHE REPOSTERO \"FRANZ\" x1Kg",
+"p": 7134.37,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "DULCE DE LECHE"
+},
+{
+"cod": "1648",
+"n": "PASTA DULCE \"UNTINA\" FLIAR x400gr",
+"p": 1953.11,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "DULCE DE LECHE"
+},
+{
+"cod": "892",
+"n": "MERMELADA CIRUELA LIGHT POTE EMETH x 420 gr",
+"p": 1020.03,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS DIET"
+},
+{
+"cod": "5480",
+"n": "MERMELADA FRUTILLA LIGHT \"FELICITE\" x 390 gr",
+"p": 7990.92,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS DIET"
+},
+{
+"cod": "5482",
+"n": "MERMELADA FRUTOS ROJOS LIGHT \"FELICITE\" x 390 gr",
+"p": 8550.35,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS DIET"
+},
+{
+"cod": "1817",
+"n": "MERMELADA CIRUELA B/C FRASCO EMETH x 390 gr",
+"p": 2349.06,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "557",
+"n": "MERMELADA CIRUELA FRASCO EMETH x 454 gr",
+"p": 2236.57,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "558",
+"n": "MERMELADA DAMASCO FRASCO EMETH x 454 gr",
+"p": 2236.57,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "562",
+"n": "MERMELADA DURAZNO B/C FRASCO EMETH x 390 gr",
+"p": 2349.06,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "559",
+"n": "MERMELADA DURAZNO FRASCO EMETH x 454 gr",
+"p": 2236.57,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "590",
+"n": "MERMELADA DURAZNO LIGHT POTE EMETH x 420 gr",
+"p": 1020.03,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "555",
+"n": "MERMELADA DURAZNO POTE EMETH x 420 gr",
+"p": 1012.35,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "2543",
+"n": "MERMELADA F. DEL BOSQUE B/C FRASCO \"EMETH\" x 390 g",
+"p": 2541.3,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "563",
+"n": "MERMELADA FRUTILLA B/C FRASCO EMETH x 390 gr",
+"p": 2637.77,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "560",
+"n": "MERMELADA FRUTILLA FRASCO EMETH x 454 gr",
+"p": 2481.52,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "556",
+"n": "MERMELADA FRUTILLA POTE EMETH x 420 gr",
+"p": 1116.98,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "895",
+"n": "MERMELADA FRUTOS DEL BOSQUE FRASCO EMETH x 454 g",
+"p": 2407.02,
+"uxb": 6,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "4395",
+"n": "MERMELADA FRUTOS DEL BOSQUE POTE EMETH x 420 gr",
+"p": 1457.06,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "5878",
+"n": "MERMELADA NARANJA LIGHT \"FELICITE\" x 390 gr",
+"p": 6399.91,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "MERMELADAS REGUL"
+},
+{
+"cod": "5478",
+"n": "MIEL NATURAL \"FELICITE\" x 500 gr",
+"p": 6448.67,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "MIEL"
+},
+{
+"cod": "5477",
+"n": "PASTA DE MANI \"FELCITE\" x 370 gr",
+"p": 4498.2,
+"uxb": 12,
+"top": "DULCES UNTABLES",
+"sub": "PASTA DE MANI"
+},
+{
+"cod": "6284",
+"n": "ACEITU. NEGRAS \"CASTELL\" DP x 100gr",
+"p": 1917.91,
+"uxb": 16,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS NEGRAS"
+},
+{
+"cod": "6283",
+"n": "ACEITU. NEGRAS \"CASTELL\" DP x 180gr",
+"p": 3111.43,
+"uxb": 12,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS NEGRAS"
+},
+{
+"cod": "6285",
+"n": "ACEITU. NEGRAS DESCAR, \"CASTELL\" DP x 80gr",
+"p": 1494.37,
+"uxb": 16,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS NEGRAS"
+},
+{
+"cod": "2676",
+"n": "ACEITUNAS NEGRAS N°1 \"DEL. RIOJANAS\" x 1 kg",
+"p": 12808.67,
+"uxb": 6,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS NEGRAS"
+},
+{
+"cod": "6276",
+"n": "ACEITU. VERDES \"CASTELL\" DP x 100gr",
+"p": 1226.46,
+"uxb": 16,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "6275",
+"n": "ACEITU. VERDES \"CASTELL\" DP x 180gr",
+"p": 2052.57,
+"uxb": 12,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "6274",
+"n": "ACEITU. VERDES \"DON NICANOR\" DP x 170gr",
+"p": 1310.82,
+"uxb": 12,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "6286",
+"n": "ACEITU. VERDES \"DON NICANOR\" DP x 90gr",
+"p": 759.96,
+"uxb": 16,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "3259",
+"n": "ACEITU. VERDES C/CAROZO \"DEL. RIOJANAS\" DP x 180gr",
+"p": 2359.53,
+"uxb": 15,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "2692",
+"n": "ACEITU. VERDES C/CAROZO \"DEL. RIOJANAS\" x 100 gr",
+"p": 1252.48,
+"uxb": 15,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "6277",
+"n": "ACEITU. VERDES DESCAR. \"CASTELL\" DP x 150gr",
+"p": 2230.93,
+"uxb": 12,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "6278",
+"n": "ACEITU. VERDES DESCAR. \"CASTELL\" DP x 80gr",
+"p": 1282.92,
+"uxb": 16,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "6288",
+"n": "ACEITU. VERDES DESCAR. \"DON NICANOR\" DP x 70gr",
+"p": 721.85,
+"uxb": 16,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "4165",
+"n": "ACEITU. VERDES DESCAROZ. \"DEL. RIOJANAS\" x 1 kg",
+"p": 13121.55,
+"uxb": 6,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "6282",
+"n": "ACEITU. VERDES RELLENAS \"CASTELL\" DP x 100gr",
+"p": 1874.01,
+"uxb": 16,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "6281",
+"n": "ACEITU. VERDES RELLENAS \"CASTELL\" DP x 180gr",
+"p": 3022.81,
+"uxb": 12,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "3262",
+"n": "ACEITU. VERDES RELLENAS \"DEL. RIOJANAS\" DP x 180gr",
+"p": 3198.17,
+"uxb": 15,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "6279",
+"n": "ACEITU. VERDES RODAJAS \"CASTELL\" DP x 150gr",
+"p": 2421.91,
+"uxb": 12,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "6280",
+"n": "ACEITU. VERDES RODAJAS \"CASTELL\" DP x 80gr",
+"p": 1430.3,
+"uxb": 16,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "3261",
+"n": "ACEITU. VERDES RODAJAS \"DEL. RIOJANAS\" DP x 150 gr",
+"p": 2347.78,
+"uxb": 15,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "2678",
+"n": "ACEITUNAS VERDES N° 0 \"DEL. RIOJANAS\" x 1 kg",
+"p": 11827.55,
+"uxb": 6,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "2679",
+"n": "ACEITUNAS VERDES N° 1 \"DEL. RIOJANAS\" x 1 kg",
+"p": 8646.98,
+"uxb": 6,
+"top": "ENCURTIDOS",
+"sub": "ACEITUNAS VERDES"
+},
+{
+"cod": "3217",
+"n": "PICKLES EN VINAGRE \"DEL. RIOJANAS\" DP x 180 gr",
+"p": 2399.76,
+"uxb": 15,
+"top": "ENCURTIDOS",
+"sub": "PICKLES"
+},
+{
+"cod": "5626",
+"n": "AZUCAR \"LA PRINCIPAL\" x 1 Kg",
+"p": 1167.44,
+"uxb": 10,
+"top": "ENDULZANTES",
+"sub": "AZUCAR"
+},
+{
+"cod": "5845",
+"n": "AZUCAR \"LEDESMA\" x 1 Kg",
+"p": 1519.3,
+"uxb": 10,
+"top": "ENDULZANTES",
+"sub": "AZUCAR"
+},
+{
+"cod": "5438",
+"n": "AZUCAR \"SIDERAL\" x 1 Kg",
+"p": 1167.44,
+"uxb": 10,
+"top": "ENDULZANTES",
+"sub": "AZUCAR"
+},
+{
+"cod": "5945",
+"n": "AZUCAR IMPALPABLE \"EMETH\" x 250gr",
+"p": 827.9,
+"uxb": 12,
+"top": "ENDULZANTES",
+"sub": "AZUCAR"
+},
+{
+"cod": "5989",
+"n": "AZUCAR LIGHT \"HILERET\" x 500gr",
+"p": 3107.35,
+"uxb": 9,
+"top": "ENDULZANTES",
+"sub": "EDULCORANTES"
+},
+{
+"cod": "5503",
+"n": "EDULCORANTE \"HILERET\" MATE x 200ml",
+"p": 2762.15,
+"uxb": 9,
+"top": "ENDULZANTES",
+"sub": "EDULCORANTES"
+},
+{
+"cod": "5502",
+"n": "EDULCORANTE \"HILERET\" STEVIA 50 SOB. x 0.8gr",
+"p": 2996.7,
+"uxb": 8,
+"top": "ENDULZANTES",
+"sub": "EDULCORANTES"
+},
+{
+"cod": "5501",
+"n": "EDULCORANTE \"HILERET\" SWEET 50 SOB. x 0.8gr",
+"p": 2549.84,
+"uxb": 8,
+"top": "ENDULZANTES",
+"sub": "EDULCORANTES"
+},
+{
+"cod": "5499",
+"n": "EDULCORANTE CLAS. \"HILERET\" FORTE 100 SOB. x 0,8gr",
+"p": 4124.35,
+"uxb": 8,
+"top": "ENDULZANTES",
+"sub": "EDULCORANTES"
+},
+{
+"cod": "5500",
+"n": "EDULCORANTE CLAS. \"HILERET\" FORTE x 250ml",
+"p": 2754.14,
+"uxb": 9,
+"top": "ENDULZANTES",
+"sub": "EDULCORANTES"
+},
+{
+"cod": "6100",
+"n": "EDULCORANTE LIQUIDO \"DOMINO\" CLASICO x 200ml",
+"p": 2067.36,
+"uxb": 6,
+"top": "ENDULZANTES",
+"sub": "EDULCORANTES"
+},
+{
+"cod": "6086",
+"n": "EDULCORANTE LIQUIDO \"EL POCILLO\" CLASICO x 180ml",
+"p": 1619.38,
+"uxb": 6,
+"top": "ENDULZANTES",
+"sub": "EDULCORANTES"
+},
+{
+"cod": "6326",
+"n": "BONDIOLA FET. \"LARIO\" x 120gr",
+"p": 4644.12,
+"uxb": 10,
+"top": "FIAMBRES",
+"sub": "FETEADO"
+},
+{
+"cod": "6329",
+"n": "FIAMBRE COCIDO DE PALETA FET. \"66\" x 150gr",
+"p": 2062.51,
+"uxb": 10,
+"top": "FIAMBRES",
+"sub": "FETEADO"
+},
+{
+"cod": "6323",
+"n": "JAMON CRUDO FET. \"LARIO\" x 120gr",
+"p": 5902.05,
+"uxb": 10,
+"top": "FIAMBRES",
+"sub": "FETEADO"
+},
+{
+"cod": "6322",
+"n": "SALAME MILAN FET. \"LARIO\" x 150gr",
+"p": 4640.66,
+"uxb": 10,
+"top": "FIAMBRES",
+"sub": "FETEADO"
+},
+{
+"cod": "6328",
+"n": "SALAME P/F FET. \"66\" x 120gr",
+"p": 2938.04,
+"uxb": 10,
+"top": "FIAMBRES",
+"sub": "FETEADO"
+},
+{
+"cod": "6313",
+"n": "JAMON COCIDO \"LARIO\" x 300gr",
+"p": 5597.52,
+"uxb": 12,
+"top": "FIAMBRES",
+"sub": "PIEZAS"
+},
+{
+"cod": "6308",
+"n": "MORTADELA BOLOGNA \"LARIO\" x 300gr",
+"p": 3356.78,
+"uxb": 12,
+"top": "FIAMBRES",
+"sub": "PIEZAS"
+},
+{
+"cod": "4707",
+"n": "MORTADELA FAMILIAR \"RECREO\" x 380 gr",
+"p": 3679.04,
+"uxb": 30,
+"top": "FIAMBRES",
+"sub": "PIEZAS"
+},
+{
+"cod": "6312",
+"n": "SALCHICHON PRIMAVERA \"LARIO\" x 300gr",
+"p": 2818.65,
+"uxb": 12,
+"top": "FIAMBRES",
+"sub": "PIEZAS"
+},
+{
+"cod": "6058",
+"n": "CAPELETTINI CARNE \"GIACOMO\" x 500 gr",
+"p": 5086.13,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "ESPECIALES"
+},
+{
+"cod": "6060",
+"n": "CAPELETTINI JYQ \"GIACOMO\" x 500 gr",
+"p": 5086.13,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "ESPECIALES"
+},
+{
+"cod": "6059",
+"n": "CAPELETTINI VERDURA \"GIACOMO\" x 500 gr",
+"p": 5086.13,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "ESPECIALES"
+},
+{
+"cod": "4511",
+"n": "FIDEOS AL HUEVO \"LA BUONA PASTA\" x400g",
+"p": 2600.66,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "ESPECIALES"
+},
+{
+"cod": "5402",
+"n": "FIDEOS AL HUEVO CORTE CINTA \"LA BUONA PASTA\" x400g",
+"p": 2677.71,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "ESPECIALES"
+},
+{
+"cod": "5403",
+"n": "FIDEOS AL HUEVO PAPPARDELLE \"LA BUONA PASTA\" x400g",
+"p": 2677.71,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "ESPECIALES"
+},
+{
+"cod": "5399",
+"n": "FIDEOS DE ALBAHACA \"LA BUONA PASTA\" x400g",
+"p": 2677.71,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "ESPECIALES"
+},
+{
+"cod": "5111",
+"n": "FIDEOS DE ESPINACA/MORRON \"LA BUONA PASTA\" x400g",
+"p": 2677.71,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "ESPECIALES"
+},
+{
+"cod": "777",
+"n": "FIDEOS CELENTANO \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "197",
+"n": "FIDEOS CODITOS \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "187",
+"n": "FIDEOS CODO \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "4937",
+"n": "FIDEOS CODO GUSTO AL DENTE x 500 gr",
+"p": 760.75,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "198",
+"n": "FIDEOS CORNETIN \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "192",
+"n": "FIDEOS DEDALES \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "386",
+"n": "FIDEOS DEDALITOS \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "5960",
+"n": "FIDEOS MOSTACHOL \"MATARAZZO\" x 500gr",
+"p": 1784.19,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "4938",
+"n": "FIDEOS MOSTACHOL GUSTO AL DENTE x 500 gr",
+"p": 760.75,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "195",
+"n": "FIDEOS MOSTACHOL LISO \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "194",
+"n": "FIDEOS MOSTACHOL RAYADO \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "6290",
+"n": "FIDEOS MOSTACHOL RAYADO \"TERRABUSI\" 3 VEG. x 500gr",
+"p": 1397.62,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "2606",
+"n": "FIDEOS MOÑO \"SOL PAMPEANO\" x 500 gr",
+"p": 1220.4,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "5324",
+"n": "FIDEOS RIGATONI GUSTO AL DENTE x 500 gr",
+"p": 760.75,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "196",
+"n": "FIDEOS RIGATTIS \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "3510",
+"n": "FIDEOS SOL PAMPEANO MOSTACHOL RAYADO TRISABOR 12",
+"p": 1133.22,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "5958",
+"n": "FIDEOS TIRABUZON \"MATARAZZO\" x 500gr",
+"p": 1784.19,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "200",
+"n": "FIDEOS TIRABUZON \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "4202",
+"n": "FIDEOS TIRABUZON C/VEGETAL \"SOL PAMPEANO\" x 500 gr",
+"p": 1133.22,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "4939",
+"n": "FIDEOS TIRABUZON GUSTO AL DENTE x 500 gr",
+"p": 760.75,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "GUISEROS"
+},
+{
+"cod": "814",
+"n": "FIDEOS FORATI \"SOL PAMPEANO\" x 500 gr",
+"p": 958.88,
+"uxb": 20,
+"top": "FIDEOS SECOS",
+"sub": "LARGOS"
+},
+{
+"cod": "5959",
+"n": "FIDEOS SPAGHETTI \"MATARAZZO\" x 500gr",
+"p": 1784.19,
+"uxb": 20,
+"top": "FIDEOS SECOS",
+"sub": "LARGOS"
+},
+{
+"cod": "5623",
+"n": "FIDEOS SPAGUETTIS \"ALDENTE\" x 500 gr",
+"p": 759.59,
+"uxb": 20,
+"top": "FIDEOS SECOS",
+"sub": "LARGOS"
+},
+{
+"cod": "369",
+"n": "FIDEOS SPAGUETTIS \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 20,
+"top": "FIDEOS SECOS",
+"sub": "LARGOS"
+},
+{
+"cod": "4936",
+"n": "FIDEOS SPAGUETTIS GUSTO AL DENTE x 500 gr",
+"p": 760.75,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "LARGOS"
+},
+{
+"cod": "199",
+"n": "FIDEOS TALLARIN \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 20,
+"top": "FIDEOS SECOS",
+"sub": "LARGOS"
+},
+{
+"cod": "5224",
+"n": "FIDEOS TALLARIN GUSTO AL DENTE x 500 gr",
+"p": 760.75,
+"uxb": 12,
+"top": "FIDEOS SECOS",
+"sub": "LARGOS"
+},
+{
+"cod": "476",
+"n": "FIDEOS AVE MARIA \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "SOPEROS"
+},
+{
+"cod": "5821",
+"n": "FIDEOS CABELLO DE ANGEL \"SOL PAMPEANO\" x 500 gr",
+"p": 871.7,
+"uxb": 15,
+"top": "FIDEOS SECOS",
+"sub": "SOPEROS"
+},
+{
+"cod": "4968",
+"n": "BARRA DE ARROZ CHOCOLATE \"CROWIE\" 3 x 12 gr",
+"p": 1226.33,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "ARROZ"
+},
+{
+"cod": "4969",
+"n": "BARRA DE ARROZ FRUTILLA \"CROWIE\" 3 x 12 gr",
+"p": 1226.33,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "ARROZ"
+},
+{
+"cod": "4970",
+"n": "BARRA DE ARROZ MARROC CON MANI \"CROWIE\" 3 x 12 gr",
+"p": 1226.33,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "ARROZ"
+},
+{
+"cod": "2598",
+"n": "GALLETA DE ARROZ CLASICAS \"RISKY-DIT\" x100gr",
+"p": 1217.55,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "ARROZ"
+},
+{
+"cod": "2596",
+"n": "GALLETA DE ARROZ DULCE \"RISKY-DIT\" x100gr",
+"p": 1217.55,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "ARROZ"
+},
+{
+"cod": "2597",
+"n": "GALLETA DE ARROZ S/SAL \"RISKY-DIT\" x100gr",
+"p": 1217.55,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "ARROZ"
+},
+{
+"cod": "6206",
+"n": "BIZCOCHOS AGRIDULCES \"9 DE ORO\" x 200gr",
+"p": 1312.74,
+"uxb": 20,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "6207",
+"n": "BIZCOCHOS AZUCARADOS \"9 DE ORO\" x 210gr",
+"p": 1312.74,
+"uxb": 28,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "1582",
+"n": "BIZCOCHOS CLASICO EL REY x 160 gr",
+"p": 1638.8,
+"uxb": 21,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "6205",
+"n": "BIZCOCHOS CLASICOS \"9 DE ORO\" x 200gr",
+"p": 1312.74,
+"uxb": 24,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "1583",
+"n": "BIZCOCHOS QUESO EL REY x 160 gr",
+"p": 1638.8,
+"uxb": 21,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "4290",
+"n": "CINTITAS CHEDDAR \"TOSTEX\" x125gr",
+"p": 1357.78,
+"uxb": 13,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "3564",
+"n": "CINTITAS CLASICAS \"TOSTEX\" x125gr",
+"p": 1357.78,
+"uxb": 13,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "3566",
+"n": "CINTITAS JAMON \"TOSTEX\" x125gr",
+"p": 1357.78,
+"uxb": 13,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "4292",
+"n": "CINTITAS PIZZA \"TOSTEX\" x125gr",
+"p": 1357.78,
+"uxb": 13,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "5068",
+"n": "CINTITAS PROVOLETA \"TOSTEX\" x125gr",
+"p": 1357.78,
+"uxb": 13,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "3565",
+"n": "CINTITAS QUESO \"TOSTEX\" x125gr",
+"p": 1357.78,
+"uxb": 13,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "3567",
+"n": "CINTITAS SEMILLAS \"TOSTEX\" x125gr",
+"p": 1357.78,
+"uxb": 13,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "6262",
+"n": "CRACKERS \"PASEO\" x 300gr",
+"p": 1425.83,
+"uxb": 14,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "6263",
+"n": "CRACKERS 8 SEMILLAS \"PASEO\" x 300gr",
+"p": 1770.27,
+"uxb": 14,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "3458",
+"n": "CRACKERS TRIPACK PINDY X 306 gr",
+"p": 1341.49,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "6238",
+"n": "GALLETITA SANDWICH \"LEIVA\" x 330 gr",
+"p": 1511.29,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "316",
+"n": "GALLETITA SIN SAL FERRARIS x 300 gr",
+"p": 1809.51,
+"uxb": 8,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "318",
+"n": "GALLETITA SIN SAL FERRARIS x 400 gr",
+"p": 2270.71,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "5710",
+"n": "GALLETITAS SERRANITAS \"ARCOR\" x 315 gr",
+"p": 1764.72,
+"uxb": 14,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "2092",
+"n": "GRASITA SALADA 100% VEGETAL DON SATUR 170/200 gr",
+"p": 1302.9,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "1068",
+"n": "GRASITA SALADA DON SATUR x 200 gr",
+"p": 1302.9,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "782",
+"n": "GRISIN CLASICO VENEZIANA x 180 gr",
+"p": 1800.15,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "1833",
+"n": "GRISIN MULTICEREAL VENEZIANA x 180 gr",
+"p": 1800.15,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "4491",
+"n": "MARINERAS CON SAL \"FERRARIS\" x 300 gr",
+"p": 1784.91,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "4493",
+"n": "MARINERAS SALVADO \"FERRARIS\" x 300 gr",
+"p": 1784.91,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "4494",
+"n": "MARINERAS SEMILLAS \"FERRARIS\" x 300 gr",
+"p": 1784.91,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "4492",
+"n": "MARINERAS SIN SAL \"FERRARIS\" x 300 gr",
+"p": 1784.91,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "CRACKERS"
+},
+{
+"cod": "842",
+"n": "ANILLITOS LARA X 1KG",
+"p": 3427.83,
+"uxb": 4,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5246",
+"n": "BIZCOCHITO MATERO LARA X 1KG",
+"p": 3527.92,
+"uxb": 5,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5719",
+"n": "GALLETITA \"KUKINA\" BLACK x 50 gr",
+"p": 342.5,
+"uxb": 61,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5718",
+"n": "GALLETITA \"KUKINA\" CHIPS DE CHOCOLATE x 50 gr",
+"p": 342.5,
+"uxb": 61,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5720",
+"n": "GALLETITA \"KUKINA\" CHIPS DE CONFITES x 50 gr",
+"p": 342.5,
+"uxb": 61,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5357",
+"n": "GALLETITA \"KUKINA\" RELLENA AMERICANA x 65 gr",
+"p": 307.06,
+"uxb": 58,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5356",
+"n": "GALLETITA \"KUKINA\" RELLENA FRUTILLA x 65 gr",
+"p": 307.06,
+"uxb": 58,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5504",
+"n": "GALLETITA \"PEPITOS\" x 119 gr",
+"p": 1837.5,
+"uxb": 60,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5507",
+"n": "GALLETITA \"TERRABUSI\" VARIEDAD x 390 gr",
+"p": 2939.99,
+"uxb": 20,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5569",
+"n": "GALLETITA 10 SEMILLAS M. NATURAL \"OKEBON\" x 231gr",
+"p": 2504.78,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5475",
+"n": "GALLETITA AVELLANA Y CHOCOLATE \"FELICITE\" x 200 gr",
+"p": 2457.0,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4006",
+"n": "GALLETITA AVENA C/CHIPS \"PAMELA\" x 180 gr",
+"p": 1437.84,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3599",
+"n": "GALLETITA AVENA Y ARANDANOS \"TOSTEX\" x270gr",
+"p": 1995.89,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3598",
+"n": "GALLETITA AVENA Y CHIPS DE CHOC. \"TOSTEX\" x270gr",
+"p": 1995.89,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4007",
+"n": "GALLETITA AVENA Y COCO \"PAMELA\" x 180 gr",
+"p": 1261.39,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4303",
+"n": "GALLETITA AVENA Y MIEL \"TOSTEX\" x270gr",
+"p": 1995.89,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3563",
+"n": "GALLETITA AVENA Y PASAS \"TOSTEX\" x270gr",
+"p": 1995.89,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5568",
+"n": "GALLETITA AVENA/CACAO M. NATURAL \"OKEBON\" x 240gr",
+"p": 2504.78,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5563",
+"n": "GALLETITA AVENA/PASAS M.NATURAL \"OKEBON\" x 232gr",
+"p": 2504.78,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1699",
+"n": "GALLETITA C/CHIP CHOC. PAMELA x 45 gr",
+"p": 444.43,
+"uxb": 32,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1769",
+"n": "GALLETITA C/CHIP DONINAS x 200 gr",
+"p": 2692.02,
+"uxb": 20,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5474",
+"n": "GALLETITA C/CHIPS DE CHOCOLATE \"FELICITE\" x 200 gr",
+"p": 2457.0,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5805",
+"n": "GALLETITA C/CHIPS GIROTONDO \"OKEBON\" x 214gr",
+"p": 2083.72,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1771",
+"n": "GALLETITA C/SEMILLAS DONINAS x 200 gr",
+"p": 2692.02,
+"uxb": 20,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "6084",
+"n": "GALLETITA CARAMELO \"FULBITO\" x 120 gr",
+"p": 365.62,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5040",
+"n": "GALLETITA CHIPS DDL GRANIZADO \"TOSTEX\" x270gr",
+"p": 1853.3,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4300",
+"n": "GALLETITA CHIPS DE CHOCOLATE \"TOSTEX\" x270gr",
+"p": 1853.3,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4304",
+"n": "GALLETITA CHIPS DE COLORES \"TOSTEX\" x270gr",
+"p": 2032.65,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5806",
+"n": "GALLETITA CHOCOLATADA GIROTONDO \"OKEBON\" x 245gr",
+"p": 2083.72,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4047",
+"n": "GALLETITA CHOCOLATE \"PAMELA\" x 180 gr",
+"p": 1043.08,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "2477",
+"n": "GALLETITA CHOCOLATE \"PAMELA\" x 220 gr",
+"p": 1329.15,
+"uxb": 24,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5400",
+"n": "GALLETITA COCO \"PARNOR\" x 170 gr",
+"p": 998.97,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1812",
+"n": "GALLETITA COCO PAMELA x 180 gr",
+"p": 1071.86,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1895",
+"n": "GALLETITA COCO PAMELA x 45 gr",
+"p": 379.07,
+"uxb": 32,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "643",
+"n": "GALLETITA COQUITOS \"PARNOR\" x 170 gr",
+"p": 1086.47,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5565",
+"n": "GALLETITA D/LECHE \"OKEBON\" x 165gr",
+"p": 1307.92,
+"uxb": 24,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5564",
+"n": "GALLETITA D/LECHE \"OKEBON\" x 273gr",
+"p": 2002.5,
+"uxb": 18,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5567",
+"n": "GALLETITA D/LECHE CON DDL \"OKEBON\" x 273gr",
+"p": 2002.5,
+"uxb": 18,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1813",
+"n": "GALLETITA LIMON PAMELA x 180 gr",
+"p": 1071.86,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1628",
+"n": "GALLETITA LIMON PAMELA x 45 gr",
+"p": 379.07,
+"uxb": 32,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5296",
+"n": "GALLETITA MANTECA \"AIRES DE LUJAN\" x 180 gr",
+"p": 856.13,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1811",
+"n": "GALLETITA MANTECA PAMELA x 180 gr",
+"p": 1071.86,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4955",
+"n": "GALLETITA MANTEQUITAS TM X 200G",
+"p": 1538.48,
+"uxb": 20,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5476",
+"n": "GALLETITA NARANJA \"FELICITE\" x 200 gr",
+"p": 3197.87,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5570",
+"n": "GALLETITA NARANJA/CHIPS M.NATURAL \"OKEBON\" x 238gr",
+"p": 2504.78,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4959",
+"n": "GALLETITA NARANJITAS TM X 250G",
+"p": 1538.48,
+"uxb": 22,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3525",
+"n": "GALLETITA RELLENAS CHOCOLATE DALE X 81 gr",
+"p": 583.21,
+"uxb": 36,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1701",
+"n": "GALLETITA RELLENAS CHOCOLATE PAMELA x 97/84 gr",
+"p": 676.77,
+"uxb": 36,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3460",
+"n": "GALLETITA RELLENAS FRUTILLA \"DALE\" x 81 gr",
+"p": 583.21,
+"uxb": 36,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3461",
+"n": "GALLETITA RELLENAS VAINILLA DALE X 81 gr",
+"p": 583.21,
+"uxb": 36,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1700",
+"n": "GALLETITA RELLENAS VAINILLA PAMELA x 97/84 gr",
+"p": 725.46,
+"uxb": 36,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1627",
+"n": "GALLETITA SCONES PAMELA x 180 gr",
+"p": 1071.86,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "642",
+"n": "GALLETITA SUAVECITAS \"PARNOR\" x 140 gr",
+"p": 1086.47,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "2495",
+"n": "GALLETITA SURTIDAS ZUPAY x 350 gr",
+"p": 1909.86,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3773",
+"n": "GALLETITA VAINILLA \"CUCHUFLITO\" x 350 gr",
+"p": 849.24,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5807",
+"n": "GALLETITA VAINILLA GIROTONDO \"OKEBON\" x 224gr",
+"p": 2083.72,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5808",
+"n": "GALLETITA VAINILLA PANAL \"OKEBON\" x 222gr",
+"p": 2075.44,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1069",
+"n": "GRASITA DULCE DON SATUR x 200 gr",
+"p": 1302.9,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1891",
+"n": "GRASITA NEGRITO DON SATUR x 200 gr",
+"p": 1302.9,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4016",
+"n": "LARGUITAS DE HOJALDRE \"MAFALDA\" x 150 gr",
+"p": 1116.4,
+"uxb": 18,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5003",
+"n": "MADALENAS \"PAMELA\" BAÑADAS C/DDL Y GRANAS x 210 gr",
+"p": 2334.22,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5429",
+"n": "MADALENAS \"PAMELA\" MARMOLADAS x 200 grs",
+"p": 2035.29,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4270",
+"n": "MAGDALENA CHOC. C/DDL \"DON SATUR\" x220gr",
+"p": 2223.6,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3175",
+"n": "MAGDALENA MARMOLADA \"DON SATUR\" x200gr",
+"p": 2223.6,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4272",
+"n": "MAGDALENA VAINILLA C/CHIPS CHOC.\"DON SATUR\" x200gr",
+"p": 2223.6,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4271",
+"n": "MAGDALENA VAINILLA DON SATUR x200gr",
+"p": 2223.6,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4314",
+"n": "MAGDALENA VAINILLA. C/DDL \"DON SATUR\" x220gr",
+"p": 2223.6,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1997",
+"n": "MANTEQUITAS \"ZUPAY\" x 350 gr",
+"p": 1747.89,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "308",
+"n": "MEDALLON C/CHIP FERRARIS x 350 gr",
+"p": 1932.07,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1373",
+"n": "MEDALLON MARMOLADO FERRARIS x 350 gr",
+"p": 1932.07,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "496",
+"n": "MOROCHITAS \"PARNOR\" x 140 gr",
+"p": 998.97,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "2870",
+"n": "OBLEA BANANA SPLIT \"ZUPAY\" x 100 gr",
+"p": 742.35,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "250",
+"n": "OBLEA CHOCOLATE ZUPAY x 100 gr",
+"p": 742.35,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4098",
+"n": "OBLEA CHOCOLATE AGRUPADAS \"OBLITA\" x 50 gr x 4 un.",
+"p": 1929.99,
+"uxb": 24,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "2871",
+"n": "OBLEA DULCE DE LECHE \"ZUPAY\" x 100 gr",
+"p": 742.35,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5954",
+"n": "OBLEA FRUTILLA \"OBLITA\" x 100 gr",
+"p": 965.0,
+"uxb": 48,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5022",
+"n": "OBLEA FRUTILLA AGRUPADAS \"OBLITA\" x 50 gr x 4 un.",
+"p": 1929.99,
+"uxb": 24,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "247",
+"n": "OBLEA FRUTILLA ZUPAY x 100 gr",
+"p": 742.35,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "249",
+"n": "OBLEA LIMON ZUPAY x 100 gr",
+"p": 742.35,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5404",
+"n": "OBLEA VAINILLA \"OBLITA\" x 100 gr",
+"p": 965.0,
+"uxb": 48,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4099",
+"n": "OBLEA VAINILLA AGRUPADAS \"OBLITA\" x 50 gr x 4 un.",
+"p": 1929.99,
+"uxb": 24,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "248",
+"n": "OBLEA VAINILLA ZUPAY x 100 gr",
+"p": 742.35,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "15",
+"n": "PALMERITAS DON RAUL x 200 gr",
+"p": 1902.26,
+"uxb": 20,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3400",
+"n": "PASTA FROLA DE MEMBRILLO \"AIRES DE LUJAN\" x 50 gr",
+"p": 333.63,
+"uxb": 40,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "2038",
+"n": "PEPAS \"DON SATUR\" x 300 gr",
+"p": 1516.69,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5437",
+"n": "PEPAS DE MEMBRILLO \"TOCOÑATO\" x 1 Kg",
+"p": 3055.56,
+"uxb": 5,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "6154",
+"n": "PEPAS DE MEMBRILLO \"TOCOÑATO\" x 400 gr",
+"p": 1230.92,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "6223",
+"n": "PEPAS DE MEMBRILLO AZUCARADAS \"TOCOÑATO\" x 400 gr",
+"p": 1428.75,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "6155",
+"n": "PEPAS DE MEMBRILLO C/CHIPS \"TOCOÑATO\" x 400 gr",
+"p": 1543.03,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "702",
+"n": "PEPAS LARA x 1 Kg",
+"p": 3678.81,
+"uxb": 5,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4424",
+"n": "PEPAS MEMBRILLO \"AIRES DE LUJAN\" x 180 gr",
+"p": 734.21,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "494",
+"n": "PEPITAS \"PARNOR\" x 160 gr",
+"p": 998.97,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1810",
+"n": "PITILLOS BAÑADOS EN CHOCOLATE x 200gr",
+"p": 3419.24,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "5258",
+"n": "PITUSAS BLACK \"PARNOR\" x 130 gr",
+"p": 1070.64,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "579",
+"n": "PITUSAS CHOCOLATE \"PARNOR\" x 300 gr",
+"p": 1915.07,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "489",
+"n": "PITUSAS CHOCOLATE PARNOR x 160 gr",
+"p": 1070.64,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "491",
+"n": "PITUSAS FRUTILLA \"PARNOR\" x 160 gr",
+"p": 1070.64,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "581",
+"n": "PITUSAS FRUTILLA \"PARNOR\" x 300 gr",
+"p": 1915.07,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3026",
+"n": "PITUSAS JALEA DE FRAMBUESA \"PARNOR\" x 140 gr",
+"p": 1070.64,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "492",
+"n": "PITUSAS LIMON \"PARNOR\" x 160 gr",
+"p": 1070.64,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3025",
+"n": "PITUSAS MERENGUE \"PARNOR\" x 120 gr",
+"p": 1070.64,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "578",
+"n": "PITUSAS MOUSE \"PARNOR\" x 160 gr",
+"p": 1070.64,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "580",
+"n": "PITUSAS VAINILLA \"PARNOR\" x 300 gr",
+"p": 1915.07,
+"uxb": 16,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "490",
+"n": "PITUSAS VAINILLA PARNOR x 160 gr",
+"p": 1070.64,
+"uxb": 30,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1535",
+"n": "POLVORONES C/CHIPS NEGRO LARA x 800 gr",
+"p": 3678.81,
+"uxb": 5,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "843",
+"n": "POLVORONES LARA COCO X 1KG",
+"p": 3427.83,
+"uxb": 4,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "708",
+"n": "POLVORONES LARA LIMON X 1KG",
+"p": 3427.83,
+"uxb": 4,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "707",
+"n": "POLVORONES LARA NARANJA X 1KG",
+"p": 3427.83,
+"uxb": 4,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "1585",
+"n": "SCONES LARA x 1 Kg",
+"p": 3678.81,
+"uxb": 5,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "4015",
+"n": "TRIANGULITOS DE HOJALDRE \"MAFALDA\" x 150 gr",
+"p": 1116.29,
+"uxb": 18,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "482",
+"n": "VAINILLAS LARA x 1 Kg",
+"p": 5076.9,
+"uxb": 4,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "481",
+"n": "VAINILLAS LARA x 250 gr",
+"p": 1398.36,
+"uxb": 15,
+"top": "GALLETITAS",
+"sub": "DULCES"
+},
+{
+"cod": "3",
+"n": "TOSTADAS BRIOCHADAS FITZ ROY x 200 gr",
+"p": 1502.19,
+"uxb": 6,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "5341",
+"n": "TOSTADAS DE ARROZ CLASICA \"FELICITE\" 110 gr",
+"p": 1773.71,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "2599",
+"n": "TOSTADAS DE ARROZ CLASICAS \"RISKY - DIT\" x150gr",
+"p": 1527.85,
+"uxb": 24,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "2655",
+"n": "TOSTADAS DE ARROZ DULCE \"RISKY-DIT\" x150gr",
+"p": 1527.85,
+"uxb": 24,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "5342",
+"n": "TOSTADAS DE ARROZ MULTISEMILLAS \"FELICITE\" 110 gr",
+"p": 1773.71,
+"uxb": 10,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "2654",
+"n": "TOSTADAS DE ARROZ S/SAL \"RISKY-DIT\" x150gr",
+"p": 1527.85,
+"uxb": 24,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "3768",
+"n": "TOSTADAS DULCES \"ALIMENTOS NATURALES\" x 200 gr",
+"p": 1419.79,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "8",
+"n": "TOSTADAS DULCES FITZ ROY x 200 gr",
+"p": 1313.38,
+"uxb": 6,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "3770",
+"n": "TOSTADAS LIGHT \"ALIMENTOS NATURALES\" x 200 gr",
+"p": 1514.04,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "5",
+"n": "TOSTADAS LIGHT 0% FITZ ROY x 200 gr",
+"p": 1313.49,
+"uxb": 6,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "3769",
+"n": "TOSTADAS S/SAL \"ALIMENTOS NATURALES\" x 200 gr",
+"p": 1514.04,
+"uxb": 12,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "7",
+"n": "TOSTADAS S/SAL PLUS FITZ ROY x 200 gr",
+"p": 1154.34,
+"uxb": 6,
+"top": "GALLETITAS",
+"sub": "TOSTADAS"
+},
+{
+"cod": "5360",
+"n": "ALFAJOR DE ARROZ \"FELICITE\" DDL x22g",
+"p": 733.32,
+"uxb": 144,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "5362",
+"n": "ALFAJOR DE ARROZ \"FELICITE\" MARROC x22g",
+"p": 733.32,
+"uxb": 144,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "3491",
+"n": "ALFAJOR RELL. SABOR CHOCOLATE \"FULBITO\" x 30 gr",
+"p": 225.61,
+"uxb": 44,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "5678",
+"n": "ALFAJOR RELL. SABOR MANI \"FULBITO\" x 30 gr",
+"p": 228.84,
+"uxb": 44,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "2413",
+"n": "ALFAJOR SIMPLE \"GUAYMALLEN\" BLANCO D/DDL x38gr",
+"p": 307.82,
+"uxb": 40,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "2414",
+"n": "ALFAJOR SIMPLE \"GUAYMALLEN\" CHOCOLATE C/DDL x38gr",
+"p": 307.82,
+"uxb": 40,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "2415",
+"n": "ALFAJOR SIMPLE \"GUAYMALLEN\" FRUTA D/MEMB. x38gr",
+"p": 307.82,
+"uxb": 40,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "6065",
+"n": "ALFAJOR SIMPLE BLANCO \"PAMELA\" x 35 gr",
+"p": 346.39,
+"uxb": 36,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "2416",
+"n": "ALFAJOR TRIPLE \"GUAYMALLEN\" BLANCO D/DLL x70gr",
+"p": 513.03,
+"uxb": 24,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "2417",
+"n": "ALFAJOR TRIPLE \"GUAYMALLEN\" CHOCOLATE C/DDL x70gr",
+"p": 513.03,
+"uxb": 24,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "6067",
+"n": "ALFAJOR TRIPLE BLANCO \"PAMELA\" x 60 gr",
+"p": 560.05,
+"uxb": 24,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "6068",
+"n": "ALFAJOR TRIPLE NEGRO \"PAMELA\" x 60 gr",
+"p": 560.05,
+"uxb": 24,
+"top": "GOLOSINAS",
+"sub": "ALFAJORES"
+},
+{
+"cod": "5828",
+"n": "AVENA INSTANTANEA \"TOSTEX\" x 300 gr",
+"p": 1390.66,
+"uxb": 8,
+"top": "HARINAS Y DERIVA",
+"sub": "AVENA"
+},
+{
+"cod": "6090",
+"n": "MEZCLA P/ BROWNIE CHOCOLATE \"EXQUISITA\" x 425gr",
+"p": 4826.92,
+"uxb": 12,
+"top": "HARINAS Y DERIVA",
+"sub": "DERIVADOS HARINA"
+},
+{
+"cod": "5966",
+"n": "MEZCLA P/PIZZA \"LUCCHETTI\" x 850gr",
+"p": 2906.06,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "DERIVADOS HARINA"
+},
+{
+"cod": "6204",
+"n": "MEZCLA P/PIZZA \"PUREZA\" SIN TACC x 500gr",
+"p": 3667.83,
+"uxb": 14,
+"top": "HARINAS Y DERIVA",
+"sub": "DERIVADOS HARINA"
+},
+{
+"cod": "5961",
+"n": "PAN RALLADO \"PREFERIDO\" x 1kg",
+"p": 3067.03,
+"uxb": 9,
+"top": "HARINAS Y DERIVA",
+"sub": "DERIVADOS HARINA"
+},
+{
+"cod": "4143",
+"n": "HARINA DE MAIZ BARONESA x 1 Kg",
+"p": 950.17,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINA DE MAIZ"
+},
+{
+"cod": "5674",
+"n": "HARINA DE MAIZ C/RAPIDA \"ELIO\" x 500 gr",
+"p": 835.13,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINA DE MAIZ"
+},
+{
+"cod": "3790",
+"n": "HARINA DE MAIZ COCCION RAPIDA \"BARONESA\" x 500 gr",
+"p": 642.95,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINA DE MAIZ"
+},
+{
+"cod": "5186",
+"n": "POLENTA INSTANTANEA \"PRESTO PRONTA\" x 490 gr",
+"p": 1697.99,
+"uxb": 30,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINA DE MAIZ"
+},
+{
+"cod": "3230",
+"n": "HARINA 000 \"MOLINO VENADO TUERTO\" X 1 Kg",
+"p": 906.78,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS DE TRIGO"
+},
+{
+"cod": "3299",
+"n": "HARINA 0000 \"MOLINO VENADO TUERTO\" x 1 Kg",
+"p": 1065.8,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS DE TRIGO"
+},
+{
+"cod": "6200",
+"n": "HARINA 0000 \"PUREZA\" ULTRA REFINADA x 1kg",
+"p": 1410.67,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS DE TRIGO"
+},
+{
+"cod": "6199",
+"n": "HARINA C/LEVADURA \"PUREZA\" ESPECIAL P/PIZZA x 1kg",
+"p": 2051.3,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS DE TRIGO"
+},
+{
+"cod": "6203",
+"n": "HARINA ESP. \"PUREZA\" P/PIZZA C/MASA MADRE x 1kg",
+"p": 2387.7,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS DE TRIGO"
+},
+{
+"cod": "6075",
+"n": "HARINA INTEGRAL \"MOLINO VENADO TUERTO\" x 1 Kg",
+"p": 925.73,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS DE TRIGO"
+},
+{
+"cod": "6202",
+"n": "HARINA INTEGRAL \"PUREZA\" x 1kg",
+"p": 1877.43,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS DE TRIGO"
+},
+{
+"cod": "6095",
+"n": "HARINA LEUDANTE \"BLANCAFLOR\" x 1kg",
+"p": 1926.92,
+"uxb": 15,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS DE TRIGO"
+},
+{
+"cod": "3659",
+"n": "HARINA LEUDANTE \"MOLINO VENADO TUERTO\" x 1 Kg",
+"p": 1247.8,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS DE TRIGO"
+},
+{
+"cod": "6201",
+"n": "HARINA LEUDANTE \"PUREZA\" x 1kg",
+"p": 1738.13,
+"uxb": 10,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS DE TRIGO"
+},
+{
+"cod": "5178",
+"n": "VITINA CLASICA NUTRIVIT x250gr",
+"p": 2042.27,
+"uxb": 6,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS ESPECIAL"
+},
+{
+"cod": "4882",
+"n": "VITINA CLASICA NUTRIVIT X 500 GRS",
+"p": 3739.71,
+"uxb": 6,
+"top": "HARINAS Y DERIVA",
+"sub": "HARINAS ESPECIAL"
+},
+{
+"cod": "6063",
+"n": "CAFE \"NESCAFE DOLCA\" SUAVE FRASCO x 170 gr",
+"p": 9995.7,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "4629",
+"n": "CAFE EN SAQUITOS \"LA PLANTA\" x18saq.",
+"p": 4696.8,
+"uxb": 18,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "5446",
+"n": "CAFE EN SAQUITOS \"LA VIRGINIA\" x 20 SAQ",
+"p": 5001.74,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "5083",
+"n": "CAFE INST. \"LA VIRGINIA\" PACK x 170gr",
+"p": 7820.81,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "4188",
+"n": "CAFE INSTANTANEO FRASCO ARLISTAN x 170 gr",
+"p": 7986.91,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "3832",
+"n": "CAFE SUAVE INST. \"LA PLANTA\" DOY PACK x110gr",
+"p": 5225.29,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "5080",
+"n": "CAFE TORRADO MOL. \"LA VIRGINIA\" x 250gr",
+"p": 6369.6,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "5082",
+"n": "CAFE TORRADO MOL. \"LA VIRGINIA\" x 500gr",
+"p": 12738.66,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "5087",
+"n": "CAFE TORRADO MOL. INTENSO \"MORENITA\" x 125gr",
+"p": 3314.76,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "4810",
+"n": "CAFE TORRADO MOLIDO \"LA PLANTA\" x250gr",
+"p": 6068.26,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "4811",
+"n": "CAFE TORRADO MOLIDO \"LA PLANTA\" x500gr",
+"p": 12136.52,
+"uxb": 6,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "4812",
+"n": "CAFE TORRADO MOLIDO \"LA PLANTA\" x125gr",
+"p": 3034.13,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "4878",
+"n": "CAFE TOSTADO MOLIDO \"CABRALES\" x125gr",
+"p": 6406.74,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "4879",
+"n": "CAFE TOSTADO MOLIDO \"CABRALES\" x250gr",
+"p": 12813.48,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "5159",
+"n": "MALTA EL POCILLO DOY PACK x 100 GR",
+"p": 2645.3,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "4905",
+"n": "MALTA EL POCILLO DOY PACK x 170 GR",
+"p": 3807.93,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "CAFÉ / MALTA"
+},
+{
+"cod": "5447",
+"n": "TE \"LA VIRGINIA\" BOLDO x 50saq",
+"p": 3391.07,
+"uxb": 16,
+"top": "INFUSIONES",
+"sub": "TE"
+},
+{
+"cod": "5448",
+"n": "TE \"LA VIRGINIA\" MANZANILLA x 25saq",
+"p": 1617.51,
+"uxb": 6,
+"top": "INFUSIONES",
+"sub": "TE"
+},
+{
+"cod": "5449",
+"n": "TE \"LA VIRGINIA\" MEZCLA HIERBAS x 25saq",
+"p": 1823.71,
+"uxb": 6,
+"top": "INFUSIONES",
+"sub": "TE"
+},
+{
+"cod": "5079",
+"n": "TE \"LA VIRGINIA\" NATURAL x 25saq",
+"p": 1098.32,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "TE"
+},
+{
+"cod": "5078",
+"n": "TE \"LA VIRGINIA\" NATURAL x 50saq",
+"p": 2135.16,
+"uxb": 20,
+"top": "INFUSIONES",
+"sub": "TE"
+},
+{
+"cod": "1587",
+"n": "TE EN SAQUITO \"ROSAMONTE\" X 25 unid",
+"p": 726.27,
+"uxb": 20,
+"top": "INFUSIONES",
+"sub": "TE"
+},
+{
+"cod": "2034",
+"n": "TE EN SAQUITO \"ROSAMONTE\" X 50 unid",
+"p": 1373.09,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "TE"
+},
+{
+"cod": "5704",
+"n": "MATE COCIDO \"AMANDA\" x 25 saq.",
+"p": 991.23,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "6210",
+"n": "MATE COCIDO EN SAQUITO \"PLAYADITO\" x 25saq",
+"p": 1258.08,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4903",
+"n": "MATE COCIDO EN SAQUITO \"ROSAMONTE\" X 25 unid",
+"p": 1339.78,
+"uxb": 20,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4904",
+"n": "MATE COCIDO EN SAQUITO \"ROSAMONTE\" X 50 unid",
+"p": 2070.49,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "5660",
+"n": "YERBA \"PLAYADITO\" x 1kg",
+"p": 4513.88,
+"uxb": 5,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "6209",
+"n": "YERBA \"PLAYADITO\" x 500gr",
+"p": 2414.55,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "281",
+"n": "YERBA \"ROSAMONTE\" SUAVE PLUS x 1 Kg",
+"p": 4039.66,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "1954",
+"n": "YERBA \"ROSAMONTE\" SUAVE x 1 Kg",
+"p": 3995.17,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "1953",
+"n": "YERBA \"ROSAMONTE\" SUAVE x 500 gr",
+"p": 2113.15,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "1240",
+"n": "YERBA \"ROSAMONTE\" x 1 Kg",
+"p": 3477.23,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "888",
+"n": "YERBA \"ROSAMONTE\" x 500 gr",
+"p": 1834.33,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4853",
+"n": "YERBA AMANDA ESPECIAL x 500 gr",
+"p": 2409.65,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4544",
+"n": "YERBA AMANDA HIERBAS SERRANAS x 500 gr",
+"p": 2071.29,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4851",
+"n": "YERBA AMANDA SUAVE x 1 Kg",
+"p": 4169.92,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4850",
+"n": "YERBA AMANDA SUAVE x 500 gr",
+"p": 2292.51,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4848",
+"n": "YERBA AMANDA TRADICIONAL x 1 Kg",
+"p": 3733.23,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4849",
+"n": "YERBA AMANDA TRADICIONAL x 500 gr",
+"p": 2025.62,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "5366",
+"n": "YERBA COMPUESTA BOLDO \"MAS SABOR\" x 500 gr",
+"p": 1866.3,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4633",
+"n": "YERBA COMPUESTA H. SERRANAS \"MAS SABOR\" x 500 gr",
+"p": 1866.3,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "5167",
+"n": "YERBA EN SAQUITO \"YER-VITA\" x25saq",
+"p": 1102.32,
+"uxb": 12,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "3875",
+"n": "YERBA MATE \"ANDRESITO\" x 500gr",
+"p": 1864.63,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4917",
+"n": "YERBA MATE \"CHAMIGO\" x 500 gr sin TACC",
+"p": 1804.83,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "4862",
+"n": "YERBA MEZCLA DE HIERBAS \"PROBELL\" x 500 gr",
+"p": 1471.63,
+"uxb": 10,
+"top": "INFUSIONES",
+"sub": "YERBAS /MATE COC"
+},
+{
+"cod": "2124",
+"n": "JUGO DURAZNO \"TUTTI\" x 200 cc",
+"p": 447.65,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS NATURALES"
+},
+{
+"cod": "2125",
+"n": "JUGO MANZANA \"TUTTI\" x 1 Lt",
+"p": 1595.18,
+"uxb": 8,
+"top": "JUGOS",
+"sub": "JUGOS NATURALES"
+},
+{
+"cod": "2122",
+"n": "JUGO MANZANA \"TUTTI\" x 200 cc",
+"p": 447.65,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS NATURALES"
+},
+{
+"cod": "2123",
+"n": "JUGO MULTIFRUTA \"TUTTI\" x 200 cc",
+"p": 447.65,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS NATURALES"
+},
+{
+"cod": "2127",
+"n": "JUGO MULTIFRUTA \"TUTTI\" x Lt",
+"p": 1595.18,
+"uxb": 8,
+"top": "JUGOS",
+"sub": "JUGOS NATURALES"
+},
+{
+"cod": "2126",
+"n": "JUGO NARANJA \"TUTTI\" x 1 Lt",
+"p": 1595.18,
+"uxb": 8,
+"top": "JUGOS",
+"sub": "JUGOS NATURALES"
+},
+{
+"cod": "2120",
+"n": "JUGO NARANJA \"TUTTI\" x 200 cc",
+"p": 447.65,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS NATURALES"
+},
+{
+"cod": "6105",
+"n": "JUGO UVA \"TUTTI\" x 200 cc",
+"p": 447.65,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS NATURALES"
+},
+{
+"cod": "5582",
+"n": "JUGO \"ARCOR\" LIMONADA x 18gr",
+"p": 378.75,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS POLVO"
+},
+{
+"cod": "5583",
+"n": "JUGO \"ARCOR\" MANZANA x 18gr",
+"p": 378.75,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS POLVO"
+},
+{
+"cod": "5581",
+"n": "JUGO \"ARCOR\" MULTIFRUTA x 18gr",
+"p": 378.75,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS POLVO"
+},
+{
+"cod": "5588",
+"n": "JUGO \"ARCOR\" NARANJA BANANA x 18gr",
+"p": 378.75,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS POLVO"
+},
+{
+"cod": "5580",
+"n": "JUGO \"ARCOR\" NARANJA DULCE x 18gr",
+"p": 378.75,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS POLVO"
+},
+{
+"cod": "5584",
+"n": "JUGO \"ARCOR\" NARANJA DURANZO x 18gr",
+"p": 378.75,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS POLVO"
+},
+{
+"cod": "5589",
+"n": "JUGO \"ARCOR\" NARANJA x 18gr",
+"p": 378.75,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS POLVO"
+},
+{
+"cod": "5587",
+"n": "JUGO \"BC\" LIMONADA x 18gr",
+"p": 378.75,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS POLVO"
+},
+{
+"cod": "5586",
+"n": "JUGO \"BC\" MANZANA x 18gr",
+"p": 378.75,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS POLVO"
+},
+{
+"cod": "5585",
+"n": "JUGO \"BC\" NARANJA x 18gr",
+"p": 378.75,
+"uxb": 18,
+"top": "JUGOS",
+"sub": "JUGOS POLVO"
+},
+{
+"cod": "6106",
+"n": "LECHE DE ALMENDRA \"BIBA\" x 1 Lt",
+"p": 3684.24,
+"uxb": 8,
+"top": "LACTEOS",
+"sub": "LECHES"
+},
+{
+"cod": "5030",
+"n": "MANTECA \"BONALATTE\" x 100gr",
+"p": 1264.28,
+"uxb": 60,
+"top": "LACTEOS",
+"sub": "MANTECAS"
+},
+{
+"cod": "6239",
+"n": "MANTECA \"BONALATTE\" x 2,5kg",
+"p": 31607.11,
+"uxb": 8,
+"top": "LACTEOS",
+"sub": "MANTECAS"
+},
+{
+"cod": "5031",
+"n": "MANTECA \"BONALATTE\" x 200gr",
+"p": 2528.57,
+"uxb": 30,
+"top": "LACTEOS",
+"sub": "MANTECAS"
+},
+{
+"cod": "4147",
+"n": "MANTECA LA TONADITA x 100 gr",
+"p": 1740.56,
+"uxb": 20,
+"top": "LACTEOS",
+"sub": "MANTECAS"
+},
+{
+"cod": "4148",
+"n": "MANTECA LA TONADITA x 200 gr",
+"p": 3315.35,
+"uxb": 30,
+"top": "LACTEOS",
+"sub": "MANTECAS"
+},
+{
+"cod": "5406",
+"n": "CREMA DE LECHE \"LA VERONA\" x 200gr",
+"p": 1949.53,
+"uxb": 20,
+"top": "LACTEOS",
+"sub": "OTRAS GRASAS"
+},
+{
+"cod": "4144",
+"n": "CREMA DE LECHE \"TONADITA\" x 200gr",
+"p": 2305.62,
+"uxb": 24,
+"top": "LACTEOS",
+"sub": "OTRAS GRASAS"
+},
+{
+"cod": "4145",
+"n": "CREMA DE LECHE \"TONADITA\" x 350gr",
+"p": 3873.27,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "OTRAS GRASAS"
+},
+{
+"cod": "6071",
+"n": "GRASA BOVINA REFINADA \"K´UMEI\" x 1kg",
+"p": 4828.95,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "OTRAS GRASAS"
+},
+{
+"cod": "6072",
+"n": "GRASA BOVINA REFINADA \"K´UMEI\" x 500gr",
+"p": 2413.73,
+"uxb": 20,
+"top": "LACTEOS",
+"sub": "OTRAS GRASAS"
+},
+{
+"cod": "3239",
+"n": "GRASA BOVINA REFINADA \"LA CORDOBESA\" x 500gr",
+"p": 2682.27,
+"uxb": 10,
+"top": "LACTEOS",
+"sub": "OTRAS GRASAS"
+},
+{
+"cod": "2591",
+"n": "GRASA PORCINA \"JFC\" x 1kg",
+"p": 4116.0,
+"uxb": 10,
+"top": "LACTEOS",
+"sub": "OTRAS GRASAS"
+},
+{
+"cod": "4547",
+"n": "GRASA VACUNA \"INSUGA\" x 1kg",
+"p": 6355.96,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "OTRAS GRASAS"
+},
+{
+"cod": "4548",
+"n": "GRASA VACUNA \"INSUGA\" x 500gr",
+"p": 3464.35,
+"uxb": 20,
+"top": "LACTEOS",
+"sub": "OTRAS GRASAS"
+},
+{
+"cod": "3257",
+"n": "MARGARINA \"LA CORDOBESA\" MYB x 1kg",
+"p": 5255.07,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "OTRAS GRASAS"
+},
+{
+"cod": "6298",
+"n": "QUESO BLANCO BALANCE \"CASANCREM\" x 290 gr",
+"p": 5262.39,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "6297",
+"n": "QUESO CREMA CLASICO \"CASANCREM\" x 290 gr",
+"p": 5262.39,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "4311",
+"n": "QUESO CREMA CLASICO \"TREMBLAY\" x 290gr",
+"p": 4003.03,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "5435",
+"n": "QUESO CREMA CLASICO LIGHT \"LS\" x 290 gr",
+"p": 4464.59,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "5434",
+"n": "QUESO CREMA CLASICO REGULAR \"LS\" x 290 gr",
+"p": 4464.59,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "4310",
+"n": "QUESO CREMA LIGHT \"TREMBLAY\" x 290gr",
+"p": 4003.03,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "5007",
+"n": "QUESO UNTABLE AZUL \"TONADITA\" x 190gr",
+"p": 2248.01,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "935",
+"n": "QUESO UNTABLE AZUL \"TREMBLAY\" x 190gr",
+"p": 2177.61,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "936",
+"n": "QUESO UNTABLE CHEDDAR \"TREMBLAY\" x 190gr",
+"p": 2177.61,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "5008",
+"n": "QUESO UNTABLE CLASICO \"TONADITA\" x 190gr",
+"p": 2248.01,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "932",
+"n": "QUESO UNTABLE CLASICO \"TREMBLAY\" x 190gr",
+"p": 2177.61,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "3611",
+"n": "QUESO UNTABLE FINAS HIERBAS \"TREMBLAY\" x 190gr",
+"p": 2177.61,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "5010",
+"n": "QUESO UNTABLE GRUYERE \"TONADITA\" x 190gr",
+"p": 2248.01,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "5009",
+"n": "QUESO UNTABLE JAMON \"TONADITA\" x 190gr",
+"p": 2248.01,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "934",
+"n": "QUESO UNTABLE JAMON \"TREMBLAY\" x 190gr",
+"p": 2177.61,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "933",
+"n": "QUESO UNTABLE POR SALUT \"TREMBLAY\" x 190gr",
+"p": 2177.61,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "3583",
+"n": "QUESO UNTABLE SALAME \"TREMBLAY\" x 190gr",
+"p": 2177.61,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "QUESO CREMA"
+},
+{
+"cod": "931",
+"n": "YOGUR BEBIBLE DE FRUTILLA \"TREMBLAY\" x 900gr",
+"p": 2123.18,
+"uxb": 10,
+"top": "LACTEOS",
+"sub": "YOGUR ENTERO"
+},
+{
+"cod": "947",
+"n": "YOGUR BEBIBLE DE VAINILLA \"TREMBLAY\" x 900gr",
+"p": 2123.2,
+"uxb": 10,
+"top": "LACTEOS",
+"sub": "YOGUR ENTERO"
+},
+{
+"cod": "6056",
+"n": "YOGUR BEBIBLE FRUTILLA \"BONALATTE\" x 900gr",
+"p": 1634.52,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "YOGUR ENTERO"
+},
+{
+"cod": "6198",
+"n": "YOGUR BEBIBLE VAINILLA \"BONALATTE\" x 900gr",
+"p": 1634.52,
+"uxb": 12,
+"top": "LACTEOS",
+"sub": "YOGUR ENTERO"
+},
+{
+"cod": "3337",
+"n": "YOGURT BEBIBLE DE DURAZNO \"TREMBLAY\" x 900gr",
+"p": 2123.2,
+"uxb": 10,
+"top": "LACTEOS",
+"sub": "YOGUR ENTERO"
+},
+{
+"cod": "4750",
+"n": "LECHE CHOCOLATADA BONALATTE x 1 Lt",
+"p": 2419.4,
+"uxb": 8,
+"top": "LECHE LIQUIDA",
+"sub": "CHOCOLATADA"
+},
+{
+"cod": "6188",
+"n": "LECHE CHOCOLATADA \"CINDOR\" x 1 Lt",
+"p": 5913.06,
+"uxb": 12,
+"top": "LECHE LIQUIDA",
+"sub": "CHOCOLATADA"
+},
+{
+"cod": "2129",
+"n": "LECHE CHOCOLATADA \"MR. CHOCO\" x 1 Lt",
+"p": 3053.42,
+"uxb": 8,
+"top": "LECHE LIQUIDA",
+"sub": "CHOCOLATADA"
+},
+{
+"cod": "2130",
+"n": "LECHE CHOCOLATADA \"MR. CHOCO\" x 200 cc",
+"p": 804.28,
+"uxb": 18,
+"top": "LECHE LIQUIDA",
+"sub": "CHOCOLATADA"
+},
+{
+"cod": "3701",
+"n": "LECHE DESCREMADA \"APOSTOLES\" x 1 Lt",
+"p": 1891.91,
+"uxb": 12,
+"top": "LECHE LIQUIDA",
+"sub": "LECHE DESCREMADA"
+},
+{
+"cod": "4782",
+"n": "LECHE SEMI DESCREMADA BONALATTE x 1L",
+"p": 1584.8,
+"uxb": 8,
+"top": "LECHE LIQUIDA",
+"sub": "LECHE DESCREMADA"
+},
+{
+"cod": "3700",
+"n": "LECHE ENTERA \"APOSTOLES\" x 1 Lt",
+"p": 1891.91,
+"uxb": 12,
+"top": "LECHE LIQUIDA",
+"sub": "LECHE ENTERA"
+},
+{
+"cod": "5666",
+"n": "LECHE ENTERA \"YATASTO\" LARGA VIDA x 1 Lt",
+"p": 1729.72,
+"uxb": 12,
+"top": "LECHE LIQUIDA",
+"sub": "LECHE ENTERA"
+},
+{
+"cod": "4596",
+"n": "LECHE ENTERA BONALATTE x 1 Lt",
+"p": 1612.23,
+"uxb": 8,
+"top": "LECHE LIQUIDA",
+"sub": "LECHE ENTERA"
+},
+{
+"cod": "6185",
+"n": "LECHE PROTEIN \"LS\" PET x 1 Lt",
+"p": 2590.99,
+"uxb": 6,
+"top": "LECHE LIQUIDA",
+"sub": "LECHES SIN LACTOSA"
+},
+{
+"cod": "5498",
+"n": "LECHE ZERO LACTOSA \"LS\" PET x 1 Lt",
+"p": 2590.99,
+"uxb": 6,
+"top": "LECHE LIQUIDA",
+"sub": "LECHES SIN LACTOSA"
+},
+{
+"cod": "3138",
+"n": "ALIMENTO DE CACAO \"EMETH\" x 180 gr",
+"p": 1011.49,
+"uxb": 12,
+"top": "LECHES Y CACAO",
+"sub": "CACAO"
+},
+{
+"cod": "5844",
+"n": "CACAO \"CHOCOLINO\" x 180 gr",
+"p": 2274.19,
+"uxb": 12,
+"top": "LECHES Y CACAO",
+"sub": "CACAO"
+},
+{
+"cod": "6061",
+"n": "CACAO \"NESQUIK\" S/TACC x 360 gr",
+"p": 4484.75,
+"uxb": 12,
+"top": "LECHES Y CACAO",
+"sub": "CACAO"
+},
+{
+"cod": "4885",
+"n": "ALIMENTO LACTEO UNTINA POUCH EQUILIBRIO x 400 gr",
+"p": 3087.06,
+"uxb": 12,
+"top": "LECHES Y CACAO",
+"sub": "LECHE EN POLVO"
+},
+{
+"cod": "5154",
+"n": "LECHE EN POLVO \"DU LAIT\" FORT. AYD x 400 gr",
+"p": 3571.53,
+"uxb": 24,
+"top": "LECHES Y CACAO",
+"sub": "LECHE EN POLVO"
+},
+{
+"cod": "5155",
+"n": "LECHE EN POLVO \"DU LAIT\" FORT. AYD x 800 gr",
+"p": 6960.67,
+"uxb": 12,
+"top": "LECHES Y CACAO",
+"sub": "LECHE EN POLVO"
+},
+{
+"cod": "6062",
+"n": "LECHE EN POLVO \"LA LECHERA\" x 400 gr",
+"p": 6252.92,
+"uxb": 12,
+"top": "LECHES Y CACAO",
+"sub": "LECHE EN POLVO"
+},
+{
+"cod": "1799",
+"n": "LECHE INST. FORTIF. AYD ESTUCHE \"FRANZ\" x800gr",
+"p": 11438.69,
+"uxb": 12,
+"top": "LECHES Y CACAO",
+"sub": "LECHE EN POLVO"
+},
+{
+"cod": "4048",
+"n": "BALDE CON MANIJA 12 Lt",
+"p": 8243.6,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4123",
+"n": "BARRE HOJAS \"DEA\"",
+"p": 2554.6,
+"uxb": 18,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4949",
+"n": "CABO DE METALICO \"DEA\" x un.",
+"p": 1410.05,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3321",
+"n": "CEPILLO DE BAÑO C/DEPOSITO \"MAPUCHE\" x 1 un.",
+"p": 4561.12,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3320",
+"n": "CEPILLO DE MANO C/MANIJA \"MAPUCHE\" x 1 un.",
+"p": 2583.66,
+"uxb": 32,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4835",
+"n": "CEPILLO LAVA AUTO MAPUCHE X UNID",
+"p": 4954.09,
+"uxb": 14,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4164",
+"n": "CEPILLO LIMPIA TECHO x 1 un.",
+"p": 4208.14,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "588",
+"n": "ESCOBA DE PAJA x un.",
+"p": 7946.66,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3315",
+"n": "ESCOBA EUROPA \"MAPUCHE\" x un.",
+"p": 2866.9,
+"uxb": 21,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3649",
+"n": "ESCOBA MULTIUSO JUPITER \"DEA\" X unid",
+"p": 2927.45,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4236",
+"n": "ESCOBILLON URANO DEA",
+"p": 2830.41,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3317",
+"n": "ESCOBILLON ARAUCANO \"MAPUCHE\" x un.",
+"p": 3784.34,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3319",
+"n": "ESCOBILLON ARRAYAN \"MAPUCHE\" x un.",
+"p": 5744.93,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3316",
+"n": "ESCOBILLON GOLF \"MAPUCHE\" x un.",
+"p": 3125.01,
+"uxb": 24,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3648",
+"n": "ESCOBILLON NEPTUNO \"DEA\" X unid",
+"p": 3459.72,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3318",
+"n": "ESCOBILLON PUCARA \"MAPUCHE\" x un.",
+"p": 4237.54,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3650",
+"n": "ESCOBILLON SATURNO \"DEA\" (UXB12)",
+"p": 4772.73,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4237",
+"n": "ESPONJA DE BAÑO \"DEA\"",
+"p": 677.9,
+"uxb": 72,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4127",
+"n": "ESPONJA GIGANTE DE ACERO \"DEA\"",
+"p": 706.59,
+"uxb": 72,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4126",
+"n": "ESPONJA GIGANTE DE BRONCE \"DEA\"",
+"p": 2074.49,
+"uxb": 72,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3642",
+"n": "ESPONJA LAVA AUTOS \"DEA\"",
+"p": 958.74,
+"uxb": 72,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3314",
+"n": "ESPONJA MULTIUSO SALVAUÑAS FIBRAN SUR X unid",
+"p": 722.35,
+"uxb": 72,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3637",
+"n": "FIBRA ESPONJA EXTRA DELGADA C/MANTA \"DEA\"",
+"p": 591.83,
+"uxb": 72,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3634",
+"n": "FIBRA ESPONJA LISA \"DEA\" x 12 UNID",
+"p": 408.02,
+"uxb": 240,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4045",
+"n": "FRANELA NARANJA \"FIBRAN SUR\"",
+"p": 2010.08,
+"uxb": 60,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3654",
+"n": "FUENTON PLASTICO 11 LTS \"DEA\" X unid",
+"p": 4030.2,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3865",
+"n": "GUANTE DE LATEX AFELPADOS \"NUVIA\" TALLE L",
+"p": 1840.45,
+"uxb": 144,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3864",
+"n": "GUANTE DE LATEX AFELPADOS \"NUVIA\" TALLE M",
+"p": 1840.45,
+"uxb": 144,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4605",
+"n": "GUANTE DE LATEX AFELPADOS DEA TALLE L X unid",
+"p": 2568.99,
+"uxb": 144,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4866",
+"n": "GUANTE DE LATEX AFELPADOS DEA TALLE M X unid",
+"p": 2568.99,
+"uxb": 144,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3643",
+"n": "LANA DE ACERO \"DEA\"",
+"p": 744.34,
+"uxb": 25,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3306",
+"n": "MOPA BLANCA ALGODON REFORZADO \"FIBRAN SUR\"",
+"p": 4108.73,
+"uxb": 30,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3651",
+"n": "PALA CON CABO LARGO \"DEA\" X unid",
+"p": 3124.47,
+"uxb": 24,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4834",
+"n": "PALA CON CABO LARGO MAPUCHE x un.",
+"p": 3572.42,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3310",
+"n": "PAÑO DE MICROFIBRA \"FIBRAN SUR\" 40x40",
+"p": 3488.4,
+"uxb": 36,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3323",
+"n": "RASTRILLO BARRE HOJAS MAPUCHE",
+"p": 2329.21,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3304",
+"n": "REJILLA AMERICANA COCINA \"FIBRAN SUR\"",
+"p": 919.74,
+"uxb": 60,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3483",
+"n": "REJILLA COCINA SUPER PABILO \"FIBRAN SUR\"",
+"p": 936.68,
+"uxb": 60,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3305",
+"n": "REJILLA MAGICA COCINA \"FIBRAN SUR\"",
+"p": 964.43,
+"uxb": 60,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4279",
+"n": "REPASADOR LINEA FIBRAN SUR 42 X 60",
+"p": 2995.64,
+"uxb": 48,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "4278",
+"n": "REPASADOR MINI CUADRO FIBRAN SUR 42 X 60",
+"p": 2995.64,
+"uxb": 48,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3302",
+"n": "REPASADOR SUPER CUADRO \"FIBRAN SUR\"",
+"p": 2792.66,
+"uxb": 48,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3644",
+"n": "SECADOR DE PISO DE GOMA NEGRO \"DEA\" x 40 cm",
+"p": 2181.99,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3645",
+"n": "SECADOR DE PISO DE GOMA NEGRO \"DEA\" x 50 cm",
+"p": 2773.07,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3647",
+"n": "SOPAPA NEGRA \"DEA\" 4\"",
+"p": 1223.33,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3853",
+"n": "TRAPO CLASICO DUO \"FIBRAN-SUR\" 50X57 cm",
+"p": 1904.66,
+"uxb": 60,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "2995",
+"n": "TRAPO DE PISO BLANCO \"FIBRAN-SUR\" 50X57 cm",
+"p": 1924.11,
+"uxb": 60,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "5164",
+"n": "TRAPO DE PISO CLASICO GRIS \"FIBRAN-SUR\" 50X57 cm",
+"p": 1640.31,
+"uxb": 60,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "5326",
+"n": "TRAPO DE PISO PUNZONADO \"FIBRAN-SUR\" 45X58 cm",
+"p": 860.47,
+"uxb": 60,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "3221",
+"n": "TRAPO GRIS ESTRELLITA \"FIBRAN-SUR\" 48X60 cm",
+"p": 1055.34,
+"uxb": 60,
+"top": "MANT DE LA CASA",
+"sub": "ACCESORIOS LIMPIEZA"
+},
+{
+"cod": "5711",
+"n": "BOLSAS DE CONSORCIO \"GREEN PLAST\" 60 x 90 x 10 un.",
+"p": 1146.78,
+"uxb": 24,
+"top": "MANT DE LA CASA",
+"sub": "BOLSAS PARA RESI"
+},
+{
+"cod": "5713",
+"n": "BOLSAS DE CONSORCIO \"GREEN PLAST\" 80 x 110 x 10 un",
+"p": 2148.22,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "BOLSAS PARA RESI"
+},
+{
+"cod": "5714",
+"n": "BOLSAS DE CONSORCIO \"GREEN PLAST\" 90 x 120 x 10 un",
+"p": 2637.28,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "BOLSAS PARA RESI"
+},
+{
+"cod": "3805",
+"n": "BOLSAS DE CONSORCIO \"NUVIA\" 60 x 90 x 10 un.",
+"p": 1214.07,
+"uxb": 50,
+"top": "MANT DE LA CASA",
+"sub": "BOLSAS PARA RESI"
+},
+{
+"cod": "4594",
+"n": "BOLSAS DE CONSORCIO 90cm X 120cm NUVIA X 10 uni",
+"p": 2718.08,
+"uxb": 20,
+"top": "MANT DE LA CASA",
+"sub": "BOLSAS PARA RESI"
+},
+{
+"cod": "4194",
+"n": "BOLSAS DE CONSORCIO NUVIA 80 x 110 X 10 un.",
+"p": 2428.23,
+"uxb": 20,
+"top": "MANT DE LA CASA",
+"sub": "BOLSAS PARA RESI"
+},
+{
+"cod": "5712",
+"n": "BOLSAS DE RESIDUO \"GREEN PLAST\" 45 x 60 x 20 un.",
+"p": 977.0,
+"uxb": 24,
+"top": "MANT DE LA CASA",
+"sub": "BOLSAS PARA RESI"
+},
+{
+"cod": "6132",
+"n": "DETERGENTE \"CIF\" LIMA BIOACTIVE REC. DP x 450ml",
+"p": 3213.0,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "JABON Y DETERGEN"
+},
+{
+"cod": "6129",
+"n": "DETERGENTE \"CIF\" LIMA BIOACTIVE x 300ml",
+"p": 2228.5,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "JABON Y DETERGEN"
+},
+{
+"cod": "6131",
+"n": "DETERGENTE \"CIF\" LIMA BIOACTIVE x 500ml",
+"p": 3663.02,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "JABON Y DETERGEN"
+},
+{
+"cod": "6130",
+"n": "DETERGENTE \"CIF\" LIMON BIOACTIVE x 500ml",
+"p": 3663.02,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "JABON Y DETERGEN"
+},
+{
+"cod": "5859",
+"n": "LAVANDINA \"AYUDIN\" x 1lt",
+"p": 1174.11,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "5860",
+"n": "LAVANDINA \"AYUDIN\" x 2lt",
+"p": 2468.68,
+"uxb": 8,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "1718",
+"n": "LAVANDINA \"HEROE\" X 1 Lt",
+"p": 757.53,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "1719",
+"n": "LAVANDINA \"HEROE\" X 2 Lt",
+"p": 1494.63,
+"uxb": 8,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "4623",
+"n": "LAVANDINA \"HEROE\" X 4 Lt",
+"p": 3053.49,
+"uxb": 3,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "5172",
+"n": "LAVANDINA ADITIVA ROPA BLANCA \"QUERUBIN\" x 1Lt",
+"p": 1523.54,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "5173",
+"n": "LAVANDINA ADITIVA ROPA BLANCA \"QUERUBIN\" x 2Lts",
+"p": 2880.64,
+"uxb": 8,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "5525",
+"n": "LAVANDINA ADITIVADA EN GEL \"ODEX\" x 700ml",
+"p": 2172.34,
+"uxb": 18,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "5612",
+"n": "LAVANDINA ADITIVADA LAVANDA \"ODEX\" x 2Lts",
+"p": 2080.49,
+"uxb": 8,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "5044",
+"n": "LAVANDINA ADITIVADA LAVANDA \"ODEX\" x 4Lts",
+"p": 4343.95,
+"uxb": 3,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "3528",
+"n": "LAVANDINA COMUN \"ODEX\" x 1Lt",
+"p": 916.66,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "3666",
+"n": "LAVANDINA COMUN \"ODEX\" x 4Lt",
+"p": 3554.57,
+"uxb": 3,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "6153",
+"n": "LAVANDINA EN GEL \"VIM\" ORIGINAL PODER DES. x 700ml",
+"p": 3546.13,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LAVANDINA"
+},
+{
+"cod": "1332",
+"n": "DETERGENTE ULTRA \"TKT\" LIMON x 600ml",
+"p": 3112.11,
+"uxb": 8,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "4622",
+"n": "DETERGENTE ULTRA LIMON \"HEROE\" X 300 cc",
+"p": 1211.3,
+"uxb": 24,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "6134",
+"n": "LAVAVAJILLAS \"ALA\" CREMOSO GLICERINA x 750ml",
+"p": 2461.33,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "6128",
+"n": "LAVAVAJILLAS CONCENTRADO \"ALA\" LIMON BOT. x 300ml",
+"p": 1955.94,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "4394",
+"n": "LAVAVAJILLAS PLUS ALOE VERA \"HEROE\" X 750 cc",
+"p": 1240.13,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "4896",
+"n": "LAVAVAJILLAS PLUS COLAGENO \"HEROE\" X 750 cc",
+"p": 1240.13,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "4897",
+"n": "LAVAVAJILLAS PLUS GLICERINA \"HEROE\" X 750 cc",
+"p": 1240.13,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "4898",
+"n": "LAVAVAJILLAS PLUS LIMON \"HEROE\" X 750 cc",
+"p": 1240.13,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "5800",
+"n": "LAVAVAJILLAS ULTRA LIMON BOT. \"MAGISTRAL\" x 225ml",
+"p": 2399.53,
+"uxb": 21,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "5656",
+"n": "LAVAVAJILLAS ULTRA LIMON BOT. \"MAGISTRAL\" x 500ml",
+"p": 4723.94,
+"uxb": 20,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "5799",
+"n": "LAVAVAJILLAS ULTRA LIMON DP \"MAGISTRAL\" x 450ml",
+"p": 4038.36,
+"uxb": 21,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "5658",
+"n": "LAVAVAJILLAS ULTRA MARINA BOT. \"MAGISTRAL\" x 500ml",
+"p": 4723.94,
+"uxb": 20,
+"top": "MANT DE LA CASA",
+"sub": "LAVAVAJILLA"
+},
+{
+"cod": "1327",
+"n": "AGUA P/PLANCHA \"INSIDE OUT\" CLASICO x 1Lt",
+"p": 2576.18,
+"uxb": 8,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "2573",
+"n": "LIMPIA ANTIGRASA DOY PACK \"ODEX\" x 450ml",
+"p": 1518.41,
+"uxb": 24,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "2572",
+"n": "LIMPIA VIDRIOS DOY PACK \"ODEX\" x 450ml",
+"p": 1518.41,
+"uxb": 24,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "6146",
+"n": "LIMPIADOR \"CIF\" EXPERT ANTIGRASA DP x 450ml",
+"p": 2332.57,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "6147",
+"n": "LIMPIADOR \"CIF\" EXPERT BAÑO DP x 450ml",
+"p": 2332.57,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "6150",
+"n": "LIMPIADOR \"CIF\" EXPERT VIDRIOS Y MULT. DP x 450ml",
+"p": 2332.57,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "6340",
+"n": "LIMPIADOR ANTIGRASA \"MR MUSCULO\" DP x 450ml",
+"p": 2493.21,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "6148",
+"n": "LIMPIADOR CREMOSO \"CIF\" BIO. ORIGINAL BOT. x 250ml",
+"p": 2332.63,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "6149",
+"n": "LIMPIADOR CREMOSO \"CIF\" BIO. ORIGINAL BOT. x 500ml",
+"p": 4224.46,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "6331",
+"n": "LIMPIADOR DE PISOS CLASICO \"ECHO\" DP x 450ml",
+"p": 5065.5,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "6180",
+"n": "LIMPIADOR UBRILLO \"CIF\" ORIGINAL DP x 380ml",
+"p": 2918.84,
+"uxb": 15,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "4619",
+"n": "LIQ. LIMPIADOR AROMA PRIMAVERA \"HEROE\" X 900 cc",
+"p": 930.85,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "1716",
+"n": "LIQ. LIMPIADOR LAVANDA \"HEROE\" X 900 cc",
+"p": 930.85,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "4836",
+"n": "LIQ. LIMPIADOR LIMON DEL PRADO \"HEROE\" X 900 cc",
+"p": 930.85,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "4620",
+"n": "LIQ. LIMPIADOR PINO \"HEROE\" X 900 cc",
+"p": 930.85,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "5861",
+"n": "LIQUIDO DESINFECTANTE LAVANDA \"POETT\" x 900ml",
+"p": 1762.56,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "5862",
+"n": "LIQUIDO DESINFECTANTE PRIMAVERA \"POETT\" x 900ml",
+"p": 1762.56,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "5863",
+"n": "LIQUIDO DESINFECTANTE SOLO PARA TI \"POETT\" x 900ml",
+"p": 1762.56,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "4873",
+"n": "LIQUIDO LIMPIADOR \"ODEX\" AMANECER MARINO x 1,8ml",
+"p": 2048.15,
+"uxb": 6,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "4872",
+"n": "LIQUIDO LIMPIADOR \"ODEX\" BOSQUE x 4Lts",
+"p": 4660.55,
+"uxb": 3,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "4877",
+"n": "LIQUIDO LIMPIADOR \"ODEX\" LAVANDA x 4Lts",
+"p": 4660.55,
+"uxb": 3,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "1104",
+"n": "LIQUIDO LIMPIADOR \"TKT\" DULCE TENTACION x 1.8Lts",
+"p": 2773.44,
+"uxb": 6,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "1295",
+"n": "LIQUIDO LIMPIADOR \"TKT\" PERFUME INTENSO x 1.8Lts",
+"p": 2773.44,
+"uxb": 6,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "1107",
+"n": "LIQUIDO LIMPIADOR \"TKT\" PERFUME INTENSO x 5Lts",
+"p": 6717.52,
+"uxb": 2,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "1105",
+"n": "LIQUIDO LIMPIADOR \"TKT\"DULCE TENTACION x 5Lts",
+"p": 6717.5,
+"uxb": 2,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "1717",
+"n": "LIQUIDO LIMPIADOR LAVANDA HEROE 3 X 4L.",
+"p": 3488.11,
+"uxb": 3,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "1324",
+"n": "LIQUIDO P/LAMPAZO \"TKT\" CITRICO x 390cm3",
+"p": 5580.76,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "1004",
+"n": "LIQUIDO P/LAMPAZOS \"TKT\" LAVANDA x 390cm3",
+"p": 5580.73,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "5985",
+"n": "LUSTRAMUEBLES MADERA \"BLEM\" x 360 ml",
+"p": 6004.07,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "6330",
+"n": "LUSTRAMUEBLES ORIGINAL \"CERAMICOL\" x 360ml",
+"p": 4700.69,
+"uxb": 12,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "4802",
+"n": "REJILLA LAVA AUTO SEMI-PESADA DOBLE FIBRAN SUR",
+"p": 2614.54,
+"uxb": 60,
+"top": "MANT DE LA CASA",
+"sub": "LIMPIADORES Y AC"
+},
+{
+"cod": "3238",
+"n": "LEVADURA PRENSADA \"LA CORDOBESA\" x 500gr",
+"p": 3624.19,
+"uxb": 20,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6235",
+"n": "LEVADURA SECA CENTENO \"LEVEX\" x 10gr",
+"p": 509.65,
+"uxb": 50,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6174",
+"n": "LEVADURA SECA INSTANTANEA \"LEVEX\" x 20gr",
+"p": 856.52,
+"uxb": 25,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6234",
+"n": "LEVADURA SECA MASA MADRE \"LEVEX\" x 13gr",
+"p": 509.65,
+"uxb": 50,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6236",
+"n": "LEVADURA SECA PANES ESPECIALES \"LEVEX\" x 12gr",
+"p": 509.65,
+"uxb": 50,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6167",
+"n": "PAN BLANCO \"LACTAL\" x 315gr",
+"p": 2801.43,
+"uxb": 18,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6164",
+"n": "PAN BLANCO MASA MADRE ARTESANO \"BIMBO\" x 500gr",
+"p": 5650.31,
+"uxb": 12,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6170",
+"n": "PAN DE HAMBURGUESA \"LACTAL\" x 210gr",
+"p": 1832.55,
+"uxb": 21,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "2003",
+"n": "PAN DE HAMBURGUESA \"VENEZIANA\" x 210gr",
+"p": 1910.45,
+"uxb": 21,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6169",
+"n": "PAN DE PANCHO \"LACTAL\" x 210gr",
+"p": 1832.55,
+"uxb": 20,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "2004",
+"n": "PAN DE PANCHO \"VENEZIANA\" x 210gr",
+"p": 1908.26,
+"uxb": 28,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6165",
+"n": "PAN INTEGRAL \"FARGO\" x 400gr",
+"p": 4687.99,
+"uxb": 15,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "2002",
+"n": "PAN LACTAL FLIAR. \"VENEZIANA\" x 600gr",
+"p": 4056.96,
+"uxb": 10,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6166",
+"n": "PAN LACTEADO \"FARGO\" x 370gr",
+"p": 4228.87,
+"uxb": 15,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "5313",
+"n": "PIONONO ARROLADO DULCE \"LYVIAN\" x 180 gr",
+"p": 1915.67,
+"uxb": 35,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "5314",
+"n": "PIONONO ARROLADO SALADO \"LYVIAN\" x 180 gr",
+"p": 1915.67,
+"uxb": 35,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "1962",
+"n": "PREPIZZA \"VENEZIANA\" 2 x 500gr",
+"p": 3010.93,
+"uxb": 5,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6355",
+"n": "REBOZADOR \"PREFERIDO\" x 1 kg",
+"p": 3067.03,
+"uxb": 9,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "5391",
+"n": "REBOZADOR \"VERIZZIA\" x 500 gr",
+"p": 582.11,
+"uxb": 12,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "2748",
+"n": "TORTILLA PRACTIRICA \"VENEZIANA\" x 165gr",
+"p": 1747.34,
+"uxb": 36,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6226",
+"n": "TORTILLAS INTEGRALES \"RAPIDITAS\" x 240gr",
+"p": 1908.88,
+"uxb": 40,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6225",
+"n": "TORTILLAS LIGHT \"RAPIDITAS\" x 240gr",
+"p": 1908.88,
+"uxb": 40,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "783",
+"n": "ZINGRINATO SALVADO VENEZIANA x 180 gr",
+"p": 1800.15,
+"uxb": 15,
+"top": "PANIFICADOS-REPO",
+"sub": "PAN INDUSTRIAL"
+},
+{
+"cod": "6250",
+"n": "PAPEL HIG. \"HIGIENOL\" DH PLUS FUSION 4 x 30mt",
+"p": 3305.46,
+"uxb": 10,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "6251",
+"n": "PAPEL HIG. \"HIGIENOL\" HS FRESH ALOE 4 x 30mt",
+"p": 1975.5,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "6253",
+"n": "PAPEL HIG. \"HIGIENOL\" HS MAX 4 x 50mt",
+"p": 3200.71,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "6252",
+"n": "PAPEL HIG. \"HIGIENOL\" HS MAX 4 x 80mt",
+"p": 4454.88,
+"uxb": 10,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "6254",
+"n": "PAPEL HIG. \"HIGIENOL\" HS MAX ALOE PANAL 4 x 100mt",
+"p": 5791.85,
+"uxb": 10,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "5329",
+"n": "PAPEL HIG. PLUS \"CAMPANITA\" 4 x 30 mt",
+"p": 1621.88,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "901",
+"n": "PAPEL HIG. SOFT \"CAMPANITA\" 12 x 4 x 30 mt",
+"p": 1455.86,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "3389",
+"n": "PAPEL HIGIENICO BLANCO \"CHANITA\" 4 x 80 mt",
+"p": 2971.83,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "3387",
+"n": "PAPEL HIGIENICO BLANCO \"GAMUZA\" 4 x 30 mt",
+"p": 1320.72,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "5095",
+"n": "PAPEL HIGIENICO BLANCO \"LAMAR\" 4 x 30 mts",
+"p": 1219.63,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "5097",
+"n": "PAPEL HIGIENICO BLANCO \"LAMAR\" 4 x 80 mts",
+"p": 2989.53,
+"uxb": 10,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "5096",
+"n": "PAPEL HIGIENICO BLANCO \"LAMAR\" 6 x 30 mts",
+"p": 2106.57,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "4857",
+"n": "PAPEL HIGIENICO BLANCO GAMUZA 6 x 30 mt",
+"p": 2211.49,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "6032",
+"n": "PAPEL HIGIENICO EXTRA BLANCO \"LAMAR\" 4 x 30 mts",
+"p": 1487.34,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "PAPELES HIGIENICO"
+},
+{
+"cod": "4391",
+"n": "MEGA ROLLO DE COCINA LISS DECORADO x 200 PAÑOS",
+"p": 1614.82,
+"uxb": 15,
+"top": "PAPEL Y ROLLOS",
+"sub": "ROLLOS Y SERVILLETAS"
+},
+{
+"cod": "6260",
+"n": "PAÑUELOS \"ELITE\" POCKET 6 x 10uni",
+"p": 1609.6,
+"uxb": 35,
+"top": "PAPEL Y ROLLOS",
+"sub": "ROLLOS Y SERVILLETAS"
+},
+{
+"cod": "6189",
+"n": "PAÑUELOS DESCARTABLES \"GAMUZA\" x 6 PAQUETES",
+"p": 1477.34,
+"uxb": 48,
+"top": "PAPEL Y ROLLOS",
+"sub": "ROLLOS Y SERVILLETAS"
+},
+{
+"cod": "740",
+"n": "R/C \"CAMPANITA\" MINI MEGA ROLLO 10 x 2 x 100 PAÑOS",
+"p": 2224.78,
+"uxb": 10,
+"top": "PAPEL Y ROLLOS",
+"sub": "ROLLOS Y SERVILLETAS"
+},
+{
+"cod": "6257",
+"n": "ROLLO COC. \"SUSSEX\" CLASICO 3 x 50 PAÑOS",
+"p": 2277.95,
+"uxb": 10,
+"top": "PAPEL Y ROLLOS",
+"sub": "ROLLOS Y SERVILLETAS"
+},
+{
+"cod": "6258",
+"n": "ROLLO COC. \"SUSSEX\" CLASICO MEGAROLLO x 200 PAÑOS",
+"p": 2519.94,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "ROLLOS Y SERVILLETAS"
+},
+{
+"cod": "3812",
+"n": "ROLLO DE COCINA \"CHANITA\" 3 x 40 PAÑOS",
+"p": 1342.4,
+"uxb": 8,
+"top": "PAPEL Y ROLLOS",
+"sub": "ROLLOS Y SERVILLETAS"
+},
+{
+"cod": "5166",
+"n": "ROLLOS DE COCINA \"LAMAR\" 1 x 200 PAÑOS",
+"p": 1854.61,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "ROLLOS Y SERVILLETAS"
+},
+{
+"cod": "5099",
+"n": "ROLLOS DE COCINA \"LAMAR\" 3 x 40 PAÑOS",
+"p": 1621.49,
+"uxb": 12,
+"top": "PAPEL Y ROLLOS",
+"sub": "ROLLOS Y SERVILLETAS"
+},
+{
+"cod": "6259",
+"n": "SERVILLETAS \"SUSSEX\" CLASICA HS BLANCA x 80uni",
+"p": 1870.31,
+"uxb": 30,
+"top": "PAPEL Y ROLLOS",
+"sub": "ROLLOS Y SERVILLETAS"
+},
+{
+"cod": "6098",
+"n": "PURE DE PAPAS \"MAGGI\" x 125gr",
+"p": 2570.2,
+"uxb": 12,
+"top": "PREMEZCLAS",
+"sub": "COMIDAS LISTAS Y"
+},
+{
+"cod": "5494",
+"n": "PURE DE PAPAS \"PLENNA\" x 100gr",
+"p": 1257.85,
+"uxb": 15,
+"top": "PREMEZCLAS",
+"sub": "COMIDAS LISTAS Y"
+},
+{
+"cod": "3359",
+"n": "GELATINA ANANA EMETH x 40 gr",
+"p": 923.7,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "GELATINAS"
+},
+{
+"cod": "3354",
+"n": "GELATINA CEREZA EMETH x 40 gr",
+"p": 923.7,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "GELATINAS"
+},
+{
+"cod": "3360",
+"n": "GELATINA DURAZNO EMETH x 40 gr",
+"p": 923.7,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "GELATINAS"
+},
+{
+"cod": "6096",
+"n": "GELATINA FRAMBUESA \"EXQUISITA\" x 25gr",
+"p": 1095.19,
+"uxb": 90,
+"top": "PREMEZCLAS",
+"sub": "GELATINAS"
+},
+{
+"cod": "3361",
+"n": "GELATINA FRAMBUESA EMETH x 40 gr",
+"p": 923.7,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "GELATINAS"
+},
+{
+"cod": "3358",
+"n": "GELATINA FRUTILLA EMETH x 40 gr",
+"p": 923.7,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "GELATINAS"
+},
+{
+"cod": "2048",
+"n": "FLAN DE CHOCOLATE \"EMETH\" x 60 gr",
+"p": 919.62,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "1975",
+"n": "FLAN DE CHOCOLATE LIGHT EMETH 6 X 30G",
+"p": 915.51,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "2047",
+"n": "FLAN DE DULCE DE LECHE \"EMETH\" x 60 gr",
+"p": 796.81,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "1976",
+"n": "FLAN DE DULCE DE LECHE LIGHT \"EMETH\" x 30 gr",
+"p": 839.11,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "3093",
+"n": "FLAN DE VAINILLA \"EMETH\" x 60 gr",
+"p": 747.69,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "6093",
+"n": "FLAN DE VAINILLA \"EXQUISITA\" x 40gr",
+"p": 1124.09,
+"uxb": 90,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "3095",
+"n": "POSTRE CHOCOLATE \"EMETH\" x 120 gr",
+"p": 939.03,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "104",
+"n": "POSTRE DE CHOCOLATE JUMALA x 120 gr",
+"p": 610.65,
+"uxb": 10,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "106",
+"n": "POSTRE DE FRUTILLA JUMALA x 120 gr",
+"p": 472.36,
+"uxb": 10,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "6094",
+"n": "POSTRE DE VAINILLA \"EXQUISITA\" x 80gr",
+"p": 1125.59,
+"uxb": 72,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "3140",
+"n": "POSTRE VAINILLA \"EMETH\" x 120 gr",
+"p": 698.08,
+"uxb": 6,
+"top": "PREMEZCLAS",
+"sub": "POSTRES"
+},
+{
+"cod": "5997",
+"n": "QUESO CHEDDAR FETEADO \"TONADITA\" x 120gr",
+"p": 2313.28,
+"uxb": 18,
+"top": "QUESOS",
+"sub": "FETEADO"
+},
+{
+"cod": "5996",
+"n": "QUESO DAMBO FETEADO \"TONADITA\" x 120gr",
+"p": 2018.45,
+"uxb": 18,
+"top": "QUESOS",
+"sub": "FETEADO"
+},
+{
+"cod": "6265",
+"n": "QUESO TYBO FETEADO \"COTAMPO\" x 150gr",
+"p": 2452.7,
+"uxb": 14,
+"top": "QUESOS",
+"sub": "FETEADO"
+},
+{
+"cod": "3570",
+"n": "QUESO CHEDDAR P/UNTAR \"LA QUESERA\" x 3kg",
+"p": 33471.52,
+"uxb": 4,
+"top": "QUESOS",
+"sub": "QUESO ESPECIALID"
+},
+{
+"cod": "5607",
+"n": "QUESO RALLADO \"LA QUESERA\" x 100gr",
+"p": 1922.0,
+"uxb": 50,
+"top": "QUESOS",
+"sub": "RALLADOS"
+},
+{
+"cod": "5606",
+"n": "QUESO RALLADO \"LA QUESERA\" x 40gr",
+"p": 857.1,
+"uxb": 120,
+"top": "QUESOS",
+"sub": "RALLADOS"
+},
+{
+"cod": "5352",
+"n": "QUESO RALLADO \"LS\" x 35gr",
+"p": 1762.89,
+"uxb": 10,
+"top": "QUESOS",
+"sub": "RALLADOS"
+},
+{
+"cod": "5428",
+"n": "QUESO RALLADO \"TREMBLAY\" x 120gr",
+"p": 3471.87,
+"uxb": 40,
+"top": "QUESOS",
+"sub": "RALLADOS"
+},
+{
+"cod": "5427",
+"n": "QUESO RALLADO \"TREMBLAY\" x 40gr",
+"p": 1325.35,
+"uxb": 20,
+"top": "QUESOS",
+"sub": "RALLADOS"
+},
+{
+"cod": "5665",
+"n": "CUENCO BLANCO JOVEN x 400 cc",
+"p": 1523.76,
+"uxb": 30,
+"top": "VAJILLA",
+"sub": "PLASTICO"
+},
+{
+"cod": "5664",
+"n": "VASO BLANCO JOVEN x 300 cc",
+"p": 1279.42,
+"uxb": 20,
+"top": "VAJILLA",
+"sub": "PLASTICO"
+},
+{
+"cod": "20",
+"n": "JUGO DE LIMON \"COSTA DEL SOL\" x 500ml",
+"p": 1708.72,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "JUGO DE LIMON"
+},
+{
+"cod": "21",
+"n": "JUGO DE LIMON \"COSTA DEL SOL\" x 960ml",
+"p": 2668.43,
+"uxb": 8,
+"top": "VINAGRES Y ADERE",
+"sub": "JUGO DE LIMON"
+},
+{
+"cod": "5962",
+"n": "JUGO LIMON \"MINERVA\" x 500ml",
+"p": 2727.61,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "JUGO DE LIMON"
+},
+{
+"cod": "6109",
+"n": "KETCHUP \"HELLMANNS\" DP x 250gr",
+"p": 2173.67,
+"uxb": 24,
+"top": "VINAGRES Y ADERE",
+"sub": "KETCHUP"
+},
+{
+"cod": "6179",
+"n": "KETCHUP \"HELLMANNS\" DP x 500gr",
+"p": 3952.81,
+"uxb": 15,
+"top": "VINAGRES Y ADERE",
+"sub": "KETCHUP"
+},
+{
+"cod": "6039",
+"n": "KETCHUP \"NATURA\" DP x 500cc",
+"p": 3051.59,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "KETCHUP"
+},
+{
+"cod": "6114",
+"n": "MAYONESA \"HELLMANNS\" DP x 237gr",
+"p": 1427.14,
+"uxb": 24,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "6115",
+"n": "MAYONESA \"HELLMANNS\" DP x 475gr",
+"p": 2691.42,
+"uxb": 15,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "6116",
+"n": "MAYONESA \"HELLMANNS\" DP x 950gr",
+"p": 5382.61,
+"uxb": 8,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "5699",
+"n": "MAYONESA \"MENOYO\" x 100 cc",
+"p": 407.78,
+"uxb": 80,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "5700",
+"n": "MAYONESA \"MENOYO\" x 250 cc",
+"p": 776.45,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "5701",
+"n": "MAYONESA \"MENOYO\" x 500 cc",
+"p": 1633.18,
+"uxb": 15,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "6036",
+"n": "MAYONESA \"NATURA\" DP x 1000cc",
+"p": 5364.41,
+"uxb": 8,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "6035",
+"n": "MAYONESA \"NATURA\" DP x 500cc",
+"p": 2736.03,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "1155",
+"n": "MAYONESA BENIDORM x 460 gr",
+"p": 1920.9,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "1595",
+"n": "MAYONESA COSTA DEL SOL x 250 cc",
+"p": 912.24,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "1727",
+"n": "MAYONESA COSTA DEL SOL x 500 cc",
+"p": 1810.49,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "MAYONESA"
+},
+{
+"cod": "3486",
+"n": "MOSTAZA \"BENIDORM\" x 3 kg",
+"p": 5946.05,
+"uxb": 4,
+"top": "VINAGRES Y ADERE",
+"sub": "MOSTAZA"
+},
+{
+"cod": "5702",
+"n": "MOSTAZA \"MENOYO\" x 250 cc",
+"p": 803.74,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "MOSTAZA"
+},
+{
+"cod": "6042",
+"n": "MOSTAZA \"NATURA\" DP x 250cc",
+"p": 1038.56,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "MOSTAZA"
+},
+{
+"cod": "6043",
+"n": "MOSTAZA \"NATURA\" DP x 500cc",
+"p": 2048.16,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "MOSTAZA"
+},
+{
+"cod": "6112",
+"n": "MOSTAZA \"SAVORA\" DP x 250gr",
+"p": 1422.33,
+"uxb": 24,
+"top": "VINAGRES Y ADERE",
+"sub": "MOSTAZA"
+},
+{
+"cod": "6113",
+"n": "MOSTAZA \"SAVORA\" DP x 500gr",
+"p": 2733.24,
+"uxb": 15,
+"top": "VINAGRES Y ADERE",
+"sub": "MOSTAZA"
+},
+{
+"cod": "1156",
+"n": "MOSTAZA BENIDORM x 480 gr",
+"p": 1792.32,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "MOSTAZA"
+},
+{
+"cod": "6111",
+"n": "SALSA GOLF \"HELLMANNS\" DP x 250gr",
+"p": 2620.27,
+"uxb": 24,
+"top": "VINAGRES Y ADERE",
+"sub": "SALSA GOLF"
+},
+{
+"cod": "1357",
+"n": "CHIMICHURRI HALCONERO x 500 cc",
+"p": 4218.41,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "SALSAS VARIAS"
+},
+{
+"cod": "6085",
+"n": "SALSA BARBACOA \"NATURA\" DP x 250cc",
+"p": 1526.34,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "SALSAS VARIAS"
+},
+{
+"cod": "1163",
+"n": "SALSA QUESO CHEDDAR BENIDORM x 470 gr",
+"p": 3216.84,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "SALSAS VARIAS"
+},
+{
+"cod": "177",
+"n": "VINAGRE ALCOHOL HALCONERO x 930 cc",
+"p": 1294.73,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "VINAGRES"
+},
+{
+"cod": "180",
+"n": "VINAGRE ALCOHOL HALCONERO x 500 cc",
+"p": 1097.7,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "VINAGRES"
+},
+{
+"cod": "181",
+"n": "VINAGRE ALCOHOL HALCONERO x 5000 cc",
+"p": 5471.65,
+"uxb": 3,
+"top": "VINAGRES Y ADERE",
+"sub": "VINAGRES"
+},
+{
+"cod": "6194",
+"n": "VINAGRE DE ALCOHOL \"CASALTA\" x 1Lt",
+"p": 1669.61,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "VINAGRES"
+},
+{
+"cod": "6193",
+"n": "VINAGRE DE ALCOHOL \"CASALTA\" x 500ml",
+"p": 1177.6,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "VINAGRES"
+},
+{
+"cod": "6074",
+"n": "VINAGRE DE ALCOHOL \"MENOYO\" x 1 Lt",
+"p": 1562.86,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "VINAGRES"
+},
+{
+"cod": "5703",
+"n": "VINAGRE DE ALCOHOL \"MENOYO\" x 250 ml",
+"p": 894.76,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "VINAGRES"
+},
+{
+"cod": "179",
+"n": "VINAGRE MANZANA HALCONERO x 500 cc",
+"p": 2150.38,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "VINAGRES"
+},
+{
+"cod": "178",
+"n": "VINAGRE MANZANA HALCONERO x 930 cc",
+"p": 2716.12,
+"uxb": 12,
+"top": "VINAGRES Y ADERE",
+"sub": "VINAGRES"
+}
+]
