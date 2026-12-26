@@ -5,7 +5,8 @@
 "p": 3535.76,
 "uxb": 12,
 "top": "ACEITES",
-"sub": "ACEITE AEROSOL"
+"sub": "ACEITE AEROSOL",
+"pb": 3252.9
 },
 {
 "cod": "429",
@@ -13,7 +14,8 @@
 "p": 3828.5,
 "uxb": 6,
 "top": "ACEITES",
-"sub": "ACEITE AEROSOL"
+"sub": "ACEITE AEROSOL",
+"pb": 3522.22
 },
 {
 "cod": "6163",
@@ -21,7 +23,8 @@
 "p": 2738.73,
 "uxb": 15,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": 2519.63
 },
 {
 "cod": "6264",
@@ -29,7 +32,8 @@
 "p": 20325.96,
 "uxb": 4,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": null
 },
 {
 "cod": "5062",
@@ -37,7 +41,8 @@
 "p": 6276.99,
 "uxb": 12,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": 5774.83
 },
 {
 "cod": "5364",
@@ -45,7 +50,8 @@
 "p": 12857.46,
 "uxb": 6,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": null
 },
 {
 "cod": "5436",
@@ -53,7 +59,8 @@
 "p": 21306.64,
 "uxb": 4,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": null
 },
 {
 "cod": "5363",
@@ -61,7 +68,8 @@
 "p": 4087.01,
 "uxb": 12,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": 3760.05
 },
 {
 "cod": "6045",
@@ -69,7 +77,8 @@
 "p": 6539.65,
 "uxb": 12,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": 6016.48
 },
 {
 "cod": "6046",
@@ -77,7 +86,8 @@
 "p": 12817.38,
 "uxb": 6,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": null
 },
 {
 "cod": "6047",
@@ -85,7 +95,8 @@
 "p": 21362.31,
 "uxb": 4,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": null
 },
 {
 "cod": "6044",
@@ -93,7 +104,8 @@
 "p": 4130.39,
 "uxb": 15,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": 3799.95
 },
 {
 "cod": "5020",
@@ -101,7 +113,8 @@
 "p": 3853.97,
 "uxb": 15,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": 3545.66
 },
 {
 "cod": "566",
@@ -109,7 +122,8 @@
 "p": 6244.25,
 "uxb": 12,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": 5744.71
 },
 {
 "cod": "427",
@@ -117,7 +131,8 @@
 "p": 20427.61,
 "uxb": 4,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": null
 },
 {
 "cod": "487",
@@ -125,7 +140,8 @@
 "p": 3723.84,
 "uxb": 15,
 "top": "ACEITES",
-"sub": "ACEITE GIRASOL"
+"sub": "ACEITE GIRASOL",
+"pb": 3425.93
 },
 {
 "cod": "2204",
@@ -133,7 +149,8 @@
 "p": 3023.99,
 "uxb": 15,
 "top": "ACEITES",
-"sub": "ACEITE MEZCLA"
+"sub": "ACEITE MEZCLA",
+"pb": 2782.07
 },
 {
 "cod": "6222",
@@ -141,7 +158,8 @@
 "p": 14899.98,
 "uxb": 12,
 "top": "ACEITES",
-"sub": "ACEITE OLIVA"
+"sub": "ACEITE OLIVA",
+"pb": null
 },
 {
 "cod": "6051",
@@ -149,7 +167,8 @@
 "p": 12881.88,
 "uxb": 12,
 "top": "ACEITES",
-"sub": "ACEITE OLIVA"
+"sub": "ACEITE OLIVA",
+"pb": null
 },
 {
 "cod": "5978",
@@ -157,7 +176,8 @@
 "p": 545.39,
 "uxb": 24,
 "top": "CALDOS Y SOPAS",
-"sub": "CALDOS"
+"sub": "CALDOS",
+"pb": 501.76
 },
 {
 "cod": "6118",
@@ -165,7 +185,8 @@
 "p": 2560.95,
 "uxb": 80,
 "top": "CALDOS Y SOPAS",
-"sub": "CALDOS"
+"sub": "CALDOS",
+"pb": 2356.07
 },
 {
 "cod": "5977",
@@ -173,7 +194,8 @@
 "p": 551.25,
 "uxb": 24,
 "top": "CALDOS Y SOPAS",
-"sub": "CALDOS"
+"sub": "CALDOS",
+"pb": 507.15
 },
 {
 "cod": "6119",
@@ -181,7 +203,8 @@
 "p": 2560.95,
 "uxb": 80,
 "top": "CALDOS Y SOPAS",
-"sub": "CALDOS"
+"sub": "CALDOS",
+"pb": 2356.07
 },
 {
 "cod": "5980",
@@ -189,7 +212,8 @@
 "p": 1401.51,
 "uxb": 10,
 "top": "CALDOS Y SOPAS",
-"sub": "CALDOS"
+"sub": "CALDOS",
+"pb": 1289.38
 },
 {
 "cod": "3575",
@@ -197,7 +221,8 @@
 "p": 1564.35,
 "uxb": 80,
 "top": "CALDOS Y SOPAS",
-"sub": "CALDOS"
+"sub": "CALDOS",
+"pb": 1439.2
 },
 {
 "cod": "3574",
@@ -205,7 +230,8 @@
 "p": 1564.35,
 "uxb": 80,
 "top": "CALDOS Y SOPAS",
-"sub": "CALDOS"
+"sub": "CALDOS",
+"pb": 1439.2
 },
 {
 "cod": "6184",
@@ -213,7 +239,8 @@
 "p": 2160.28,
 "uxb": 10,
 "top": "CALDOS Y SOPAS",
-"sub": "SOPAS"
+"sub": "SOPAS",
+"pb": 1987.46
 },
 {
 "cod": "6183",
@@ -221,7 +248,8 @@
 "p": 2071.49,
 "uxb": 10,
 "top": "CALDOS Y SOPAS",
-"sub": "SOPAS"
+"sub": "SOPAS",
+"pb": 1905.77
 },
 {
 "cod": "6121",
@@ -229,7 +257,8 @@
 "p": 2114.2,
 "uxb": 10,
 "top": "CALDOS Y SOPAS",
-"sub": "SOPAS"
+"sub": "SOPAS",
+"pb": 1945.06
 },
 {
 "cod": "6120",
@@ -237,7 +266,8 @@
 "p": 2114.2,
 "uxb": 10,
 "top": "CALDOS Y SOPAS",
-"sub": "SOPAS"
+"sub": "SOPAS",
+"pb": 1945.06
 },
 {
 "cod": "3536",
@@ -245,7 +275,8 @@
 "p": 1532.25,
 "uxb": 26,
 "top": "CEREALES",
-"sub": "AZUCARADOS"
+"sub": "AZUCARADOS",
+"pb": 1409.67
 },
 {
 "cod": "5119",
@@ -253,7 +284,8 @@
 "p": 3515.92,
 "uxb": 22,
 "top": "CEREALES",
-"sub": "AZUCARADOS"
+"sub": "AZUCARADOS",
+"pb": 3234.65
 },
 {
 "cod": "1478",
@@ -261,7 +293,8 @@
 "p": 1248.36,
 "uxb": 26,
 "top": "CEREALES",
-"sub": "AZUCARADOS"
+"sub": "AZUCARADOS",
+"pb": 1148.49
 },
 {
 "cod": "5471",
@@ -269,7 +302,8 @@
 "p": 1254.95,
 "uxb": 96,
 "top": "CEREALES",
-"sub": "BARRAS"
+"sub": "BARRAS",
+"pb": 1154.56
 },
 {
 "cod": "5472",
@@ -277,7 +311,8 @@
 "p": 1254.95,
 "uxb": 96,
 "top": "CEREALES",
-"sub": "BARRAS"
+"sub": "BARRAS",
+"pb": 1154.56
 },
 {
 "cod": "5120",
@@ -285,7 +320,8 @@
 "p": 2911.6,
 "uxb": 22,
 "top": "CEREALES",
-"sub": "BASICOS"
+"sub": "BASICOS",
+"pb": 2678.67
 },
 {
 "cod": "5245",
@@ -293,7 +329,8 @@
 "p": 1439.12,
 "uxb": 18,
 "top": "CEREALES",
-"sub": "CHOCOLATE CEREAL"
+"sub": "CHOCOLATE CEREAL",
+"pb": 1323.99
 },
 {
 "cod": "3470",
@@ -301,7 +338,8 @@
 "p": 14084.39,
 "uxb": 5,
 "top": "CEREALES",
-"sub": "CHOCOLATE CEREAL"
+"sub": "CHOCOLATE CEREAL",
+"pb": null
 },
 {
 "cod": "5244",
@@ -309,7 +347,8 @@
 "p": 1439.12,
 "uxb": 18,
 "top": "CEREALES",
-"sub": "FRUTADOS Y MIEL"
+"sub": "FRUTADOS Y MIEL",
+"pb": 1323.99
 },
 {
 "cod": "1474",
@@ -317,7 +356,8 @@
 "p": 1389.88,
 "uxb": 20,
 "top": "CEREALES",
-"sub": "FRUTADOS Y MIEL"
+"sub": "FRUTADOS Y MIEL",
+"pb": 1278.69
 },
 {
 "cod": "3884",
@@ -325,7 +365,8 @@
 "p": 13129.0,
 "uxb": 5,
 "top": "CEREALES",
-"sub": "FRUTADOS Y MIEL"
+"sub": "FRUTADOS Y MIEL",
+"pb": null
 },
 {
 "cod": "3473",
@@ -333,7 +374,8 @@
 "p": 13383.26,
 "uxb": 6,
 "top": "CEREALES",
-"sub": "FRUTADOS Y MIEL"
+"sub": "FRUTADOS Y MIEL",
+"pb": null
 },
 {
 "cod": "4417",
@@ -341,7 +383,8 @@
 "p": 2225.68,
 "uxb": 18,
 "top": "CEREALES",
-"sub": "INFLADOS"
+"sub": "INFLADOS",
+"pb": 2047.62
 },
 {
 "cod": "2339",
@@ -349,7 +392,8 @@
 "p": 2225.68,
 "uxb": 18,
 "top": "CEREALES",
-"sub": "INFLADOS"
+"sub": "INFLADOS",
+"pb": 2047.62
 },
 {
 "cod": "3885",
@@ -357,7 +401,8 @@
 "p": 21531.09,
 "uxb": 5,
 "top": "CEREALES",
-"sub": "INFLADOS"
+"sub": "INFLADOS",
+"pb": null
 },
 {
 "cod": "2338",
@@ -365,7 +410,8 @@
 "p": 2225.68,
 "uxb": 18,
 "top": "CEREALES",
-"sub": "INFLADOS"
+"sub": "INFLADOS",
+"pb": 2047.62
 },
 {
 "cod": "2340",
@@ -373,7 +419,8 @@
 "p": 2225.68,
 "uxb": 18,
 "top": "CEREALES",
-"sub": "INFLADOS"
+"sub": "INFLADOS",
+"pb": 2047.62
 },
 {
 "cod": "6186",
@@ -381,7 +428,8 @@
 "p": 2360.64,
 "uxb": 10,
 "top": "CEREALES",
-"sub": "MULTICEREAL"
+"sub": "MULTICEREAL",
+"pb": 2171.79
 },
 {
 "cod": "6187",
@@ -389,7 +437,8 @@
 "p": 6233.84,
 "uxb": 12,
 "top": "CEREALES",
-"sub": "MULTICEREAL"
+"sub": "MULTICEREAL",
+"pb": 5735.13
 },
 {
 "cod": "5952",
@@ -397,7 +446,8 @@
 "p": 2779.44,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 2557.09
 },
 {
 "cod": "5953",
@@ -405,7 +455,8 @@
 "p": 1463.68,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1346.58
 },
 {
 "cod": "5122",
@@ -413,7 +464,8 @@
 "p": 840.82,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 773.56
 },
 {
 "cod": "5123",
@@ -421,7 +473,8 @@
 "p": 1687.47,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1552.47
 },
 {
 "cod": "5124",
@@ -429,7 +482,8 @@
 "p": 967.79,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 890.37
 },
 {
 "cod": "6289",
@@ -437,7 +491,8 @@
 "p": 1170.02,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1076.42
 },
 {
 "cod": "5433",
@@ -445,7 +500,8 @@
 "p": 2277.42,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 2095.23
 },
 {
 "cod": "5432",
@@ -453,7 +509,8 @@
 "p": 1196.83,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1101.08
 },
 {
 "cod": "526",
@@ -461,7 +518,8 @@
 "p": 1610.12,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1481.31
 },
 {
 "cod": "5430",
@@ -469,7 +527,8 @@
 "p": 1821.07,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1675.38
 },
 {
 "cod": "5431",
@@ -477,7 +536,8 @@
 "p": 957.18,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 880.6
 },
 {
 "cod": "210",
@@ -485,7 +545,8 @@
 "p": 1200.78,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1104.72
 },
 {
 "cod": "211",
@@ -493,7 +554,8 @@
 "p": 652.01,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 599.85
 },
 {
 "cod": "504",
@@ -501,7 +563,8 @@
 "p": 676.74,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "LEGUMBRES SECAS"
+"sub": "LEGUMBRES SECAS",
+"pb": 622.6
 },
 {
 "cod": "4644",
@@ -509,7 +572,8 @@
 "p": 1244.87,
 "uxb": 20,
 "top": "CEREALES Y VEGET",
-"sub": "LEGUMBRES SECAS"
+"sub": "LEGUMBRES SECAS",
+"pb": 1145.28
 },
 {
 "cod": "4157",
@@ -517,7 +581,8 @@
 "p": 1080.72,
 "uxb": 20,
 "top": "CEREALES Y VEGET",
-"sub": "LEGUMBRES SECAS"
+"sub": "LEGUMBRES SECAS",
+"pb": 994.26
 },
 {
 "cod": "5671",
@@ -525,7 +590,8 @@
 "p": 1717.4,
 "uxb": 10,
 "top": "CEREALES Y VEGET",
-"sub": "LEGUMBRES SECAS"
+"sub": "LEGUMBRES SECAS",
+"pb": 1580.01
 },
 {
 "cod": "4159",
@@ -533,7 +599,8 @@
 "p": 754.1,
 "uxb": 20,
 "top": "CEREALES Y VEGET",
-"sub": "LEGUMBRES SECAS"
+"sub": "LEGUMBRES SECAS",
+"pb": 693.77
 },
 {
 "cod": "5753",
@@ -541,7 +608,8 @@
 "p": 482.81,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 444.18
 },
 {
 "cod": "5754",
@@ -549,7 +617,8 @@
 "p": 871.12,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 801.43
 },
 {
 "cod": "5755",
@@ -557,7 +626,8 @@
 "p": 646.04,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 594.35
 },
 {
 "cod": "2673",
@@ -565,7 +635,8 @@
 "p": 9194.89,
 "uxb": 6,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 8459.3
 },
 {
 "cod": "5756",
@@ -573,7 +644,8 @@
 "p": 579.03,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 532.71
 },
 {
 "cod": "5455",
@@ -581,7 +653,8 @@
 "p": 1258.51,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1157.83
 },
 {
 "cod": "5456",
@@ -589,7 +662,8 @@
 "p": 1007.77,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 927.15
 },
 {
 "cod": "5457",
@@ -597,7 +671,8 @@
 "p": 929.16,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 854.83
 },
 {
 "cod": "5778",
@@ -605,7 +680,8 @@
 "p": 1081.5,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 994.98
 },
 {
 "cod": "5453",
@@ -613,7 +689,8 @@
 "p": 1258.28,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1157.62
 },
 {
 "cod": "5757",
@@ -621,7 +698,8 @@
 "p": 579.03,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 532.71
 },
 {
 "cod": "5758",
@@ -629,7 +707,8 @@
 "p": 664.94,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 611.74
 },
 {
 "cod": "5759",
@@ -637,7 +716,8 @@
 "p": 582.46,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 535.87
 },
 {
 "cod": "5760",
@@ -645,7 +725,8 @@
 "p": 551.54,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 507.41
 },
 {
 "cod": "5450",
@@ -653,7 +734,8 @@
 "p": 923.36,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 849.49
 },
 {
 "cod": "5451",
@@ -661,7 +743,8 @@
 "p": 1526.1,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1404.01
 },
 {
 "cod": "5468",
@@ -669,7 +752,8 @@
 "p": 970.04,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 892.44
 },
 {
 "cod": "5777",
@@ -677,7 +761,8 @@
 "p": 1142.86,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1051.43
 },
 {
 "cod": "5779",
@@ -685,7 +770,8 @@
 "p": 2328.45,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 2142.17
 },
 {
 "cod": "5460",
@@ -693,7 +779,8 @@
 "p": 1442.82,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1327.39
 },
 {
 "cod": "5469",
@@ -701,7 +788,8 @@
 "p": 2597.21,
 "uxb": 25,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 2389.43
 },
 {
 "cod": "5461",
@@ -709,7 +797,8 @@
 "p": 1639.47,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1508.31
 },
 {
 "cod": "5464",
@@ -717,7 +806,8 @@
 "p": 973.51,
 "uxb": 24,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 895.63
 },
 {
 "cod": "5780",
@@ -725,7 +815,8 @@
 "p": 1752.44,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1612.24
 },
 {
 "cod": "5462",
@@ -733,7 +824,8 @@
 "p": 1929.88,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1775.49
 },
 {
 "cod": "5880",
@@ -741,7 +833,8 @@
 "p": 1403.63,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1291.34
 },
 {
 "cod": "5463",
@@ -749,7 +842,8 @@
 "p": 1367.2,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1257.82
 },
 {
 "cod": "5465",
@@ -757,7 +851,8 @@
 "p": 1307.34,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1202.75
 },
 {
 "cod": "5470",
@@ -765,7 +860,8 @@
 "p": 2354.26,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 2165.91
 },
 {
 "cod": "5466",
@@ -773,7 +869,8 @@
 "p": 994.47,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 914.91
 },
 {
 "cod": "5458",
@@ -781,7 +878,8 @@
 "p": 1601.87,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1473.72
 },
 {
 "cod": "5761",
@@ -789,7 +887,8 @@
 "p": 888.3,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 817.24
 },
 {
 "cod": "5762",
@@ -797,7 +896,8 @@
 "p": 1324.73,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1218.75
 },
 {
 "cod": "5763",
@@ -805,7 +905,8 @@
 "p": 750.85,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 690.78
 },
 {
 "cod": "5764",
@@ -813,7 +914,8 @@
 "p": 496.55,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 456.83
 },
 {
 "cod": "5765",
@@ -821,7 +923,8 @@
 "p": 1371.12,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1261.43
 },
 {
 "cod": "1121",
@@ -829,7 +932,8 @@
 "p": 670.42,
 "uxb": 5,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 616.79
 },
 {
 "cod": "5766",
@@ -837,7 +941,8 @@
 "p": 895.18,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 823.56
 },
 {
 "cod": "5767",
@@ -845,7 +950,8 @@
 "p": 716.48,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 659.17
 },
 {
 "cod": "5452",
@@ -853,7 +959,8 @@
 "p": 664.29,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 611.14
 },
 {
 "cod": "5776",
@@ -861,7 +968,8 @@
 "p": 1553.73,
 "uxb": 12,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1429.43
 },
 {
 "cod": "5454",
@@ -869,7 +977,8 @@
 "p": 1870.63,
 "uxb": 25,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1720.98
 },
 {
 "cod": "5774",
@@ -877,7 +986,8 @@
 "p": 1360.83,
 "uxb": 40,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1251.96
 },
 {
 "cod": "5770",
@@ -885,7 +995,8 @@
 "p": 1182.43,
 "uxb": 40,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1087.83
 },
 {
 "cod": "5775",
@@ -893,7 +1004,8 @@
 "p": 1360.83,
 "uxb": 40,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1251.96
 },
 {
 "cod": "5772",
@@ -901,7 +1013,8 @@
 "p": 1360.83,
 "uxb": 40,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1251.96
 },
 {
 "cod": "5773",
@@ -909,7 +1022,8 @@
 "p": 1360.83,
 "uxb": 40,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1251.96
 },
 {
 "cod": "5771",
@@ -917,7 +1031,8 @@
 "p": 1182.43,
 "uxb": 40,
 "top": "CONDIMENTOS",
-"sub": "ESPECIAS"
+"sub": "ESPECIAS",
+"pb": 1087.83
 },
 {
 "cod": "36",
@@ -925,7 +1040,8 @@
 "p": 800.57,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "SAL"
+"sub": "SAL",
+"pb": 736.53
 },
 {
 "cod": "35",
@@ -933,7 +1049,8 @@
 "p": 1026.38,
 "uxb": 24,
 "top": "CONDIMENTOS",
-"sub": "SAL"
+"sub": "SAL",
+"pb": 944.27
 },
 {
 "cod": "33",
@@ -941,7 +1058,8 @@
 "p": 464.24,
 "uxb": 20,
 "top": "CONDIMENTOS",
-"sub": "SAL"
+"sub": "SAL",
+"pb": 427.1
 },
 {
 "cod": "34",
@@ -949,7 +1067,8 @@
 "p": 1086.38,
 "uxb": 24,
 "top": "CONDIMENTOS",
-"sub": "SAL"
+"sub": "SAL",
+"pb": 999.47
 },
 {
 "cod": "5162",
@@ -957,7 +1076,8 @@
 "p": 2192.76,
 "uxb": 15,
 "top": "CONDIMENTOS",
-"sub": "SAL"
+"sub": "SAL",
+"pb": 2017.34
 },
 {
 "cod": "37",
@@ -965,7 +1085,8 @@
 "p": 787.94,
 "uxb": 10,
 "top": "CONDIMENTOS",
-"sub": "SAL"
+"sub": "SAL",
+"pb": 724.91
 },
 {
 "cod": "677",
@@ -973,7 +1094,8 @@
 "p": 993.22,
 "uxb": 24,
 "top": "CONDIMENTOS",
-"sub": "SAL"
+"sub": "SAL",
+"pb": 913.76
 },
 {
 "cod": "2830",
@@ -981,7 +1103,8 @@
 "p": 2891.24,
 "uxb": 15,
 "top": "CONDIMENTOS",
-"sub": "SAL"
+"sub": "SAL",
+"pb": 2659.94
 },
 {
 "cod": "2829",
@@ -989,7 +1112,8 @@
 "p": 1613.78,
 "uxb": 15,
 "top": "CONDIMENTOS",
-"sub": "SAL"
+"sub": "SAL",
+"pb": 1484.68
 },
 {
 "cod": "264",
@@ -997,7 +1121,8 @@
 "p": 164.94,
 "uxb": 5,
 "top": "CONDIMENTOS",
-"sub": "SALSAS"
+"sub": "SALSAS",
+"pb": 151.75
 },
 {
 "cod": "4375",
@@ -1005,7 +1130,8 @@
 "p": 996.96,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "CARNE CONSERV"
+"sub": "CARNE CONSERV",
+"pb": 917.2
 },
 {
 "cod": "5698",
@@ -1013,7 +1139,8 @@
 "p": 1052.17,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "CARNE CONSERV"
+"sub": "CARNE CONSERV",
+"pb": 968.0
 },
 {
 "cod": "4374",
@@ -1021,7 +1148,8 @@
 "p": 996.96,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "CARNE CONSERV"
+"sub": "CARNE CONSERV",
+"pb": 917.2
 },
 {
 "cod": "5697",
@@ -1029,7 +1157,8 @@
 "p": 1052.17,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "CARNE CONSERV"
+"sub": "CARNE CONSERV",
+"pb": 968.0
 },
 {
 "cod": "1363",
@@ -1037,7 +1166,8 @@
 "p": 3553.19,
 "uxb": 12,
 "top": "CONSERVAS",
-"sub": "FRUTAS CONSERV"
+"sub": "FRUTAS CONSERV",
+"pb": 3268.93
 },
 {
 "cod": "2713",
@@ -1045,7 +1175,8 @@
 "p": 3471.49,
 "uxb": 12,
 "top": "CONSERVAS",
-"sub": "FRUTAS CONSERV"
+"sub": "FRUTAS CONSERV",
+"pb": 3193.77
 },
 {
 "cod": "5636",
@@ -1053,7 +1184,8 @@
 "p": 2246.08,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 2066.39
 },
 {
 "cod": "5635",
@@ -1061,7 +1193,8 @@
 "p": 2246.08,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 2066.39
 },
 {
 "cod": "353",
@@ -1069,7 +1202,8 @@
 "p": 1457.8,
 "uxb": 48,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 1341.18
 },
 {
 "cod": "342",
@@ -1077,7 +1211,8 @@
 "p": 1457.8,
 "uxb": 48,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 1341.18
 },
 {
 "cod": "5634",
@@ -1085,7 +1220,8 @@
 "p": 3126.66,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 2876.53
 },
 {
 "cod": "5633",
@@ -1093,7 +1229,8 @@
 "p": 3126.66,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 2876.53
 },
 {
 "cod": "5637",
@@ -1101,7 +1238,8 @@
 "p": 6137.77,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 5646.75
 },
 {
 "cod": "485",
@@ -1109,7 +1247,8 @@
 "p": 26311.99,
 "uxb": 9,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": null
 },
 {
 "cod": "591",
@@ -1117,7 +1256,8 @@
 "p": 7135.7,
 "uxb": 12,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 6564.84
 },
 {
 "cod": "6237",
@@ -1125,7 +1265,8 @@
 "p": 2469.17,
 "uxb": 48,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 2271.64
 },
 {
 "cod": "5991",
@@ -1133,7 +1274,8 @@
 "p": 2541.27,
 "uxb": 48,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 2337.96
 },
 {
 "cod": "3940",
@@ -1141,7 +1283,8 @@
 "p": 3872.41,
 "uxb": 48,
 "top": "CONSERVAS",
-"sub": "PESCADO CONSERVA"
+"sub": "PESCADO CONSERVA",
+"pb": 3562.61
 },
 {
 "cod": "5827",
@@ -1149,7 +1292,8 @@
 "p": 1578.47,
 "uxb": 15,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1452.2
 },
 {
 "cod": "5185",
@@ -1157,7 +1301,8 @@
 "p": 1126.02,
 "uxb": 12,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1035.94
 },
 {
 "cod": "5241",
@@ -1165,7 +1310,8 @@
 "p": 1298.17,
 "uxb": 12,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1194.32
 },
 {
 "cod": "5284",
@@ -1173,7 +1319,8 @@
 "p": 343.81,
 "uxb": 18,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 316.31
 },
 {
 "cod": "3759",
@@ -1181,7 +1328,8 @@
 "p": 694.78,
 "uxb": 12,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 639.19
 },
 {
 "cod": "4868",
@@ -1189,7 +1337,8 @@
 "p": 873.43,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 803.55
 },
 {
 "cod": "1231",
@@ -1197,7 +1346,8 @@
 "p": 694.52,
 "uxb": 12,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 638.96
 },
 {
 "cod": "4616",
@@ -1205,7 +1355,8 @@
 "p": 136.69,
 "uxb": 12,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 125.75
 },
 {
 "cod": "5618",
@@ -1213,7 +1364,8 @@
 "p": 1555.53,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1431.09
 },
 {
 "cod": "544",
@@ -1221,7 +1373,8 @@
 "p": 1175.45,
 "uxb": 12,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1081.41
 },
 {
 "cod": "5617",
@@ -1229,7 +1382,8 @@
 "p": 1555.53,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1431.09
 },
 {
 "cod": "5620",
@@ -1237,7 +1391,8 @@
 "p": 1555.53,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1431.09
 },
 {
 "cod": "5622",
@@ -1245,7 +1400,8 @@
 "p": 1555.53,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1431.09
 },
 {
 "cod": "5826",
@@ -1253,7 +1409,8 @@
 "p": 1306.78,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1202.23
 },
 {
 "cod": "2258",
@@ -1261,7 +1418,8 @@
 "p": 1612.95,
 "uxb": 8,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1483.91
 },
 {
 "cod": "4867",
@@ -1269,7 +1427,8 @@
 "p": 1741.5,
 "uxb": 8,
 "top": "CONSERVAS",
-"sub": "TOMATES CONSERV"
+"sub": "TOMATES CONSERV",
+"pb": 1602.18
 },
 {
 "cod": "5375",
@@ -1277,7 +1436,8 @@
 "p": 607.08,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 558.51
 },
 {
 "cod": "349",
@@ -1285,7 +1445,8 @@
 "p": 3183.44,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 2928.76
 },
 {
 "cod": "1432",
@@ -1293,7 +1454,8 @@
 "p": 811.54,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 746.62
 },
 {
 "cod": "155",
@@ -1301,7 +1463,8 @@
 "p": 925.2,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 851.19
 },
 {
 "cod": "6233",
@@ -1309,7 +1472,8 @@
 "p": 1680.09,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 1545.68
 },
 {
 "cod": "370",
@@ -1317,7 +1481,8 @@
 "p": 1560.22,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 1435.4
 },
 {
 "cod": "2099",
@@ -1325,7 +1490,8 @@
 "p": 869.92,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 800.33
 },
 {
 "cod": "5378",
@@ -1333,7 +1499,8 @@
 "p": 757.88,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 697.25
 },
 {
 "cod": "156",
@@ -1341,7 +1508,8 @@
 "p": 1035.96,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 953.08
 },
 {
 "cod": "158",
@@ -1349,7 +1517,8 @@
 "p": 995.86,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 916.19
 },
 {
 "cod": "5376",
@@ -1357,7 +1526,8 @@
 "p": 799.55,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 735.59
 },
 {
 "cod": "3276",
@@ -1365,7 +1535,8 @@
 "p": 930.72,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 856.27
 },
 {
 "cod": "508",
@@ -1373,7 +1544,8 @@
 "p": 5051.22,
 "uxb": 12,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 4647.12
 },
 {
 "cod": "961",
@@ -1381,7 +1553,8 @@
 "p": 1883.15,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 1732.5
 },
 {
 "cod": "4801",
@@ -1389,7 +1562,8 @@
 "p": 1883.15,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 1883.15
 },
 {
 "cod": "1289",
@@ -1397,7 +1571,8 @@
 "p": 1050.84,
 "uxb": 24,
 "top": "CONSERVAS",
-"sub": "VEG CONSERV"
+"sub": "VEG CONSERV",
+"pb": 966.77
 },
 {
 "cod": "6349",
@@ -1405,7 +1580,8 @@
 "p": 1313.0,
 "uxb": 30,
 "top": "DESCARTABLES",
-"sub": "BOLSAS MULTIUSO"
+"sub": "BOLSAS MULTIUSO",
+"pb": 1207.96
 },
 {
 "cod": "6348",
@@ -1413,7 +1589,8 @@
 "p": 1317.78,
 "uxb": 30,
 "top": "DESCARTABLES",
-"sub": "BOLSAS MULTIUSO"
+"sub": "BOLSAS MULTIUSO",
+"pb": 1212.35
 },
 {
 "cod": "6350",
@@ -1421,7 +1598,8 @@
 "p": 2342.33,
 "uxb": 30,
 "top": "DESCARTABLES",
-"sub": "BOLSAS MULTIUSO"
+"sub": "BOLSAS MULTIUSO",
+"pb": 2154.94
 },
 {
 "cod": "6291",
@@ -1429,7 +1607,8 @@
 "p": 4722.07,
 "uxb": 10,
 "top": "DESCARTABLES",
-"sub": "FILTROS DE PAPEL"
+"sub": "FILTROS DE PAPEL",
+"pb": 4344.31
 },
 {
 "cod": "6214",
@@ -1437,7 +1616,8 @@
 "p": 1538.15,
 "uxb": 12,
 "top": "DULCES",
-"sub": "DE PASTA"
+"sub": "DE PASTA",
+"pb": 1415.1
 },
 {
 "cod": "4385",
@@ -1445,7 +1625,8 @@
 "p": 1489.37,
 "uxb": 10,
 "top": "DULCES",
-"sub": "DE PASTA"
+"sub": "DE PASTA",
+"pb": 1370.22
 },
 {
 "cod": "6215",
@@ -1453,7 +1634,8 @@
 "p": 1615.32,
 "uxb": 12,
 "top": "DULCES",
-"sub": "DE PASTA"
+"sub": "DE PASTA",
+"pb": 1486.1
 },
 {
 "cod": "4384",
@@ -1461,7 +1643,8 @@
 "p": 1489.37,
 "uxb": 10,
 "top": "DULCES",
-"sub": "DE PASTA"
+"sub": "DE PASTA",
+"pb": 1370.22
 },
 {
 "cod": "4383",
@@ -1469,7 +1652,8 @@
 "p": 1916.1,
 "uxb": 10,
 "top": "DULCES",
-"sub": "DE PASTA"
+"sub": "DE PASTA",
+"pb": 1762.81
 },
 {
 "cod": "5320",
@@ -1477,7 +1661,8 @@
 "p": 3632.99,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "DULCE DE LECHE"
+"sub": "DULCE DE LECHE",
+"pb": 3342.35
 },
 {
 "cod": "5479",
@@ -1485,7 +1670,8 @@
 "p": 8746.91,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "DULCE DE LECHE"
+"sub": "DULCE DE LECHE",
+"pb": 8047.16
 },
 {
 "cod": "1688",
@@ -1493,7 +1679,8 @@
 "p": 7054.61,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "DULCE DE LECHE"
+"sub": "DULCE DE LECHE",
+"pb": 6490.24
 },
 {
 "cod": "1721",
@@ -1501,7 +1688,8 @@
 "p": 2612.7,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "DULCE DE LECHE"
+"sub": "DULCE DE LECHE",
+"pb": 2403.68
 },
 {
 "cod": "6104",
@@ -1509,7 +1697,8 @@
 "p": 2482.07,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "DULCE DE LECHE"
+"sub": "DULCE DE LECHE",
+"pb": 2283.5
 },
 {
 "cod": "2832",
@@ -1517,7 +1706,8 @@
 "p": 2645.68,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "DULCE DE LECHE"
+"sub": "DULCE DE LECHE",
+"pb": 2434.02
 },
 {
 "cod": "1798",
@@ -1525,7 +1715,8 @@
 "p": 7134.37,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "DULCE DE LECHE"
+"sub": "DULCE DE LECHE",
+"pb": 6563.62
 },
 {
 "cod": "1648",
@@ -1533,7 +1724,8 @@
 "p": 1953.11,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "DULCE DE LECHE"
+"sub": "DULCE DE LECHE",
+"pb": 1796.86
 },
 {
 "cod": "892",
@@ -1541,7 +1733,8 @@
 "p": 1020.03,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS DIET"
+"sub": "MERMELADAS DIET",
+"pb": 938.42
 },
 {
 "cod": "5480",
@@ -1549,7 +1742,8 @@
 "p": 7990.92,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS DIET"
+"sub": "MERMELADAS DIET",
+"pb": 7351.64
 },
 {
 "cod": "5482",
@@ -1557,7 +1751,8 @@
 "p": 8550.35,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS DIET"
+"sub": "MERMELADAS DIET",
+"pb": 7866.32
 },
 {
 "cod": "1817",
@@ -1565,7 +1760,8 @@
 "p": 2349.06,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 2161.13
 },
 {
 "cod": "557",
@@ -1573,7 +1769,8 @@
 "p": 2236.57,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 2057.65
 },
 {
 "cod": "558",
@@ -1581,7 +1778,8 @@
 "p": 2236.57,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 2057.65
 },
 {
 "cod": "562",
@@ -1589,7 +1787,8 @@
 "p": 2349.06,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 2161.13
 },
 {
 "cod": "559",
@@ -1597,7 +1796,8 @@
 "p": 2236.57,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 2057.65
 },
 {
 "cod": "590",
@@ -1605,7 +1805,8 @@
 "p": 1020.03,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 938.42
 },
 {
 "cod": "555",
@@ -1613,7 +1814,8 @@
 "p": 1012.35,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 931.36
 },
 {
 "cod": "2543",
@@ -1621,7 +1823,8 @@
 "p": 2541.3,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 2338.0
 },
 {
 "cod": "563",
@@ -1629,7 +1832,8 @@
 "p": 2637.77,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 2426.75
 },
 {
 "cod": "560",
@@ -1637,7 +1841,8 @@
 "p": 2481.52,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 2283.0
 },
 {
 "cod": "556",
@@ -1645,7 +1850,8 @@
 "p": 1116.98,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 1027.62
 },
 {
 "cod": "895",
@@ -1653,7 +1859,8 @@
 "p": 2407.02,
 "uxb": 6,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 2214.46
 },
 {
 "cod": "4395",
@@ -1661,7 +1868,8 @@
 "p": 1457.06,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 1340.49
 },
 {
 "cod": "5878",
@@ -1669,7 +1877,8 @@
 "p": 6399.91,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "MERMELADAS REGUL"
+"sub": "MERMELADAS REGUL",
+"pb": 5887.91
 },
 {
 "cod": "5478",
@@ -1677,7 +1886,8 @@
 "p": 6448.67,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "MIEL"
+"sub": "MIEL",
+"pb": 5932.77
 },
 {
 "cod": "5477",
@@ -1685,7 +1895,8 @@
 "p": 4498.2,
 "uxb": 12,
 "top": "DULCES UNTABLES",
-"sub": "PASTA DE MANI"
+"sub": "PASTA DE MANI",
+"pb": 4138.34
 },
 {
 "cod": "6284",
@@ -1693,7 +1904,8 @@
 "p": 1917.91,
 "uxb": 16,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS NEGRAS"
+"sub": "ACEITUNAS NEGRAS",
+"pb": 1764.48
 },
 {
 "cod": "6283",
@@ -1701,7 +1913,8 @@
 "p": 3111.43,
 "uxb": 12,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS NEGRAS"
+"sub": "ACEITUNAS NEGRAS",
+"pb": 2862.51
 },
 {
 "cod": "6285",
@@ -1709,7 +1922,8 @@
 "p": 1494.37,
 "uxb": 16,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS NEGRAS"
+"sub": "ACEITUNAS NEGRAS",
+"pb": 1374.82
 },
 {
 "cod": "2676",
@@ -1717,7 +1931,8 @@
 "p": 12808.67,
 "uxb": 6,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS NEGRAS"
+"sub": "ACEITUNAS NEGRAS",
+"pb": null
 },
 {
 "cod": "6276",
@@ -1725,7 +1940,8 @@
 "p": 1226.46,
 "uxb": 16,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 1128.34
 },
 {
 "cod": "6275",
@@ -1733,7 +1949,8 @@
 "p": 2052.57,
 "uxb": 12,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 1888.36
 },
 {
 "cod": "6274",
@@ -1741,7 +1958,8 @@
 "p": 1310.82,
 "uxb": 12,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 1205.95
 },
 {
 "cod": "6286",
@@ -1749,7 +1967,8 @@
 "p": 759.96,
 "uxb": 16,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 699.16
 },
 {
 "cod": "3259",
@@ -1757,7 +1976,8 @@
 "p": 2359.53,
 "uxb": 15,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 2170.77
 },
 {
 "cod": "2692",
@@ -1765,7 +1985,8 @@
 "p": 1252.48,
 "uxb": 15,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 1152.28
 },
 {
 "cod": "6277",
@@ -1773,7 +1994,8 @@
 "p": 2230.93,
 "uxb": 12,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 2052.45
 },
 {
 "cod": "6278",
@@ -1781,7 +2003,8 @@
 "p": 1282.92,
 "uxb": 16,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 1180.29
 },
 {
 "cod": "6288",
@@ -1789,7 +2012,8 @@
 "p": 721.85,
 "uxb": 16,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 664.1
 },
 {
 "cod": "4165",
@@ -1797,7 +2021,8 @@
 "p": 13121.55,
 "uxb": 6,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": null
 },
 {
 "cod": "6282",
@@ -1805,7 +2030,8 @@
 "p": 1874.01,
 "uxb": 16,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 1724.09
 },
 {
 "cod": "6281",
@@ -1813,7 +2039,8 @@
 "p": 3022.81,
 "uxb": 12,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 2780.98
 },
 {
 "cod": "3262",
@@ -1821,7 +2048,8 @@
 "p": 3198.17,
 "uxb": 15,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 2942.32
 },
 {
 "cod": "6279",
@@ -1829,7 +2057,8 @@
 "p": 2421.91,
 "uxb": 12,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 2228.15
 },
 {
 "cod": "6280",
@@ -1837,7 +2066,8 @@
 "p": 1430.3,
 "uxb": 16,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 1315.87
 },
 {
 "cod": "3261",
@@ -1845,7 +2075,8 @@
 "p": 2347.78,
 "uxb": 15,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 2159.95
 },
 {
 "cod": "2678",
@@ -1853,7 +2084,8 @@
 "p": 11827.55,
 "uxb": 6,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": null
 },
 {
 "cod": "2679",
@@ -1861,7 +2093,8 @@
 "p": 8646.98,
 "uxb": 6,
 "top": "ENCURTIDOS",
-"sub": "ACEITUNAS VERDES"
+"sub": "ACEITUNAS VERDES",
+"pb": 7955.22
 },
 {
 "cod": "3217",
@@ -1869,7 +2102,8 @@
 "p": 2399.76,
 "uxb": 15,
 "top": "ENCURTIDOS",
-"sub": "PICKLES"
+"sub": "PICKLES",
+"pb": 2207.78
 },
 {
 "cod": "5626",
@@ -1877,7 +2111,8 @@
 "p": 1167.44,
 "uxb": 10,
 "top": "ENDULZANTES",
-"sub": "AZUCAR"
+"sub": "AZUCAR",
+"pb": 1074.04
 },
 {
 "cod": "5845",
@@ -1885,7 +2120,8 @@
 "p": 1519.3,
 "uxb": 10,
 "top": "ENDULZANTES",
-"sub": "AZUCAR"
+"sub": "AZUCAR",
+"pb": 1397.75
 },
 {
 "cod": "5438",
@@ -1893,7 +2129,8 @@
 "p": 1167.44,
 "uxb": 10,
 "top": "ENDULZANTES",
-"sub": "AZUCAR"
+"sub": "AZUCAR",
+"pb": 1074.04
 },
 {
 "cod": "5945",
@@ -1901,7 +2138,8 @@
 "p": 827.9,
 "uxb": 12,
 "top": "ENDULZANTES",
-"sub": "AZUCAR"
+"sub": "AZUCAR",
+"pb": 761.67
 },
 {
 "cod": "5989",
@@ -1909,7 +2147,8 @@
 "p": 3107.35,
 "uxb": 9,
 "top": "ENDULZANTES",
-"sub": "EDULCORANTES"
+"sub": "EDULCORANTES",
+"pb": 2858.76
 },
 {
 "cod": "5503",
@@ -1917,7 +2156,8 @@
 "p": 2762.15,
 "uxb": 9,
 "top": "ENDULZANTES",
-"sub": "EDULCORANTES"
+"sub": "EDULCORANTES",
+"pb": 2541.18
 },
 {
 "cod": "5502",
@@ -1925,7 +2165,8 @@
 "p": 2996.7,
 "uxb": 8,
 "top": "ENDULZANTES",
-"sub": "EDULCORANTES"
+"sub": "EDULCORANTES",
+"pb": 2756.97
 },
 {
 "cod": "5501",
@@ -1933,7 +2174,8 @@
 "p": 2549.84,
 "uxb": 8,
 "top": "ENDULZANTES",
-"sub": "EDULCORANTES"
+"sub": "EDULCORANTES",
+"pb": 2345.85
 },
 {
 "cod": "5499",
@@ -1941,7 +2183,8 @@
 "p": 4124.35,
 "uxb": 8,
 "top": "ENDULZANTES",
-"sub": "EDULCORANTES"
+"sub": "EDULCORANTES",
+"pb": 3794.4
 },
 {
 "cod": "5500",
@@ -1949,7 +2192,8 @@
 "p": 2754.14,
 "uxb": 9,
 "top": "ENDULZANTES",
-"sub": "EDULCORANTES"
+"sub": "EDULCORANTES",
+"pb": 2533.81
 },
 {
 "cod": "6100",
@@ -1957,7 +2201,8 @@
 "p": 2067.36,
 "uxb": 6,
 "top": "ENDULZANTES",
-"sub": "EDULCORANTES"
+"sub": "EDULCORANTES",
+"pb": 1901.97
 },
 {
 "cod": "6086",
@@ -1965,7 +2210,8 @@
 "p": 1619.38,
 "uxb": 6,
 "top": "ENDULZANTES",
-"sub": "EDULCORANTES"
+"sub": "EDULCORANTES",
+"pb": 1489.83
 },
 {
 "cod": "6326",
@@ -1973,7 +2219,8 @@
 "p": 4644.12,
 "uxb": 10,
 "top": "FIAMBRES",
-"sub": "FETEADO"
+"sub": "FETEADO",
+"pb": 4272.59
 },
 {
 "cod": "6329",
@@ -1981,7 +2228,8 @@
 "p": 2062.51,
 "uxb": 10,
 "top": "FIAMBRES",
-"sub": "FETEADO"
+"sub": "FETEADO",
+"pb": 1897.51
 },
 {
 "cod": "6323",
@@ -1989,7 +2237,8 @@
 "p": 5902.05,
 "uxb": 10,
 "top": "FIAMBRES",
-"sub": "FETEADO"
+"sub": "FETEADO",
+"pb": 5429.88
 },
 {
 "cod": "6322",
@@ -1997,7 +2246,8 @@
 "p": 4640.66,
 "uxb": 10,
 "top": "FIAMBRES",
-"sub": "FETEADO"
+"sub": "FETEADO",
+"pb": 4269.41
 },
 {
 "cod": "6328",
@@ -2005,7 +2255,8 @@
 "p": 2938.04,
 "uxb": 10,
 "top": "FIAMBRES",
-"sub": "FETEADO"
+"sub": "FETEADO",
+"pb": 2703.0
 },
 {
 "cod": "6313",
@@ -2013,7 +2264,8 @@
 "p": 5597.52,
 "uxb": 12,
 "top": "FIAMBRES",
-"sub": "PIEZAS"
+"sub": "PIEZAS",
+"pb": 5149.71
 },
 {
 "cod": "6308",
@@ -2021,7 +2273,8 @@
 "p": 3356.78,
 "uxb": 12,
 "top": "FIAMBRES",
-"sub": "PIEZAS"
+"sub": "PIEZAS",
+"pb": 3088.23
 },
 {
 "cod": "4707",
@@ -2029,7 +2282,8 @@
 "p": 3679.04,
 "uxb": 30,
 "top": "FIAMBRES",
-"sub": "PIEZAS"
+"sub": "PIEZAS",
+"pb": 3384.72
 },
 {
 "cod": "6312",
@@ -2037,7 +2291,8 @@
 "p": 2818.65,
 "uxb": 12,
 "top": "FIAMBRES",
-"sub": "PIEZAS"
+"sub": "PIEZAS",
+"pb": 2593.16
 },
 {
 "cod": "6058",
@@ -2045,7 +2300,8 @@
 "p": 5086.13,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "ESPECIALES"
+"sub": "ESPECIALES",
+"pb": 4679.24
 },
 {
 "cod": "6060",
@@ -2053,7 +2309,8 @@
 "p": 5086.13,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "ESPECIALES"
+"sub": "ESPECIALES",
+"pb": 4679.24
 },
 {
 "cod": "6059",
@@ -2061,7 +2318,8 @@
 "p": 5086.13,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "ESPECIALES"
+"sub": "ESPECIALES",
+"pb": 4679.24
 },
 {
 "cod": "4511",
@@ -2069,7 +2327,8 @@
 "p": 2600.66,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "ESPECIALES"
+"sub": "ESPECIALES",
+"pb": 2392.6
 },
 {
 "cod": "5402",
@@ -2077,7 +2336,8 @@
 "p": 2677.71,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "ESPECIALES"
+"sub": "ESPECIALES",
+"pb": 2463.5
 },
 {
 "cod": "5403",
@@ -2085,7 +2345,8 @@
 "p": 2677.71,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "ESPECIALES"
+"sub": "ESPECIALES",
+"pb": 2463.5
 },
 {
 "cod": "5399",
@@ -2093,7 +2354,8 @@
 "p": 2677.71,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "ESPECIALES"
+"sub": "ESPECIALES",
+"pb": 2463.5
 },
 {
 "cod": "5111",
@@ -2101,7 +2363,8 @@
 "p": 2677.71,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "ESPECIALES"
+"sub": "ESPECIALES",
+"pb": 2463.5
 },
 {
 "cod": "777",
@@ -2109,7 +2372,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 801.96
 },
 {
 "cod": "197",
@@ -2117,7 +2381,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 801.96
 },
 {
 "cod": "187",
@@ -2125,7 +2390,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 801.96
 },
 {
 "cod": "4937",
@@ -2133,7 +2399,8 @@
 "p": 760.75,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 699.89
 },
 {
 "cod": "198",
@@ -2141,7 +2408,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 801.96
 },
 {
 "cod": "192",
@@ -2149,7 +2417,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 801.96
 },
 {
 "cod": "386",
@@ -2157,7 +2426,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 801.96
 },
 {
 "cod": "5960",
@@ -2165,7 +2435,8 @@
 "p": 1784.19,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 1641.45
 },
 {
 "cod": "4938",
@@ -2173,7 +2444,8 @@
 "p": 760.75,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 699.89
 },
 {
 "cod": "195",
@@ -2181,7 +2453,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 801.96
 },
 {
 "cod": "194",
@@ -2189,7 +2462,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 801.96
 },
 {
 "cod": "6290",
@@ -2197,7 +2471,8 @@
 "p": 1397.62,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 1285.81
 },
 {
 "cod": "2606",
@@ -2205,7 +2480,8 @@
 "p": 1220.4,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 1122.77
 },
 {
 "cod": "5324",
@@ -2213,7 +2489,8 @@
 "p": 760.75,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 699.89
 },
 {
 "cod": "196",
@@ -2221,7 +2498,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 801.96
 },
 {
 "cod": "3510",
@@ -2229,7 +2507,8 @@
 "p": 1133.22,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 1042.56
 },
 {
 "cod": "5958",
@@ -2237,7 +2516,8 @@
 "p": 1784.19,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 1641.45
 },
 {
 "cod": "200",
@@ -2245,7 +2525,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 801.96
 },
 {
 "cod": "4202",
@@ -2253,7 +2534,8 @@
 "p": 1133.22,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 1042.56
 },
 {
 "cod": "4939",
@@ -2261,7 +2543,8 @@
 "p": 760.75,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "GUISEROS"
+"sub": "GUISEROS",
+"pb": 699.89
 },
 {
 "cod": "814",
@@ -2269,7 +2552,8 @@
 "p": 958.88,
 "uxb": 20,
 "top": "FIDEOS SECOS",
-"sub": "LARGOS"
+"sub": "LARGOS",
+"pb": 882.17
 },
 {
 "cod": "5959",
@@ -2277,7 +2561,8 @@
 "p": 1784.19,
 "uxb": 20,
 "top": "FIDEOS SECOS",
-"sub": "LARGOS"
+"sub": "LARGOS",
+"pb": 1641.45
 },
 {
 "cod": "5623",
@@ -2285,7 +2570,8 @@
 "p": 759.59,
 "uxb": 20,
 "top": "FIDEOS SECOS",
-"sub": "LARGOS"
+"sub": "LARGOS",
+"pb": 698.82
 },
 {
 "cod": "369",
@@ -2293,7 +2579,8 @@
 "p": 871.7,
 "uxb": 20,
 "top": "FIDEOS SECOS",
-"sub": "LARGOS"
+"sub": "LARGOS",
+"pb": 801.96
 },
 {
 "cod": "4936",
@@ -2301,7 +2588,8 @@
 "p": 760.75,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "LARGOS"
+"sub": "LARGOS",
+"pb": 699.89
 },
 {
 "cod": "199",
@@ -2309,7 +2597,8 @@
 "p": 871.7,
 "uxb": 20,
 "top": "FIDEOS SECOS",
-"sub": "LARGOS"
+"sub": "LARGOS",
+"pb": 801.96
 },
 {
 "cod": "5224",
@@ -2317,7 +2606,8 @@
 "p": 760.75,
 "uxb": 12,
 "top": "FIDEOS SECOS",
-"sub": "LARGOS"
+"sub": "LARGOS",
+"pb": 699.89
 },
 {
 "cod": "476",
@@ -2325,7 +2615,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "SOPEROS"
+"sub": "SOPEROS",
+"pb": 801.96
 },
 {
 "cod": "5821",
@@ -2333,7 +2624,8 @@
 "p": 871.7,
 "uxb": 15,
 "top": "FIDEOS SECOS",
-"sub": "SOPEROS"
+"sub": "SOPEROS",
+"pb": 801.96
 },
 {
 "cod": "4968",
@@ -2341,7 +2633,8 @@
 "p": 1226.33,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1128.22
 },
 {
 "cod": "4969",
@@ -2349,7 +2642,8 @@
 "p": 1226.33,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1128.22
 },
 {
 "cod": "4970",
@@ -2357,7 +2651,8 @@
 "p": 1226.33,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1128.22
 },
 {
 "cod": "2598",
@@ -2365,7 +2660,8 @@
 "p": 1217.55,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1120.14
 },
 {
 "cod": "2596",
@@ -2373,7 +2669,8 @@
 "p": 1217.55,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1120.14
 },
 {
 "cod": "2597",
@@ -2381,7 +2678,8 @@
 "p": 1217.55,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "ARROZ"
+"sub": "ARROZ",
+"pb": 1120.14
 },
 {
 "cod": "6206",
@@ -2389,7 +2687,8 @@
 "p": 1312.74,
 "uxb": 20,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1207.72
 },
 {
 "cod": "6207",
@@ -2397,7 +2696,8 @@
 "p": 1312.74,
 "uxb": 28,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1207.72
 },
 {
 "cod": "1582",
@@ -2405,7 +2705,8 @@
 "p": 1638.8,
 "uxb": 21,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1507.7
 },
 {
 "cod": "6205",
@@ -2413,7 +2714,8 @@
 "p": 1312.74,
 "uxb": 24,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1207.72
 },
 {
 "cod": "1583",
@@ -2421,7 +2723,8 @@
 "p": 1638.8,
 "uxb": 21,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1507.7
 },
 {
 "cod": "4290",
@@ -2429,7 +2732,8 @@
 "p": 1357.78,
 "uxb": 13,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1249.16
 },
 {
 "cod": "3564",
@@ -2437,7 +2741,8 @@
 "p": 1357.78,
 "uxb": 13,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1249.16
 },
 {
 "cod": "3566",
@@ -2445,7 +2750,8 @@
 "p": 1357.78,
 "uxb": 13,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1249.16
 },
 {
 "cod": "4292",
@@ -2453,7 +2759,8 @@
 "p": 1357.78,
 "uxb": 13,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1249.16
 },
 {
 "cod": "5068",
@@ -2461,7 +2768,8 @@
 "p": 1357.78,
 "uxb": 13,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1249.16
 },
 {
 "cod": "3565",
@@ -2469,7 +2777,8 @@
 "p": 1357.78,
 "uxb": 13,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1249.16
 },
 {
 "cod": "3567",
@@ -2477,7 +2786,8 @@
 "p": 1357.78,
 "uxb": 13,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1249.16
 },
 {
 "cod": "6262",
@@ -2485,7 +2795,8 @@
 "p": 1425.83,
 "uxb": 14,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1311.77
 },
 {
 "cod": "6263",
@@ -2493,7 +2804,8 @@
 "p": 1770.27,
 "uxb": 14,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1628.65
 },
 {
 "cod": "3458",
@@ -2501,7 +2813,8 @@
 "p": 1341.49,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1234.17
 },
 {
 "cod": "6238",
@@ -2509,7 +2822,8 @@
 "p": 1511.29,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1390.38
 },
 {
 "cod": "316",
@@ -2517,7 +2831,8 @@
 "p": 1809.51,
 "uxb": 8,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1664.74
 },
 {
 "cod": "318",
@@ -2525,7 +2840,8 @@
 "p": 2270.71,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 2089.05
 },
 {
 "cod": "5710",
@@ -2533,7 +2849,8 @@
 "p": 1764.72,
 "uxb": 14,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1623.54
 },
 {
 "cod": "2092",
@@ -2541,7 +2858,8 @@
 "p": 1302.9,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1198.67
 },
 {
 "cod": "1068",
@@ -2549,7 +2867,8 @@
 "p": 1302.9,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1198.67
 },
 {
 "cod": "782",
@@ -2557,7 +2876,8 @@
 "p": 1800.15,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1656.14
 },
 {
 "cod": "1833",
@@ -2565,7 +2885,8 @@
 "p": 1800.15,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1656.14
 },
 {
 "cod": "4491",
@@ -2573,7 +2894,8 @@
 "p": 1784.91,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1642.12
 },
 {
 "cod": "4493",
@@ -2581,7 +2903,8 @@
 "p": 1784.91,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1642.12
 },
 {
 "cod": "4494",
@@ -2589,7 +2912,8 @@
 "p": 1784.91,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1642.12
 },
 {
 "cod": "4492",
@@ -2597,7 +2921,8 @@
 "p": 1784.91,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "CRACKERS"
+"sub": "CRACKERS",
+"pb": 1642.12
 },
 {
 "cod": "842",
@@ -2605,7 +2930,8 @@
 "p": 3427.83,
 "uxb": 4,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 3153.61
 },
 {
 "cod": "5246",
@@ -2613,7 +2939,8 @@
 "p": 3527.92,
 "uxb": 5,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 3245.68
 },
 {
 "cod": "5719",
@@ -2621,7 +2948,8 @@
 "p": 342.5,
 "uxb": 61,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 315.1
 },
 {
 "cod": "5718",
@@ -2629,7 +2957,8 @@
 "p": 342.5,
 "uxb": 61,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 315.1
 },
 {
 "cod": "5720",
@@ -2637,7 +2966,8 @@
 "p": 342.5,
 "uxb": 61,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 315.1
 },
 {
 "cod": "5357",
@@ -2645,7 +2975,8 @@
 "p": 307.06,
 "uxb": 58,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 282.5
 },
 {
 "cod": "5356",
@@ -2653,7 +2984,8 @@
 "p": 307.06,
 "uxb": 58,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 282.5
 },
 {
 "cod": "5504",
@@ -2661,7 +2993,8 @@
 "p": 1837.5,
 "uxb": 60,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1690.5
 },
 {
 "cod": "5507",
@@ -2669,7 +3002,8 @@
 "p": 2939.99,
 "uxb": 20,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2704.79
 },
 {
 "cod": "5569",
@@ -2677,7 +3011,8 @@
 "p": 2504.78,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2304.4
 },
 {
 "cod": "5475",
@@ -2685,7 +3020,8 @@
 "p": 2457.0,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2260.44
 },
 {
 "cod": "4006",
@@ -2693,7 +3029,8 @@
 "p": 1437.84,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1322.82
 },
 {
 "cod": "3599",
@@ -2701,7 +3038,8 @@
 "p": 1995.89,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1836.22
 },
 {
 "cod": "3598",
@@ -2709,7 +3047,8 @@
 "p": 1995.89,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1836.22
 },
 {
 "cod": "4007",
@@ -2717,7 +3056,8 @@
 "p": 1261.39,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1160.48
 },
 {
 "cod": "4303",
@@ -2725,7 +3065,8 @@
 "p": 1995.89,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1836.22
 },
 {
 "cod": "3563",
@@ -2733,7 +3074,8 @@
 "p": 1995.89,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1836.22
 },
 {
 "cod": "5568",
@@ -2741,7 +3083,8 @@
 "p": 2504.78,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2304.4
 },
 {
 "cod": "5563",
@@ -2749,7 +3092,8 @@
 "p": 2504.78,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2304.4
 },
 {
 "cod": "1699",
@@ -2757,7 +3101,8 @@
 "p": 444.43,
 "uxb": 32,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 408.87
 },
 {
 "cod": "1769",
@@ -2765,7 +3110,8 @@
 "p": 2692.02,
 "uxb": 20,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2476.65
 },
 {
 "cod": "5474",
@@ -2773,7 +3119,8 @@
 "p": 2457.0,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2260.44
 },
 {
 "cod": "5805",
@@ -2781,7 +3128,8 @@
 "p": 2083.72,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1917.03
 },
 {
 "cod": "1771",
@@ -2789,7 +3137,8 @@
 "p": 2692.02,
 "uxb": 20,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2476.65
 },
 {
 "cod": "6084",
@@ -2797,7 +3146,8 @@
 "p": 365.62,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 336.37
 },
 {
 "cod": "5040",
@@ -2805,7 +3155,8 @@
 "p": 1853.3,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1705.04
 },
 {
 "cod": "4300",
@@ -2813,7 +3164,8 @@
 "p": 1853.3,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1705.04
 },
 {
 "cod": "4304",
@@ -2821,7 +3173,8 @@
 "p": 2032.65,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1870.03
 },
 {
 "cod": "5806",
@@ -2829,7 +3182,8 @@
 "p": 2083.72,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1917.03
 },
 {
 "cod": "4047",
@@ -2837,7 +3191,8 @@
 "p": 1043.08,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 959.63
 },
 {
 "cod": "2477",
@@ -2845,7 +3200,8 @@
 "p": 1329.15,
 "uxb": 24,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1222.82
 },
 {
 "cod": "5400",
@@ -2853,7 +3209,8 @@
 "p": 998.97,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 919.05
 },
 {
 "cod": "1812",
@@ -2861,7 +3218,8 @@
 "p": 1071.86,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 986.11
 },
 {
 "cod": "1895",
@@ -2869,7 +3227,8 @@
 "p": 379.07,
 "uxb": 32,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 348.75
 },
 {
 "cod": "643",
@@ -2877,7 +3236,8 @@
 "p": 1086.47,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 999.55
 },
 {
 "cod": "5565",
@@ -2885,7 +3245,8 @@
 "p": 1307.92,
 "uxb": 24,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1203.29
 },
 {
 "cod": "5564",
@@ -2893,7 +3254,8 @@
 "p": 2002.5,
 "uxb": 18,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1842.3
 },
 {
 "cod": "5567",
@@ -2901,7 +3263,8 @@
 "p": 2002.5,
 "uxb": 18,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1842.3
 },
 {
 "cod": "1813",
@@ -2909,7 +3272,8 @@
 "p": 1071.86,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 986.11
 },
 {
 "cod": "1628",
@@ -2917,7 +3281,8 @@
 "p": 379.07,
 "uxb": 32,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 348.75
 },
 {
 "cod": "5296",
@@ -2925,7 +3290,8 @@
 "p": 856.13,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 787.64
 },
 {
 "cod": "1811",
@@ -2933,7 +3299,8 @@
 "p": 1071.86,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 986.11
 },
 {
 "cod": "4955",
@@ -2941,7 +3308,8 @@
 "p": 1538.48,
 "uxb": 20,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1415.4
 },
 {
 "cod": "5476",
@@ -2949,7 +3317,8 @@
 "p": 3197.87,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2942.04
 },
 {
 "cod": "5570",
@@ -2957,7 +3326,8 @@
 "p": 2504.78,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2304.4
 },
 {
 "cod": "4959",
@@ -2965,7 +3335,8 @@
 "p": 1538.48,
 "uxb": 22,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1415.4
 },
 {
 "cod": "3525",
@@ -2973,7 +3344,8 @@
 "p": 583.21,
 "uxb": 36,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 536.55
 },
 {
 "cod": "1701",
@@ -2981,7 +3353,8 @@
 "p": 676.77,
 "uxb": 36,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 622.63
 },
 {
 "cod": "3460",
@@ -2989,7 +3362,8 @@
 "p": 583.21,
 "uxb": 36,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 536.55
 },
 {
 "cod": "3461",
@@ -2997,7 +3371,8 @@
 "p": 583.21,
 "uxb": 36,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 536.55
 },
 {
 "cod": "1700",
@@ -3005,7 +3380,8 @@
 "p": 725.46,
 "uxb": 36,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 667.43
 },
 {
 "cod": "1627",
@@ -3013,7 +3389,8 @@
 "p": 1071.86,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 986.11
 },
 {
 "cod": "642",
@@ -3021,7 +3398,8 @@
 "p": 1086.47,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 999.55
 },
 {
 "cod": "2495",
@@ -3029,7 +3407,8 @@
 "p": 1909.86,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1757.07
 },
 {
 "cod": "3773",
@@ -3037,7 +3416,8 @@
 "p": 849.24,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 781.3
 },
 {
 "cod": "5807",
@@ -3045,7 +3425,8 @@
 "p": 2083.72,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1917.03
 },
 {
 "cod": "5808",
@@ -3053,7 +3434,8 @@
 "p": 2075.44,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1909.4
 },
 {
 "cod": "1069",
@@ -3061,7 +3443,8 @@
 "p": 1302.9,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1198.67
 },
 {
 "cod": "1891",
@@ -3069,7 +3452,8 @@
 "p": 1302.9,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1198.67
 },
 {
 "cod": "4016",
@@ -3077,7 +3461,8 @@
 "p": 1116.4,
 "uxb": 18,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1027.09
 },
 {
 "cod": "5003",
@@ -3085,7 +3470,8 @@
 "p": 2334.22,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2147.48
 },
 {
 "cod": "5429",
@@ -3093,7 +3479,8 @@
 "p": 2035.29,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1872.46
 },
 {
 "cod": "4270",
@@ -3101,7 +3488,8 @@
 "p": 2223.6,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2045.71
 },
 {
 "cod": "3175",
@@ -3109,7 +3497,8 @@
 "p": 2223.6,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2045.71
 },
 {
 "cod": "4272",
@@ -3117,7 +3506,8 @@
 "p": 2223.6,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2045.71
 },
 {
 "cod": "4271",
@@ -3125,7 +3515,8 @@
 "p": 2223.6,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2045.71
 },
 {
 "cod": "4314",
@@ -3133,7 +3524,8 @@
 "p": 2223.6,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2045.71
 },
 {
 "cod": "1997",
@@ -3141,7 +3533,8 @@
 "p": 1747.89,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1608.05
 },
 {
 "cod": "308",
@@ -3149,7 +3542,8 @@
 "p": 1932.07,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1777.51
 },
 {
 "cod": "1373",
@@ -3157,7 +3551,8 @@
 "p": 1932.07,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1777.51
 },
 {
 "cod": "496",
@@ -3165,7 +3560,8 @@
 "p": 998.97,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 919.05
 },
 {
 "cod": "2870",
@@ -3173,7 +3569,8 @@
 "p": 742.35,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 682.96
 },
 {
 "cod": "250",
@@ -3181,7 +3578,8 @@
 "p": 742.35,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 682.96
 },
 {
 "cod": "4098",
@@ -3189,7 +3587,8 @@
 "p": 1929.99,
 "uxb": 24,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1775.59
 },
 {
 "cod": "2871",
@@ -3197,7 +3596,8 @@
 "p": 742.35,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 682.96
 },
 {
 "cod": "5954",
@@ -3205,7 +3605,8 @@
 "p": 965.0,
 "uxb": 48,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 887.8
 },
 {
 "cod": "5022",
@@ -3213,7 +3614,8 @@
 "p": 1929.99,
 "uxb": 24,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1775.59
 },
 {
 "cod": "247",
@@ -3221,7 +3623,8 @@
 "p": 742.35,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 682.96
 },
 {
 "cod": "249",
@@ -3229,7 +3632,8 @@
 "p": 742.35,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 682.96
 },
 {
 "cod": "5404",
@@ -3237,7 +3641,8 @@
 "p": 965.0,
 "uxb": 48,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 887.8
 },
 {
 "cod": "4099",
@@ -3245,7 +3650,8 @@
 "p": 1929.99,
 "uxb": 24,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1775.59
 },
 {
 "cod": "248",
@@ -3253,7 +3659,8 @@
 "p": 742.35,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 682.96
 },
 {
 "cod": "15",
@@ -3261,7 +3668,8 @@
 "p": 1902.26,
 "uxb": 20,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1750.08
 },
 {
 "cod": "3400",
@@ -3269,7 +3677,8 @@
 "p": 333.63,
 "uxb": 40,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 306.94
 },
 {
 "cod": "2038",
@@ -3277,7 +3686,8 @@
 "p": 1516.69,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1395.36
 },
 {
 "cod": "5437",
@@ -3285,7 +3695,8 @@
 "p": 3055.56,
 "uxb": 5,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 2811.11
 },
 {
 "cod": "6154",
@@ -3293,7 +3704,8 @@
 "p": 1230.92,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1132.45
 },
 {
 "cod": "6223",
@@ -3301,7 +3713,8 @@
 "p": 1428.75,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1314.45
 },
 {
 "cod": "6155",
@@ -3309,7 +3722,8 @@
 "p": 1543.03,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1419.59
 },
 {
 "cod": "702",
@@ -3317,7 +3731,8 @@
 "p": 3678.81,
 "uxb": 5,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 3384.5
 },
 {
 "cod": "4424",
@@ -3325,7 +3740,8 @@
 "p": 734.21,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 675.47
 },
 {
 "cod": "494",
@@ -3333,7 +3749,8 @@
 "p": 998.97,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 919.05
 },
 {
 "cod": "1810",
@@ -3341,7 +3758,8 @@
 "p": 3419.24,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 3145.7
 },
 {
 "cod": "5258",
@@ -3349,7 +3767,8 @@
 "p": 1070.64,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 984.99
 },
 {
 "cod": "579",
@@ -3357,7 +3776,8 @@
 "p": 1915.07,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1761.87
 },
 {
 "cod": "489",
@@ -3365,7 +3785,8 @@
 "p": 1070.64,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 984.99
 },
 {
 "cod": "491",
@@ -3373,7 +3794,8 @@
 "p": 1070.64,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 984.99
 },
 {
 "cod": "581",
@@ -3381,7 +3803,8 @@
 "p": 1915.07,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1761.87
 },
 {
 "cod": "3026",
@@ -3389,7 +3812,8 @@
 "p": 1070.64,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 984.99
 },
 {
 "cod": "492",
@@ -3397,7 +3821,8 @@
 "p": 1070.64,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 984.99
 },
 {
 "cod": "3025",
@@ -3405,7 +3830,8 @@
 "p": 1070.64,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 984.99
 },
 {
 "cod": "578",
@@ -3413,7 +3839,8 @@
 "p": 1070.64,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 984.99
 },
 {
 "cod": "580",
@@ -3421,7 +3848,8 @@
 "p": 1915.07,
 "uxb": 16,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1761.87
 },
 {
 "cod": "490",
@@ -3429,7 +3857,8 @@
 "p": 1070.64,
 "uxb": 30,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 984.99
 },
 {
 "cod": "1535",
@@ -3437,7 +3866,8 @@
 "p": 3678.81,
 "uxb": 5,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 3384.5
 },
 {
 "cod": "843",
@@ -3445,7 +3875,8 @@
 "p": 3427.83,
 "uxb": 4,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 3153.61
 },
 {
 "cod": "708",
@@ -3453,7 +3884,8 @@
 "p": 3427.83,
 "uxb": 4,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 3153.61
 },
 {
 "cod": "707",
@@ -3461,7 +3893,8 @@
 "p": 3427.83,
 "uxb": 4,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 3153.61
 },
 {
 "cod": "1585",
@@ -3469,7 +3902,8 @@
 "p": 3678.81,
 "uxb": 5,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 3384.5
 },
 {
 "cod": "4015",
@@ -3477,7 +3911,8 @@
 "p": 1116.29,
 "uxb": 18,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1026.98
 },
 {
 "cod": "482",
@@ -3485,7 +3920,8 @@
 "p": 5076.9,
 "uxb": 4,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 4670.75
 },
 {
 "cod": "481",
@@ -3493,7 +3929,8 @@
 "p": 1398.36,
 "uxb": 15,
 "top": "GALLETITAS",
-"sub": "DULCES"
+"sub": "DULCES",
+"pb": 1286.49
 },
 {
 "cod": "3",
@@ -3501,7 +3938,8 @@
 "p": 1502.19,
 "uxb": 6,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1382.01
 },
 {
 "cod": "5341",
@@ -3509,7 +3947,8 @@
 "p": 1773.71,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1631.81
 },
 {
 "cod": "2599",
@@ -3517,7 +3956,8 @@
 "p": 1527.85,
 "uxb": 24,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1405.62
 },
 {
 "cod": "2655",
@@ -3525,7 +3965,8 @@
 "p": 1527.85,
 "uxb": 24,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1405.62
 },
 {
 "cod": "5342",
@@ -3533,7 +3974,8 @@
 "p": 1773.71,
 "uxb": 10,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1631.81
 },
 {
 "cod": "2654",
@@ -3541,7 +3983,8 @@
 "p": 1527.85,
 "uxb": 24,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1405.62
 },
 {
 "cod": "3768",
@@ -3549,7 +3992,8 @@
 "p": 1419.79,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1306.21
 },
 {
 "cod": "8",
@@ -3557,7 +4001,8 @@
 "p": 1313.38,
 "uxb": 6,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1208.31
 },
 {
 "cod": "3770",
@@ -3565,7 +4010,8 @@
 "p": 1514.04,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1392.92
 },
 {
 "cod": "5",
@@ -3573,7 +4019,8 @@
 "p": 1313.49,
 "uxb": 6,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1208.41
 },
 {
 "cod": "3769",
@@ -3581,7 +4028,8 @@
 "p": 1514.04,
 "uxb": 12,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1392.92
 },
 {
 "cod": "7",
@@ -3589,7 +4037,8 @@
 "p": 1154.34,
 "uxb": 6,
 "top": "GALLETITAS",
-"sub": "TOSTADAS"
+"sub": "TOSTADAS",
+"pb": 1061.99
 },
 {
 "cod": "5360",
@@ -3597,7 +4046,8 @@
 "p": 733.32,
 "uxb": 144,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 674.66
 },
 {
 "cod": "5362",
@@ -3605,7 +4055,8 @@
 "p": 733.32,
 "uxb": 144,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 674.66
 },
 {
 "cod": "3491",
@@ -3613,7 +4064,8 @@
 "p": 225.61,
 "uxb": 44,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 207.57
 },
 {
 "cod": "5678",
@@ -3621,7 +4073,8 @@
 "p": 228.84,
 "uxb": 44,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 210.53
 },
 {
 "cod": "2413",
@@ -3629,7 +4082,8 @@
 "p": 307.82,
 "uxb": 40,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 283.19
 },
 {
 "cod": "2414",
@@ -3637,7 +4091,8 @@
 "p": 307.82,
 "uxb": 40,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 283.19
 },
 {
 "cod": "2415",
@@ -3645,7 +4100,8 @@
 "p": 307.82,
 "uxb": 40,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 283.19
 },
 {
 "cod": "6065",
@@ -3653,7 +4109,8 @@
 "p": 346.39,
 "uxb": 36,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 318.67
 },
 {
 "cod": "2416",
@@ -3661,7 +4118,8 @@
 "p": 513.03,
 "uxb": 24,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 471.98
 },
 {
 "cod": "2417",
@@ -3669,7 +4127,8 @@
 "p": 513.03,
 "uxb": 24,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 471.98
 },
 {
 "cod": "6067",
@@ -3677,7 +4136,8 @@
 "p": 560.05,
 "uxb": 24,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 515.25
 },
 {
 "cod": "6068",
@@ -3685,7 +4145,8 @@
 "p": 560.05,
 "uxb": 24,
 "top": "GOLOSINAS",
-"sub": "ALFAJORES"
+"sub": "ALFAJORES",
+"pb": 515.25
 },
 {
 "cod": "5828",
@@ -3693,7 +4154,8 @@
 "p": 1390.66,
 "uxb": 8,
 "top": "HARINAS Y DERIVA",
-"sub": "AVENA"
+"sub": "AVENA",
+"pb": 1279.4
 },
 {
 "cod": "6090",
@@ -3701,7 +4163,8 @@
 "p": 4826.92,
 "uxb": 12,
 "top": "HARINAS Y DERIVA",
-"sub": "DERIVADOS HARINA"
+"sub": "DERIVADOS HARINA",
+"pb": 4440.77
 },
 {
 "cod": "5966",
@@ -3709,7 +4172,8 @@
 "p": 2906.06,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "DERIVADOS HARINA"
+"sub": "DERIVADOS HARINA",
+"pb": 2673.58
 },
 {
 "cod": "6204",
@@ -3717,7 +4181,8 @@
 "p": 3667.83,
 "uxb": 14,
 "top": "HARINAS Y DERIVA",
-"sub": "DERIVADOS HARINA"
+"sub": "DERIVADOS HARINA",
+"pb": 3374.4
 },
 {
 "cod": "5961",
@@ -3725,7 +4190,8 @@
 "p": 3067.03,
 "uxb": 9,
 "top": "HARINAS Y DERIVA",
-"sub": "DERIVADOS HARINA"
+"sub": "DERIVADOS HARINA",
+"pb": 2821.67
 },
 {
 "cod": "4143",
@@ -3733,7 +4199,8 @@
 "p": 950.17,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINA DE MAIZ"
+"sub": "HARINA DE MAIZ",
+"pb": 874.15
 },
 {
 "cod": "5674",
@@ -3741,7 +4208,8 @@
 "p": 835.13,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINA DE MAIZ"
+"sub": "HARINA DE MAIZ",
+"pb": 768.32
 },
 {
 "cod": "3790",
@@ -3749,7 +4217,8 @@
 "p": 642.95,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINA DE MAIZ"
+"sub": "HARINA DE MAIZ",
+"pb": 591.52
 },
 {
 "cod": "5186",
@@ -3757,7 +4226,8 @@
 "p": 1697.99,
 "uxb": 30,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINA DE MAIZ"
+"sub": "HARINA DE MAIZ",
+"pb": 1562.15
 },
 {
 "cod": "3230",
@@ -3765,7 +4235,8 @@
 "p": 906.78,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS DE TRIGO"
+"sub": "HARINAS DE TRIGO",
+"pb": 834.23
 },
 {
 "cod": "3299",
@@ -3773,7 +4244,8 @@
 "p": 1065.8,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS DE TRIGO"
+"sub": "HARINAS DE TRIGO",
+"pb": 980.54
 },
 {
 "cod": "6200",
@@ -3781,7 +4253,8 @@
 "p": 1410.67,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS DE TRIGO"
+"sub": "HARINAS DE TRIGO",
+"pb": 1297.82
 },
 {
 "cod": "6199",
@@ -3789,7 +4262,8 @@
 "p": 2051.3,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS DE TRIGO"
+"sub": "HARINAS DE TRIGO",
+"pb": 1887.19
 },
 {
 "cod": "6203",
@@ -3797,7 +4271,8 @@
 "p": 2387.7,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS DE TRIGO"
+"sub": "HARINAS DE TRIGO",
+"pb": 2196.68
 },
 {
 "cod": "6075",
@@ -3805,7 +4280,8 @@
 "p": 925.73,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS DE TRIGO"
+"sub": "HARINAS DE TRIGO",
+"pb": 851.67
 },
 {
 "cod": "6202",
@@ -3813,7 +4289,8 @@
 "p": 1877.43,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS DE TRIGO"
+"sub": "HARINAS DE TRIGO",
+"pb": 1727.24
 },
 {
 "cod": "6095",
@@ -3821,7 +4298,8 @@
 "p": 1926.92,
 "uxb": 15,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS DE TRIGO"
+"sub": "HARINAS DE TRIGO",
+"pb": 1772.76
 },
 {
 "cod": "3659",
@@ -3829,7 +4307,8 @@
 "p": 1247.8,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS DE TRIGO"
+"sub": "HARINAS DE TRIGO",
+"pb": 1147.98
 },
 {
 "cod": "6201",
@@ -3837,7 +4316,8 @@
 "p": 1738.13,
 "uxb": 10,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS DE TRIGO"
+"sub": "HARINAS DE TRIGO",
+"pb": 1599.08
 },
 {
 "cod": "5178",
@@ -3845,7 +4325,8 @@
 "p": 2042.27,
 "uxb": 6,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS ESPECIAL"
+"sub": "HARINAS ESPECIAL",
+"pb": 1878.89
 },
 {
 "cod": "4882",
@@ -3853,7 +4334,8 @@
 "p": 3739.71,
 "uxb": 6,
 "top": "HARINAS Y DERIVA",
-"sub": "HARINAS ESPECIAL"
+"sub": "HARINAS ESPECIAL",
+"pb": 3440.53
 },
 {
 "cod": "6063",
@@ -3861,7 +4343,8 @@
 "p": 9995.7,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 9196.04
 },
 {
 "cod": "4629",
@@ -3869,7 +4352,8 @@
 "p": 4696.8,
 "uxb": 18,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 4321.06
 },
 {
 "cod": "5446",
@@ -3877,7 +4361,8 @@
 "p": 5001.74,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 4601.6
 },
 {
 "cod": "5083",
@@ -3885,7 +4370,8 @@
 "p": 7820.81,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 7195.14
 },
 {
 "cod": "4188",
@@ -3893,7 +4379,8 @@
 "p": 7986.91,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 7347.96
 },
 {
 "cod": "3832",
@@ -3901,7 +4388,8 @@
 "p": 5225.29,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 4807.26
 },
 {
 "cod": "5080",
@@ -3909,7 +4397,8 @@
 "p": 6369.6,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 5860.03
 },
 {
 "cod": "5082",
@@ -3917,7 +4406,8 @@
 "p": 12738.66,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": null
 },
 {
 "cod": "5087",
@@ -3925,7 +4415,8 @@
 "p": 3314.76,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 3049.58
 },
 {
 "cod": "4810",
@@ -3933,7 +4424,8 @@
 "p": 6068.26,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 5582.8
 },
 {
 "cod": "4811",
@@ -3941,7 +4433,8 @@
 "p": 12136.52,
 "uxb": 6,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": null
 },
 {
 "cod": "4812",
@@ -3949,7 +4442,8 @@
 "p": 3034.13,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 2791.4
 },
 {
 "cod": "4878",
@@ -3957,7 +4451,8 @@
 "p": 6406.74,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 5894.2
 },
 {
 "cod": "4879",
@@ -3965,7 +4460,8 @@
 "p": 12813.48,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": null
 },
 {
 "cod": "5159",
@@ -3973,7 +4469,8 @@
 "p": 2645.3,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 2433.68
 },
 {
 "cod": "4905",
@@ -3981,7 +4478,8 @@
 "p": 3807.93,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "CAFÉ / MALTA"
+"sub": "CAFÉ / MALTA",
+"pb": 3503.3
 },
 {
 "cod": "5447",
@@ -3989,7 +4487,8 @@
 "p": 3391.07,
 "uxb": 16,
 "top": "INFUSIONES",
-"sub": "TE"
+"sub": "TE",
+"pb": 3119.78
 },
 {
 "cod": "5448",
@@ -3997,7 +4496,8 @@
 "p": 1617.51,
 "uxb": 6,
 "top": "INFUSIONES",
-"sub": "TE"
+"sub": "TE",
+"pb": 1488.11
 },
 {
 "cod": "5449",
@@ -4005,7 +4505,8 @@
 "p": 1823.71,
 "uxb": 6,
 "top": "INFUSIONES",
-"sub": "TE"
+"sub": "TE",
+"pb": 1677.82
 },
 {
 "cod": "5079",
@@ -4013,7 +4514,8 @@
 "p": 1098.32,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "TE"
+"sub": "TE",
+"pb": 1010.45
 },
 {
 "cod": "5078",
@@ -4021,7 +4523,8 @@
 "p": 2135.16,
 "uxb": 20,
 "top": "INFUSIONES",
-"sub": "TE"
+"sub": "TE",
+"pb": 1964.35
 },
 {
 "cod": "1587",
@@ -4029,7 +4532,8 @@
 "p": 726.27,
 "uxb": 20,
 "top": "INFUSIONES",
-"sub": "TE"
+"sub": "TE",
+"pb": 668.17
 },
 {
 "cod": "2034",
@@ -4037,7 +4541,8 @@
 "p": 1373.09,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "TE"
+"sub": "TE",
+"pb": 1263.24
 },
 {
 "cod": "5704",
@@ -4045,7 +4550,8 @@
 "p": 991.23,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 911.93
 },
 {
 "cod": "6210",
@@ -4053,7 +4559,8 @@
 "p": 1258.08,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1157.43
 },
 {
 "cod": "4903",
@@ -4061,7 +4568,8 @@
 "p": 1339.78,
 "uxb": 20,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1232.6
 },
 {
 "cod": "4904",
@@ -4069,7 +4577,8 @@
 "p": 2070.49,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1904.85
 },
 {
 "cod": "5660",
@@ -4077,7 +4586,8 @@
 "p": 4513.88,
 "uxb": 5,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 4152.77
 },
 {
 "cod": "6209",
@@ -4085,7 +4595,8 @@
 "p": 2414.55,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 2221.39
 },
 {
 "cod": "281",
@@ -4093,7 +4604,8 @@
 "p": 4039.66,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 3716.49
 },
 {
 "cod": "1954",
@@ -4101,7 +4613,8 @@
 "p": 3995.17,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 3675.55
 },
 {
 "cod": "1953",
@@ -4109,7 +4622,8 @@
 "p": 2113.15,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1944.1
 },
 {
 "cod": "1240",
@@ -4117,7 +4631,8 @@
 "p": 3477.23,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 3199.05
 },
 {
 "cod": "888",
@@ -4125,7 +4640,8 @@
 "p": 1834.33,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1687.59
 },
 {
 "cod": "4853",
@@ -4133,7 +4649,8 @@
 "p": 2409.65,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 2216.87
 },
 {
 "cod": "4544",
@@ -4141,7 +4658,8 @@
 "p": 2071.29,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1905.58
 },
 {
 "cod": "4851",
@@ -4149,7 +4667,8 @@
 "p": 4169.92,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 3836.33
 },
 {
 "cod": "4850",
@@ -4157,7 +4676,8 @@
 "p": 2292.51,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 2109.11
 },
 {
 "cod": "4848",
@@ -4165,7 +4685,8 @@
 "p": 3733.23,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 3434.57
 },
 {
 "cod": "4849",
@@ -4173,7 +4694,8 @@
 "p": 2025.62,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1863.57
 },
 {
 "cod": "5366",
@@ -4181,7 +4703,8 @@
 "p": 1866.3,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1716.99
 },
 {
 "cod": "4633",
@@ -4189,7 +4712,8 @@
 "p": 1866.3,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1716.99
 },
 {
 "cod": "5167",
@@ -4197,7 +4721,8 @@
 "p": 1102.32,
 "uxb": 12,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1014.14
 },
 {
 "cod": "3875",
@@ -4205,7 +4730,8 @@
 "p": 1864.63,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1715.46
 },
 {
 "cod": "4917",
@@ -4213,7 +4739,8 @@
 "p": 1804.83,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1660.44
 },
 {
 "cod": "4862",
@@ -4221,7 +4748,8 @@
 "p": 1471.63,
 "uxb": 10,
 "top": "INFUSIONES",
-"sub": "YERBAS /MATE COC"
+"sub": "YERBAS /MATE COC",
+"pb": 1353.9
 },
 {
 "cod": "2124",
@@ -4229,7 +4757,8 @@
 "p": 447.65,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS NATURALES"
+"sub": "JUGOS NATURALES",
+"pb": 411.84
 },
 {
 "cod": "2125",
@@ -4237,7 +4766,8 @@
 "p": 1595.18,
 "uxb": 8,
 "top": "JUGOS",
-"sub": "JUGOS NATURALES"
+"sub": "JUGOS NATURALES",
+"pb": 1467.56
 },
 {
 "cod": "2122",
@@ -4245,7 +4775,8 @@
 "p": 447.65,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS NATURALES"
+"sub": "JUGOS NATURALES",
+"pb": 411.84
 },
 {
 "cod": "2123",
@@ -4253,7 +4784,8 @@
 "p": 447.65,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS NATURALES"
+"sub": "JUGOS NATURALES",
+"pb": 411.84
 },
 {
 "cod": "2127",
@@ -4261,7 +4793,8 @@
 "p": 1595.18,
 "uxb": 8,
 "top": "JUGOS",
-"sub": "JUGOS NATURALES"
+"sub": "JUGOS NATURALES",
+"pb": 1467.56
 },
 {
 "cod": "2126",
@@ -4269,7 +4802,8 @@
 "p": 1595.18,
 "uxb": 8,
 "top": "JUGOS",
-"sub": "JUGOS NATURALES"
+"sub": "JUGOS NATURALES",
+"pb": 1467.56
 },
 {
 "cod": "2120",
@@ -4277,7 +4811,8 @@
 "p": 447.65,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS NATURALES"
+"sub": "JUGOS NATURALES",
+"pb": 411.84
 },
 {
 "cod": "6105",
@@ -4285,7 +4820,8 @@
 "p": 447.65,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS NATURALES"
+"sub": "JUGOS NATURALES",
+"pb": 411.84
 },
 {
 "cod": "5582",
@@ -4293,7 +4829,8 @@
 "p": 378.75,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS POLVO"
+"sub": "JUGOS POLVO",
+"pb": 348.45
 },
 {
 "cod": "5583",
@@ -4301,7 +4838,8 @@
 "p": 378.75,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS POLVO"
+"sub": "JUGOS POLVO",
+"pb": 348.45
 },
 {
 "cod": "5581",
@@ -4309,7 +4847,8 @@
 "p": 378.75,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS POLVO"
+"sub": "JUGOS POLVO",
+"pb": 348.45
 },
 {
 "cod": "5588",
@@ -4317,7 +4856,8 @@
 "p": 378.75,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS POLVO"
+"sub": "JUGOS POLVO",
+"pb": 348.45
 },
 {
 "cod": "5580",
@@ -4325,7 +4865,8 @@
 "p": 378.75,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS POLVO"
+"sub": "JUGOS POLVO",
+"pb": 348.45
 },
 {
 "cod": "5584",
@@ -4333,7 +4874,8 @@
 "p": 378.75,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS POLVO"
+"sub": "JUGOS POLVO",
+"pb": 348.45
 },
 {
 "cod": "5589",
@@ -4341,7 +4883,8 @@
 "p": 378.75,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS POLVO"
+"sub": "JUGOS POLVO",
+"pb": 348.45
 },
 {
 "cod": "5587",
@@ -4349,7 +4892,8 @@
 "p": 378.75,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS POLVO"
+"sub": "JUGOS POLVO",
+"pb": 348.45
 },
 {
 "cod": "5586",
@@ -4357,7 +4901,8 @@
 "p": 378.75,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS POLVO"
+"sub": "JUGOS POLVO",
+"pb": 348.45
 },
 {
 "cod": "5585",
@@ -4365,7 +4910,8 @@
 "p": 378.75,
 "uxb": 18,
 "top": "JUGOS",
-"sub": "JUGOS POLVO"
+"sub": "JUGOS POLVO",
+"pb": 348.45
 },
 {
 "cod": "6106",
@@ -4373,7 +4919,8 @@
 "p": 3684.24,
 "uxb": 8,
 "top": "LACTEOS",
-"sub": "LECHES"
+"sub": "LECHES",
+"pb": 3389.5
 },
 {
 "cod": "5030",
@@ -4381,7 +4928,8 @@
 "p": 1264.28,
 "uxb": 60,
 "top": "LACTEOS",
-"sub": "MANTECAS"
+"sub": "MANTECAS",
+"pb": 1163.14
 },
 {
 "cod": "6239",
@@ -4389,7 +4937,8 @@
 "p": 31607.11,
 "uxb": 8,
 "top": "LACTEOS",
-"sub": "MANTECAS"
+"sub": "MANTECAS",
+"pb": null
 },
 {
 "cod": "5031",
@@ -4397,7 +4946,8 @@
 "p": 2528.57,
 "uxb": 30,
 "top": "LACTEOS",
-"sub": "MANTECAS"
+"sub": "MANTECAS",
+"pb": 2326.28
 },
 {
 "cod": "4147",
@@ -4405,7 +4955,8 @@
 "p": 1740.56,
 "uxb": 20,
 "top": "LACTEOS",
-"sub": "MANTECAS"
+"sub": "MANTECAS",
+"pb": 1601.31
 },
 {
 "cod": "4148",
@@ -4413,7 +4964,8 @@
 "p": 3315.35,
 "uxb": 30,
 "top": "LACTEOS",
-"sub": "MANTECAS"
+"sub": "MANTECAS",
+"pb": 3050.12
 },
 {
 "cod": "5406",
@@ -4421,7 +4973,8 @@
 "p": 1949.53,
 "uxb": 20,
 "top": "LACTEOS",
-"sub": "OTRAS GRASAS"
+"sub": "OTRAS GRASAS",
+"pb": 1793.57
 },
 {
 "cod": "4144",
@@ -4429,7 +4982,8 @@
 "p": 2305.62,
 "uxb": 24,
 "top": "LACTEOS",
-"sub": "OTRAS GRASAS"
+"sub": "OTRAS GRASAS",
+"pb": 2121.17
 },
 {
 "cod": "4145",
@@ -4437,7 +4991,8 @@
 "p": 3873.27,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "OTRAS GRASAS"
+"sub": "OTRAS GRASAS",
+"pb": 3563.41
 },
 {
 "cod": "6071",
@@ -4445,7 +5000,8 @@
 "p": 4828.95,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "OTRAS GRASAS"
+"sub": "OTRAS GRASAS",
+"pb": 4442.64
 },
 {
 "cod": "6072",
@@ -4453,7 +5009,8 @@
 "p": 2413.73,
 "uxb": 20,
 "top": "LACTEOS",
-"sub": "OTRAS GRASAS"
+"sub": "OTRAS GRASAS",
+"pb": 2220.63
 },
 {
 "cod": "3239",
@@ -4461,7 +5018,8 @@
 "p": 2682.27,
 "uxb": 10,
 "top": "LACTEOS",
-"sub": "OTRAS GRASAS"
+"sub": "OTRAS GRASAS",
+"pb": 2467.69
 },
 {
 "cod": "2591",
@@ -4469,7 +5027,8 @@
 "p": 4116.0,
 "uxb": 10,
 "top": "LACTEOS",
-"sub": "OTRAS GRASAS"
+"sub": "OTRAS GRASAS",
+"pb": 3786.72
 },
 {
 "cod": "4547",
@@ -4477,7 +5036,8 @@
 "p": 6355.96,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "OTRAS GRASAS"
+"sub": "OTRAS GRASAS",
+"pb": 5847.48
 },
 {
 "cod": "4548",
@@ -4485,7 +5045,8 @@
 "p": 3464.35,
 "uxb": 20,
 "top": "LACTEOS",
-"sub": "OTRAS GRASAS"
+"sub": "OTRAS GRASAS",
+"pb": 3187.2
 },
 {
 "cod": "3257",
@@ -4493,7 +5054,8 @@
 "p": 5255.07,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "OTRAS GRASAS"
+"sub": "OTRAS GRASAS",
+"pb": 4834.67
 },
 {
 "cod": "6298",
@@ -4501,7 +5063,8 @@
 "p": 5262.39,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 4841.4
 },
 {
 "cod": "6297",
@@ -4509,7 +5072,8 @@
 "p": 5262.39,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 4841.4
 },
 {
 "cod": "4311",
@@ -4517,7 +5081,8 @@
 "p": 4003.03,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 3682.79
 },
 {
 "cod": "5435",
@@ -4525,7 +5090,8 @@
 "p": 4464.59,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 4107.42
 },
 {
 "cod": "5434",
@@ -4533,7 +5099,8 @@
 "p": 4464.59,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 4107.42
 },
 {
 "cod": "4310",
@@ -4541,7 +5108,8 @@
 "p": 4003.03,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 3682.79
 },
 {
 "cod": "5007",
@@ -4549,7 +5117,8 @@
 "p": 2248.01,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2068.17
 },
 {
 "cod": "935",
@@ -4557,7 +5126,8 @@
 "p": 2177.61,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2003.4
 },
 {
 "cod": "936",
@@ -4565,7 +5135,8 @@
 "p": 2177.61,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2003.4
 },
 {
 "cod": "5008",
@@ -4573,7 +5144,8 @@
 "p": 2248.01,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2068.17
 },
 {
 "cod": "932",
@@ -4581,7 +5153,8 @@
 "p": 2177.61,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2003.4
 },
 {
 "cod": "3611",
@@ -4589,7 +5162,8 @@
 "p": 2177.61,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2003.4
 },
 {
 "cod": "5010",
@@ -4597,7 +5171,8 @@
 "p": 2248.01,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2068.17
 },
 {
 "cod": "5009",
@@ -4605,7 +5180,8 @@
 "p": 2248.01,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2068.17
 },
 {
 "cod": "934",
@@ -4613,7 +5189,8 @@
 "p": 2177.61,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2003.4
 },
 {
 "cod": "933",
@@ -4621,7 +5198,8 @@
 "p": 2177.61,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2003.4
 },
 {
 "cod": "3583",
@@ -4629,7 +5207,8 @@
 "p": 2177.61,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "QUESO CREMA"
+"sub": "QUESO CREMA",
+"pb": 2003.4
 },
 {
 "cod": "931",
@@ -4637,7 +5216,8 @@
 "p": 2123.18,
 "uxb": 10,
 "top": "LACTEOS",
-"sub": "YOGUR ENTERO"
+"sub": "YOGUR ENTERO",
+"pb": 1953.33
 },
 {
 "cod": "947",
@@ -4645,7 +5225,8 @@
 "p": 2123.2,
 "uxb": 10,
 "top": "LACTEOS",
-"sub": "YOGUR ENTERO"
+"sub": "YOGUR ENTERO",
+"pb": 1953.34
 },
 {
 "cod": "6056",
@@ -4653,7 +5234,8 @@
 "p": 1634.52,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "YOGUR ENTERO"
+"sub": "YOGUR ENTERO",
+"pb": 1503.76
 },
 {
 "cod": "6198",
@@ -4661,7 +5243,8 @@
 "p": 1634.52,
 "uxb": 12,
 "top": "LACTEOS",
-"sub": "YOGUR ENTERO"
+"sub": "YOGUR ENTERO",
+"pb": 1503.76
 },
 {
 "cod": "3337",
@@ -4669,7 +5252,8 @@
 "p": 2123.2,
 "uxb": 10,
 "top": "LACTEOS",
-"sub": "YOGUR ENTERO"
+"sub": "YOGUR ENTERO",
+"pb": 1953.34
 },
 {
 "cod": "4750",
@@ -4677,7 +5261,8 @@
 "p": 2419.4,
 "uxb": 8,
 "top": "LECHE LIQUIDA",
-"sub": "CHOCOLATADA"
+"sub": "CHOCOLATADA",
+"pb": 2225.84
 },
 {
 "cod": "6188",
@@ -4685,7 +5270,8 @@
 "p": 5913.06,
 "uxb": 12,
 "top": "LECHE LIQUIDA",
-"sub": "CHOCOLATADA"
+"sub": "CHOCOLATADA",
+"pb": 5440.01
 },
 {
 "cod": "2129",
@@ -4693,7 +5279,8 @@
 "p": 3053.42,
 "uxb": 8,
 "top": "LECHE LIQUIDA",
-"sub": "CHOCOLATADA"
+"sub": "CHOCOLATADA",
+"pb": 2809.14
 },
 {
 "cod": "2130",
@@ -4701,7 +5288,8 @@
 "p": 804.28,
 "uxb": 18,
 "top": "LECHE LIQUIDA",
-"sub": "CHOCOLATADA"
+"sub": "CHOCOLATADA",
+"pb": 739.94
 },
 {
 "cod": "3701",
@@ -4709,7 +5297,8 @@
 "p": 1891.91,
 "uxb": 12,
 "top": "LECHE LIQUIDA",
-"sub": "LECHE DESCREMADA"
+"sub": "LECHE DESCREMADA",
+"pb": 1740.56
 },
 {
 "cod": "4782",
@@ -4717,7 +5306,8 @@
 "p": 1584.8,
 "uxb": 8,
 "top": "LECHE LIQUIDA",
-"sub": "LECHE DESCREMADA"
+"sub": "LECHE DESCREMADA",
+"pb": 1458.01
 },
 {
 "cod": "3700",
@@ -4725,7 +5315,8 @@
 "p": 1891.91,
 "uxb": 12,
 "top": "LECHE LIQUIDA",
-"sub": "LECHE ENTERA"
+"sub": "LECHE ENTERA",
+"pb": 1740.56
 },
 {
 "cod": "5666",
@@ -4733,7 +5324,8 @@
 "p": 1729.72,
 "uxb": 12,
 "top": "LECHE LIQUIDA",
-"sub": "LECHE ENTERA"
+"sub": "LECHE ENTERA",
+"pb": 1591.34
 },
 {
 "cod": "4596",
@@ -4741,7 +5333,8 @@
 "p": 1612.23,
 "uxb": 8,
 "top": "LECHE LIQUIDA",
-"sub": "LECHE ENTERA"
+"sub": "LECHE ENTERA",
+"pb": 1483.25
 },
 {
 "cod": "6185",
@@ -4749,7 +5342,8 @@
 "p": 2590.99,
 "uxb": 6,
 "top": "LECHE LIQUIDA",
-"sub": "LECHES SIN LACTOSA"
+"sub": "LECHES SIN LACTOSA",
+"pb": 2383.71
 },
 {
 "cod": "5498",
@@ -4757,7 +5351,8 @@
 "p": 2590.99,
 "uxb": 6,
 "top": "LECHE LIQUIDA",
-"sub": "LECHES SIN LACTOSA"
+"sub": "LECHES SIN LACTOSA",
+"pb": 2383.71
 },
 {
 "cod": "3138",
@@ -4765,7 +5360,8 @@
 "p": 1011.49,
 "uxb": 12,
 "top": "LECHES Y CACAO",
-"sub": "CACAO"
+"sub": "CACAO",
+"pb": 930.57
 },
 {
 "cod": "5844",
@@ -4773,7 +5369,8 @@
 "p": 2274.19,
 "uxb": 12,
 "top": "LECHES Y CACAO",
-"sub": "CACAO"
+"sub": "CACAO",
+"pb": 2092.26
 },
 {
 "cod": "6061",
@@ -4781,7 +5378,8 @@
 "p": 4484.75,
 "uxb": 12,
 "top": "LECHES Y CACAO",
-"sub": "CACAO"
+"sub": "CACAO",
+"pb": 4125.97
 },
 {
 "cod": "4885",
@@ -4789,7 +5387,8 @@
 "p": 3087.06,
 "uxb": 12,
 "top": "LECHES Y CACAO",
-"sub": "LECHE EN POLVO"
+"sub": "LECHE EN POLVO",
+"pb": 3087.06
 },
 {
 "cod": "5154",
@@ -4797,7 +5396,8 @@
 "p": 3571.53,
 "uxb": 24,
 "top": "LECHES Y CACAO",
-"sub": "LECHE EN POLVO"
+"sub": "LECHE EN POLVO",
+"pb": 3285.8
 },
 {
 "cod": "5155",
@@ -4805,7 +5405,8 @@
 "p": 6960.67,
 "uxb": 12,
 "top": "LECHES Y CACAO",
-"sub": "LECHE EN POLVO"
+"sub": "LECHE EN POLVO",
+"pb": 6403.82
 },
 {
 "cod": "6062",
@@ -4813,7 +5414,8 @@
 "p": 6252.92,
 "uxb": 12,
 "top": "LECHES Y CACAO",
-"sub": "LECHE EN POLVO"
+"sub": "LECHE EN POLVO",
+"pb": 5752.68
 },
 {
 "cod": "1799",
@@ -4821,7 +5423,8 @@
 "p": 11438.69,
 "uxb": 12,
 "top": "LECHES Y CACAO",
-"sub": "LECHE EN POLVO"
+"sub": "LECHE EN POLVO",
+"pb": null
 },
 {
 "cod": "4048",
@@ -4829,7 +5432,8 @@
 "p": 8243.6,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 7584.11
 },
 {
 "cod": "4123",
@@ -4837,7 +5441,8 @@
 "p": 2554.6,
 "uxb": 18,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2350.23
 },
 {
 "cod": "4949",
@@ -4845,7 +5450,8 @@
 "p": 1410.05,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 1297.25
 },
 {
 "cod": "3321",
@@ -4853,7 +5459,8 @@
 "p": 4561.12,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 4196.23
 },
 {
 "cod": "3320",
@@ -4861,7 +5468,8 @@
 "p": 2583.66,
 "uxb": 32,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2376.97
 },
 {
 "cod": "4835",
@@ -4869,7 +5477,8 @@
 "p": 4954.09,
 "uxb": 14,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 4557.76
 },
 {
 "cod": "4164",
@@ -4877,7 +5486,8 @@
 "p": 4208.14,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 3871.49
 },
 {
 "cod": "588",
@@ -4885,7 +5495,8 @@
 "p": 7946.66,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 7310.92
 },
 {
 "cod": "3315",
@@ -4893,7 +5504,8 @@
 "p": 2866.9,
 "uxb": 21,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2637.55
 },
 {
 "cod": "3649",
@@ -4901,7 +5513,8 @@
 "p": 2927.45,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2693.25
 },
 {
 "cod": "4236",
@@ -4909,7 +5522,8 @@
 "p": 2830.41,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2603.98
 },
 {
 "cod": "3317",
@@ -4917,7 +5531,8 @@
 "p": 3784.34,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 3481.6
 },
 {
 "cod": "3319",
@@ -4925,7 +5540,8 @@
 "p": 5744.93,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 5285.34
 },
 {
 "cod": "3316",
@@ -4933,7 +5549,8 @@
 "p": 3125.01,
 "uxb": 24,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2875.01
 },
 {
 "cod": "3648",
@@ -4941,7 +5558,8 @@
 "p": 3459.72,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 3182.94
 },
 {
 "cod": "3318",
@@ -4949,7 +5567,8 @@
 "p": 4237.54,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 3898.53
 },
 {
 "cod": "3650",
@@ -4957,7 +5576,8 @@
 "p": 4772.73,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 4390.92
 },
 {
 "cod": "4237",
@@ -4965,7 +5585,8 @@
 "p": 677.9,
 "uxb": 72,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 623.67
 },
 {
 "cod": "4127",
@@ -4973,7 +5594,8 @@
 "p": 706.59,
 "uxb": 72,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 650.06
 },
 {
 "cod": "4126",
@@ -4981,7 +5603,8 @@
 "p": 2074.49,
 "uxb": 72,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 1908.53
 },
 {
 "cod": "3642",
@@ -4989,7 +5612,8 @@
 "p": 958.74,
 "uxb": 72,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 882.04
 },
 {
 "cod": "3314",
@@ -4997,7 +5621,8 @@
 "p": 722.35,
 "uxb": 72,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 664.56
 },
 {
 "cod": "3637",
@@ -5005,7 +5630,8 @@
 "p": 591.83,
 "uxb": 72,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 544.49
 },
 {
 "cod": "3634",
@@ -5013,7 +5639,8 @@
 "p": 408.02,
 "uxb": 240,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 375.38
 },
 {
 "cod": "4045",
@@ -5021,7 +5648,8 @@
 "p": 2010.08,
 "uxb": 60,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 1849.27
 },
 {
 "cod": "3654",
@@ -5029,7 +5657,8 @@
 "p": 4030.2,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 3707.78
 },
 {
 "cod": "3865",
@@ -5037,7 +5666,8 @@
 "p": 1840.45,
 "uxb": 144,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 1693.22
 },
 {
 "cod": "3864",
@@ -5045,7 +5675,8 @@
 "p": 1840.45,
 "uxb": 144,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 1693.22
 },
 {
 "cod": "4605",
@@ -5053,7 +5684,8 @@
 "p": 2568.99,
 "uxb": 144,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2363.47
 },
 {
 "cod": "4866",
@@ -5061,7 +5693,8 @@
 "p": 2568.99,
 "uxb": 144,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2363.47
 },
 {
 "cod": "3643",
@@ -5069,7 +5702,8 @@
 "p": 744.34,
 "uxb": 25,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 684.79
 },
 {
 "cod": "3306",
@@ -5077,7 +5711,8 @@
 "p": 4108.73,
 "uxb": 30,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 3780.03
 },
 {
 "cod": "3651",
@@ -5085,7 +5720,8 @@
 "p": 3124.47,
 "uxb": 24,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2874.51
 },
 {
 "cod": "4834",
@@ -5093,7 +5729,8 @@
 "p": 3572.42,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 3286.62
 },
 {
 "cod": "3310",
@@ -5101,7 +5738,8 @@
 "p": 3488.4,
 "uxb": 36,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 3209.32
 },
 {
 "cod": "3323",
@@ -5109,7 +5747,8 @@
 "p": 2329.21,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2142.88
 },
 {
 "cod": "3304",
@@ -5117,7 +5756,8 @@
 "p": 919.74,
 "uxb": 60,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 846.16
 },
 {
 "cod": "3483",
@@ -5125,7 +5765,8 @@
 "p": 936.68,
 "uxb": 60,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 861.74
 },
 {
 "cod": "3305",
@@ -5133,7 +5774,8 @@
 "p": 964.43,
 "uxb": 60,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 887.27
 },
 {
 "cod": "4279",
@@ -5141,7 +5783,8 @@
 "p": 2995.64,
 "uxb": 48,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2755.99
 },
 {
 "cod": "4278",
@@ -5149,7 +5792,8 @@
 "p": 2995.64,
 "uxb": 48,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2755.99
 },
 {
 "cod": "3302",
@@ -5157,7 +5801,8 @@
 "p": 2792.66,
 "uxb": 48,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2569.24
 },
 {
 "cod": "3644",
@@ -5165,7 +5810,8 @@
 "p": 2181.99,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2007.43
 },
 {
 "cod": "3645",
@@ -5173,7 +5819,8 @@
 "p": 2773.07,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 2551.22
 },
 {
 "cod": "3647",
@@ -5181,7 +5828,8 @@
 "p": 1223.33,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 1125.46
 },
 {
 "cod": "3853",
@@ -5189,7 +5837,8 @@
 "p": 1904.66,
 "uxb": 60,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 1752.28
 },
 {
 "cod": "2995",
@@ -5197,7 +5846,8 @@
 "p": 1924.11,
 "uxb": 60,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 1770.18
 },
 {
 "cod": "5164",
@@ -5205,7 +5855,8 @@
 "p": 1640.31,
 "uxb": 60,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 1509.09
 },
 {
 "cod": "5326",
@@ -5213,7 +5864,8 @@
 "p": 860.47,
 "uxb": 60,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 791.64
 },
 {
 "cod": "3221",
@@ -5221,7 +5873,8 @@
 "p": 1055.34,
 "uxb": 60,
 "top": "MANT DE LA CASA",
-"sub": "ACCESORIOS LIMPIEZA"
+"sub": "ACCESORIOS LIMPIEZA",
+"pb": 970.91
 },
 {
 "cod": "5711",
@@ -5229,7 +5882,8 @@
 "p": 1146.78,
 "uxb": 24,
 "top": "MANT DE LA CASA",
-"sub": "BOLSAS PARA RESI"
+"sub": "BOLSAS PARA RESI",
+"pb": 1055.04
 },
 {
 "cod": "5713",
@@ -5237,7 +5891,8 @@
 "p": 2148.22,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "BOLSAS PARA RESI"
+"sub": "BOLSAS PARA RESI",
+"pb": 1976.36
 },
 {
 "cod": "5714",
@@ -5245,7 +5900,8 @@
 "p": 2637.28,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "BOLSAS PARA RESI"
+"sub": "BOLSAS PARA RESI",
+"pb": 2426.29
 },
 {
 "cod": "3805",
@@ -5253,7 +5909,8 @@
 "p": 1214.07,
 "uxb": 50,
 "top": "MANT DE LA CASA",
-"sub": "BOLSAS PARA RESI"
+"sub": "BOLSAS PARA RESI",
+"pb": 1116.94
 },
 {
 "cod": "4594",
@@ -5261,7 +5918,8 @@
 "p": 2718.08,
 "uxb": 20,
 "top": "MANT DE LA CASA",
-"sub": "BOLSAS PARA RESI"
+"sub": "BOLSAS PARA RESI",
+"pb": 2500.63
 },
 {
 "cod": "4194",
@@ -5269,7 +5927,8 @@
 "p": 2428.23,
 "uxb": 20,
 "top": "MANT DE LA CASA",
-"sub": "BOLSAS PARA RESI"
+"sub": "BOLSAS PARA RESI",
+"pb": 2233.98
 },
 {
 "cod": "5712",
@@ -5277,7 +5936,8 @@
 "p": 977.0,
 "uxb": 24,
 "top": "MANT DE LA CASA",
-"sub": "BOLSAS PARA RESI"
+"sub": "BOLSAS PARA RESI",
+"pb": 898.84
 },
 {
 "cod": "6132",
@@ -5285,7 +5945,8 @@
 "p": 3213.0,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "JABON Y DETERGEN"
+"sub": "JABON Y DETERGEN",
+"pb": 2955.96
 },
 {
 "cod": "6129",
@@ -5293,7 +5954,8 @@
 "p": 2228.5,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "JABON Y DETERGEN"
+"sub": "JABON Y DETERGEN",
+"pb": 2050.22
 },
 {
 "cod": "6131",
@@ -5301,7 +5963,8 @@
 "p": 3663.02,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "JABON Y DETERGEN"
+"sub": "JABON Y DETERGEN",
+"pb": 3369.97
 },
 {
 "cod": "6130",
@@ -5309,7 +5972,8 @@
 "p": 3663.02,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "JABON Y DETERGEN"
+"sub": "JABON Y DETERGEN",
+"pb": 3369.97
 },
 {
 "cod": "5859",
@@ -5317,7 +5981,8 @@
 "p": 1174.11,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 1080.18
 },
 {
 "cod": "5860",
@@ -5325,7 +5990,8 @@
 "p": 2468.68,
 "uxb": 8,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 2271.18
 },
 {
 "cod": "1718",
@@ -5333,7 +5999,8 @@
 "p": 757.53,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 696.93
 },
 {
 "cod": "1719",
@@ -5341,7 +6008,8 @@
 "p": 1494.63,
 "uxb": 8,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 1375.06
 },
 {
 "cod": "4623",
@@ -5349,7 +6017,8 @@
 "p": 3053.49,
 "uxb": 3,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 2809.21
 },
 {
 "cod": "5172",
@@ -5357,7 +6026,8 @@
 "p": 1523.54,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 1401.65
 },
 {
 "cod": "5173",
@@ -5365,7 +6035,8 @@
 "p": 2880.64,
 "uxb": 8,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 2650.19
 },
 {
 "cod": "5525",
@@ -5373,7 +6044,8 @@
 "p": 2172.34,
 "uxb": 18,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 1998.55
 },
 {
 "cod": "5612",
@@ -5381,7 +6053,8 @@
 "p": 2080.49,
 "uxb": 8,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 1914.05
 },
 {
 "cod": "5044",
@@ -5389,7 +6062,8 @@
 "p": 4343.95,
 "uxb": 3,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 3996.43
 },
 {
 "cod": "3528",
@@ -5397,7 +6071,8 @@
 "p": 916.66,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 843.33
 },
 {
 "cod": "3666",
@@ -5405,7 +6080,8 @@
 "p": 3554.57,
 "uxb": 3,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 3270.2
 },
 {
 "cod": "6153",
@@ -5413,7 +6089,8 @@
 "p": 3546.13,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LAVANDINA"
+"sub": "LAVANDINA",
+"pb": 3262.44
 },
 {
 "cod": "1332",
@@ -5421,7 +6098,8 @@
 "p": 3112.11,
 "uxb": 8,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 2863.14
 },
 {
 "cod": "4622",
@@ -5429,7 +6107,8 @@
 "p": 1211.3,
 "uxb": 24,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 1114.4
 },
 {
 "cod": "6134",
@@ -5437,7 +6116,8 @@
 "p": 2461.33,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 2264.42
 },
 {
 "cod": "6128",
@@ -5445,7 +6125,8 @@
 "p": 1955.94,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 1799.46
 },
 {
 "cod": "4394",
@@ -5453,7 +6134,8 @@
 "p": 1240.13,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 1140.92
 },
 {
 "cod": "4896",
@@ -5461,7 +6143,8 @@
 "p": 1240.13,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 1140.92
 },
 {
 "cod": "4897",
@@ -5469,7 +6152,8 @@
 "p": 1240.13,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 1140.92
 },
 {
 "cod": "4898",
@@ -5477,7 +6161,8 @@
 "p": 1240.13,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 1140.92
 },
 {
 "cod": "5800",
@@ -5485,7 +6170,8 @@
 "p": 2399.53,
 "uxb": 21,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 2207.57
 },
 {
 "cod": "5656",
@@ -5493,7 +6179,8 @@
 "p": 4723.94,
 "uxb": 20,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 4346.02
 },
 {
 "cod": "5799",
@@ -5501,7 +6188,8 @@
 "p": 4038.36,
 "uxb": 21,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 3715.29
 },
 {
 "cod": "5658",
@@ -5509,7 +6197,8 @@
 "p": 4723.94,
 "uxb": 20,
 "top": "MANT DE LA CASA",
-"sub": "LAVAVAJILLA"
+"sub": "LAVAVAJILLA",
+"pb": 4346.02
 },
 {
 "cod": "1327",
@@ -5517,7 +6206,8 @@
 "p": 2576.18,
 "uxb": 8,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 2370.08
 },
 {
 "cod": "2573",
@@ -5525,7 +6215,8 @@
 "p": 1518.41,
 "uxb": 24,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 1396.94
 },
 {
 "cod": "2572",
@@ -5533,7 +6224,8 @@
 "p": 1518.41,
 "uxb": 24,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 1396.94
 },
 {
 "cod": "6146",
@@ -5541,7 +6233,8 @@
 "p": 2332.57,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 2145.96
 },
 {
 "cod": "6147",
@@ -5549,7 +6242,8 @@
 "p": 2332.57,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 2145.96
 },
 {
 "cod": "6150",
@@ -5557,7 +6251,8 @@
 "p": 2332.57,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 2145.96
 },
 {
 "cod": "6340",
@@ -5565,7 +6260,8 @@
 "p": 2493.21,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 2293.75
 },
 {
 "cod": "6148",
@@ -5573,7 +6269,8 @@
 "p": 2332.63,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 2146.02
 },
 {
 "cod": "6149",
@@ -5581,7 +6278,8 @@
 "p": 4224.46,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 3886.5
 },
 {
 "cod": "6331",
@@ -5589,7 +6287,8 @@
 "p": 5065.5,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 4660.26
 },
 {
 "cod": "6180",
@@ -5597,7 +6296,8 @@
 "p": 2918.84,
 "uxb": 15,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 2685.33
 },
 {
 "cod": "4619",
@@ -5605,7 +6305,8 @@
 "p": 930.85,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 856.39
 },
 {
 "cod": "1716",
@@ -5613,7 +6314,8 @@
 "p": 930.85,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 856.39
 },
 {
 "cod": "4836",
@@ -5621,7 +6323,8 @@
 "p": 930.85,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 856.39
 },
 {
 "cod": "4620",
@@ -5629,7 +6332,8 @@
 "p": 930.85,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 856.39
 },
 {
 "cod": "5861",
@@ -5637,7 +6341,8 @@
 "p": 1762.56,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 1621.56
 },
 {
 "cod": "5862",
@@ -5645,7 +6350,8 @@
 "p": 1762.56,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 1621.56
 },
 {
 "cod": "5863",
@@ -5653,7 +6359,8 @@
 "p": 1762.56,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 1621.56
 },
 {
 "cod": "4873",
@@ -5661,7 +6368,8 @@
 "p": 2048.15,
 "uxb": 6,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 1884.3
 },
 {
 "cod": "4872",
@@ -5669,7 +6377,8 @@
 "p": 4660.55,
 "uxb": 3,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 4287.71
 },
 {
 "cod": "4877",
@@ -5677,7 +6386,8 @@
 "p": 4660.55,
 "uxb": 3,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 4287.71
 },
 {
 "cod": "1104",
@@ -5685,7 +6395,8 @@
 "p": 2773.44,
 "uxb": 6,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 2551.57
 },
 {
 "cod": "1295",
@@ -5693,7 +6404,8 @@
 "p": 2773.44,
 "uxb": 6,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 2551.57
 },
 {
 "cod": "1107",
@@ -5701,7 +6413,8 @@
 "p": 6717.52,
 "uxb": 2,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 6180.12
 },
 {
 "cod": "1105",
@@ -5709,7 +6422,8 @@
 "p": 6717.5,
 "uxb": 2,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 6180.1
 },
 {
 "cod": "1717",
@@ -5717,7 +6431,8 @@
 "p": 3488.11,
 "uxb": 3,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 3488.11
 },
 {
 "cod": "1324",
@@ -5725,7 +6440,8 @@
 "p": 5580.76,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 5134.3
 },
 {
 "cod": "1004",
@@ -5733,7 +6449,8 @@
 "p": 5580.73,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 5134.27
 },
 {
 "cod": "5985",
@@ -5741,7 +6458,8 @@
 "p": 6004.07,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 5523.74
 },
 {
 "cod": "6330",
@@ -5749,7 +6467,8 @@
 "p": 4700.69,
 "uxb": 12,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 4324.64
 },
 {
 "cod": "4802",
@@ -5757,7 +6476,8 @@
 "p": 2614.54,
 "uxb": 60,
 "top": "MANT DE LA CASA",
-"sub": "LIMPIADORES Y AC"
+"sub": "LIMPIADORES Y AC",
+"pb": 2405.38
 },
 {
 "cod": "3238",
@@ -5765,7 +6485,8 @@
 "p": 3624.19,
 "uxb": 20,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 3334.25
 },
 {
 "cod": "6235",
@@ -5773,7 +6494,8 @@
 "p": 509.65,
 "uxb": 50,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 468.87
 },
 {
 "cod": "6174",
@@ -5781,7 +6503,8 @@
 "p": 856.52,
 "uxb": 25,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 788.0
 },
 {
 "cod": "6234",
@@ -5789,7 +6512,8 @@
 "p": 509.65,
 "uxb": 50,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 468.87
 },
 {
 "cod": "6236",
@@ -5797,7 +6521,8 @@
 "p": 509.65,
 "uxb": 50,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 468.87
 },
 {
 "cod": "6167",
@@ -5805,7 +6530,8 @@
 "p": 2801.43,
 "uxb": 18,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 2577.31
 },
 {
 "cod": "6164",
@@ -5813,7 +6539,8 @@
 "p": 5650.31,
 "uxb": 12,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 5198.29
 },
 {
 "cod": "6170",
@@ -5821,7 +6548,8 @@
 "p": 1832.55,
 "uxb": 21,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 1685.94
 },
 {
 "cod": "2003",
@@ -5829,7 +6557,8 @@
 "p": 1910.45,
 "uxb": 21,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 1757.62
 },
 {
 "cod": "6169",
@@ -5837,7 +6566,8 @@
 "p": 1832.55,
 "uxb": 20,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 1685.94
 },
 {
 "cod": "2004",
@@ -5845,7 +6575,8 @@
 "p": 1908.26,
 "uxb": 28,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 1755.6
 },
 {
 "cod": "6165",
@@ -5853,7 +6584,8 @@
 "p": 4687.99,
 "uxb": 15,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 4312.95
 },
 {
 "cod": "2002",
@@ -5861,7 +6593,8 @@
 "p": 4056.96,
 "uxb": 10,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 3732.4
 },
 {
 "cod": "6166",
@@ -5869,7 +6602,8 @@
 "p": 4228.87,
 "uxb": 15,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 3890.56
 },
 {
 "cod": "5313",
@@ -5877,7 +6611,8 @@
 "p": 1915.67,
 "uxb": 35,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 1762.42
 },
 {
 "cod": "5314",
@@ -5885,7 +6620,8 @@
 "p": 1915.67,
 "uxb": 35,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 1762.42
 },
 {
 "cod": "1962",
@@ -5893,7 +6629,8 @@
 "p": 3010.93,
 "uxb": 5,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 2770.05
 },
 {
 "cod": "6355",
@@ -5901,7 +6638,8 @@
 "p": 3067.03,
 "uxb": 9,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 2821.67
 },
 {
 "cod": "5391",
@@ -5909,7 +6647,8 @@
 "p": 582.11,
 "uxb": 12,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 535.54
 },
 {
 "cod": "2748",
@@ -5917,7 +6656,8 @@
 "p": 1747.34,
 "uxb": 36,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 1607.55
 },
 {
 "cod": "6226",
@@ -5925,7 +6665,8 @@
 "p": 1908.88,
 "uxb": 40,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 1756.17
 },
 {
 "cod": "6225",
@@ -5933,7 +6674,8 @@
 "p": 1908.88,
 "uxb": 40,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 1756.17
 },
 {
 "cod": "783",
@@ -5941,7 +6683,8 @@
 "p": 1800.15,
 "uxb": 15,
 "top": "PANIFICADOS-REPO",
-"sub": "PAN INDUSTRIAL"
+"sub": "PAN INDUSTRIAL",
+"pb": 1656.14
 },
 {
 "cod": "6250",
@@ -5949,7 +6692,8 @@
 "p": 3305.46,
 "uxb": 10,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 3041.03
 },
 {
 "cod": "6251",
@@ -5957,7 +6701,8 @@
 "p": 1975.5,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 1817.46
 },
 {
 "cod": "6253",
@@ -5965,7 +6710,8 @@
 "p": 3200.71,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 2944.65
 },
 {
 "cod": "6252",
@@ -5973,7 +6719,8 @@
 "p": 4454.88,
 "uxb": 10,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 4098.49
 },
 {
 "cod": "6254",
@@ -5981,7 +6728,8 @@
 "p": 5791.85,
 "uxb": 10,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 5328.5
 },
 {
 "cod": "5329",
@@ -5989,7 +6737,8 @@
 "p": 1621.88,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 1492.13
 },
 {
 "cod": "901",
@@ -5997,7 +6746,8 @@
 "p": 1455.86,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 1339.39
 },
 {
 "cod": "3389",
@@ -6005,7 +6755,8 @@
 "p": 2971.83,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 2734.08
 },
 {
 "cod": "3387",
@@ -6013,7 +6764,8 @@
 "p": 1320.72,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 1215.07
 },
 {
 "cod": "5095",
@@ -6021,7 +6773,8 @@
 "p": 1219.63,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 1122.06
 },
 {
 "cod": "5097",
@@ -6029,7 +6782,8 @@
 "p": 2989.53,
 "uxb": 10,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 2750.36
 },
 {
 "cod": "5096",
@@ -6037,7 +6791,8 @@
 "p": 2106.57,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 1938.04
 },
 {
 "cod": "4857",
@@ -6045,7 +6800,8 @@
 "p": 2211.49,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 2034.57
 },
 {
 "cod": "6032",
@@ -6053,7 +6809,8 @@
 "p": 1487.34,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "PAPELES HIGIENICO"
+"sub": "PAPELES HIGIENICO",
+"pb": 1368.35
 },
 {
 "cod": "4391",
@@ -6061,7 +6818,8 @@
 "p": 1614.82,
 "uxb": 15,
 "top": "PAPEL Y ROLLOS",
-"sub": "ROLLOS Y SERVILLETAS"
+"sub": "ROLLOS Y SERVILLETAS",
+"pb": 1485.63
 },
 {
 "cod": "6260",
@@ -6069,7 +6827,8 @@
 "p": 1609.6,
 "uxb": 35,
 "top": "PAPEL Y ROLLOS",
-"sub": "ROLLOS Y SERVILLETAS"
+"sub": "ROLLOS Y SERVILLETAS",
+"pb": 1480.83
 },
 {
 "cod": "6189",
@@ -6077,7 +6836,8 @@
 "p": 1477.34,
 "uxb": 48,
 "top": "PAPEL Y ROLLOS",
-"sub": "ROLLOS Y SERVILLETAS"
+"sub": "ROLLOS Y SERVILLETAS",
+"pb": 1359.15
 },
 {
 "cod": "740",
@@ -6085,7 +6845,8 @@
 "p": 2224.78,
 "uxb": 10,
 "top": "PAPEL Y ROLLOS",
-"sub": "ROLLOS Y SERVILLETAS"
+"sub": "ROLLOS Y SERVILLETAS",
+"pb": 2046.79
 },
 {
 "cod": "6257",
@@ -6093,7 +6854,8 @@
 "p": 2277.95,
 "uxb": 10,
 "top": "PAPEL Y ROLLOS",
-"sub": "ROLLOS Y SERVILLETAS"
+"sub": "ROLLOS Y SERVILLETAS",
+"pb": 2095.71
 },
 {
 "cod": "6258",
@@ -6101,7 +6863,8 @@
 "p": 2519.94,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "ROLLOS Y SERVILLETAS"
+"sub": "ROLLOS Y SERVILLETAS",
+"pb": 2318.34
 },
 {
 "cod": "3812",
@@ -6109,7 +6872,8 @@
 "p": 1342.4,
 "uxb": 8,
 "top": "PAPEL Y ROLLOS",
-"sub": "ROLLOS Y SERVILLETAS"
+"sub": "ROLLOS Y SERVILLETAS",
+"pb": 1235.01
 },
 {
 "cod": "5166",
@@ -6117,7 +6881,8 @@
 "p": 1854.61,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "ROLLOS Y SERVILLETAS"
+"sub": "ROLLOS Y SERVILLETAS",
+"pb": 1706.24
 },
 {
 "cod": "5099",
@@ -6125,7 +6890,8 @@
 "p": 1621.49,
 "uxb": 12,
 "top": "PAPEL Y ROLLOS",
-"sub": "ROLLOS Y SERVILLETAS"
+"sub": "ROLLOS Y SERVILLETAS",
+"pb": 1491.77
 },
 {
 "cod": "6259",
@@ -6133,7 +6899,8 @@
 "p": 1870.31,
 "uxb": 30,
 "top": "PAPEL Y ROLLOS",
-"sub": "ROLLOS Y SERVILLETAS"
+"sub": "ROLLOS Y SERVILLETAS",
+"pb": 1720.68
 },
 {
 "cod": "6098",
@@ -6141,7 +6908,8 @@
 "p": 2570.2,
 "uxb": 12,
 "top": "PREMEZCLAS",
-"sub": "COMIDAS LISTAS Y"
+"sub": "COMIDAS LISTAS Y",
+"pb": 2364.58
 },
 {
 "cod": "5494",
@@ -6149,7 +6917,8 @@
 "p": 1257.85,
 "uxb": 15,
 "top": "PREMEZCLAS",
-"sub": "COMIDAS LISTAS Y"
+"sub": "COMIDAS LISTAS Y",
+"pb": 1157.23
 },
 {
 "cod": "3359",
@@ -6157,7 +6926,8 @@
 "p": 923.7,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "GELATINAS"
+"sub": "GELATINAS",
+"pb": 849.81
 },
 {
 "cod": "3354",
@@ -6165,7 +6935,8 @@
 "p": 923.7,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "GELATINAS"
+"sub": "GELATINAS",
+"pb": 849.81
 },
 {
 "cod": "3360",
@@ -6173,7 +6944,8 @@
 "p": 923.7,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "GELATINAS"
+"sub": "GELATINAS",
+"pb": 849.81
 },
 {
 "cod": "6096",
@@ -6181,7 +6953,8 @@
 "p": 1095.19,
 "uxb": 90,
 "top": "PREMEZCLAS",
-"sub": "GELATINAS"
+"sub": "GELATINAS",
+"pb": 1007.57
 },
 {
 "cod": "3361",
@@ -6189,7 +6962,8 @@
 "p": 923.7,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "GELATINAS"
+"sub": "GELATINAS",
+"pb": 849.81
 },
 {
 "cod": "3358",
@@ -6197,7 +6971,8 @@
 "p": 923.7,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "GELATINAS"
+"sub": "GELATINAS",
+"pb": 849.81
 },
 {
 "cod": "2048",
@@ -6205,7 +6980,8 @@
 "p": 919.62,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 846.05
 },
 {
 "cod": "1975",
@@ -6213,7 +6989,8 @@
 "p": 915.51,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 915.51
 },
 {
 "cod": "2047",
@@ -6221,7 +6998,8 @@
 "p": 796.81,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 733.07
 },
 {
 "cod": "1976",
@@ -6229,7 +7007,8 @@
 "p": 839.11,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 771.98
 },
 {
 "cod": "3093",
@@ -6237,7 +7016,8 @@
 "p": 747.69,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 687.88
 },
 {
 "cod": "6093",
@@ -6245,7 +7025,8 @@
 "p": 1124.09,
 "uxb": 90,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 1034.16
 },
 {
 "cod": "3095",
@@ -6253,7 +7034,8 @@
 "p": 939.03,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 863.91
 },
 {
 "cod": "104",
@@ -6261,7 +7043,8 @@
 "p": 610.65,
 "uxb": 10,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 561.8
 },
 {
 "cod": "106",
@@ -6269,7 +7052,8 @@
 "p": 472.36,
 "uxb": 10,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 434.57
 },
 {
 "cod": "6094",
@@ -6277,7 +7061,8 @@
 "p": 1125.59,
 "uxb": 72,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 1035.55
 },
 {
 "cod": "3140",
@@ -6285,7 +7070,8 @@
 "p": 698.08,
 "uxb": 6,
 "top": "PREMEZCLAS",
-"sub": "POSTRES"
+"sub": "POSTRES",
+"pb": 642.23
 },
 {
 "cod": "5997",
@@ -6293,7 +7079,8 @@
 "p": 2313.28,
 "uxb": 18,
 "top": "QUESOS",
-"sub": "FETEADO"
+"sub": "FETEADO",
+"pb": 2128.21
 },
 {
 "cod": "5996",
@@ -6301,7 +7088,8 @@
 "p": 2018.45,
 "uxb": 18,
 "top": "QUESOS",
-"sub": "FETEADO"
+"sub": "FETEADO",
+"pb": 1856.97
 },
 {
 "cod": "6265",
@@ -6309,7 +7097,8 @@
 "p": 2452.7,
 "uxb": 14,
 "top": "QUESOS",
-"sub": "FETEADO"
+"sub": "FETEADO",
+"pb": 2256.48
 },
 {
 "cod": "3570",
@@ -6317,7 +7106,8 @@
 "p": 33471.52,
 "uxb": 4,
 "top": "QUESOS",
-"sub": "QUESO ESPECIALID"
+"sub": "QUESO ESPECIALID",
+"pb": null
 },
 {
 "cod": "5607",
@@ -6325,7 +7115,8 @@
 "p": 1922.0,
 "uxb": 50,
 "top": "QUESOS",
-"sub": "RALLADOS"
+"sub": "RALLADOS",
+"pb": 1768.24
 },
 {
 "cod": "5606",
@@ -6333,7 +7124,8 @@
 "p": 857.1,
 "uxb": 120,
 "top": "QUESOS",
-"sub": "RALLADOS"
+"sub": "RALLADOS",
+"pb": 788.53
 },
 {
 "cod": "5352",
@@ -6341,7 +7133,8 @@
 "p": 1762.89,
 "uxb": 10,
 "top": "QUESOS",
-"sub": "RALLADOS"
+"sub": "RALLADOS",
+"pb": 1621.85
 },
 {
 "cod": "5428",
@@ -6349,7 +7142,8 @@
 "p": 3471.87,
 "uxb": 40,
 "top": "QUESOS",
-"sub": "RALLADOS"
+"sub": "RALLADOS",
+"pb": 3194.12
 },
 {
 "cod": "5427",
@@ -6357,7 +7151,8 @@
 "p": 1325.35,
 "uxb": 20,
 "top": "QUESOS",
-"sub": "RALLADOS"
+"sub": "RALLADOS",
+"pb": 1219.32
 },
 {
 "cod": "5665",
@@ -6365,7 +7160,8 @@
 "p": 1523.76,
 "uxb": 30,
 "top": "VAJILLA",
-"sub": "PLASTICO"
+"sub": "PLASTICO",
+"pb": 1401.86
 },
 {
 "cod": "5664",
@@ -6373,7 +7169,8 @@
 "p": 1279.42,
 "uxb": 20,
 "top": "VAJILLA",
-"sub": "PLASTICO"
+"sub": "PLASTICO",
+"pb": 1177.06
 },
 {
 "cod": "20",
@@ -6381,7 +7178,8 @@
 "p": 1708.72,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "JUGO DE LIMON"
+"sub": "JUGO DE LIMON",
+"pb": 1708.72
 },
 {
 "cod": "21",
@@ -6389,7 +7187,8 @@
 "p": 2668.43,
 "uxb": 8,
 "top": "VINAGRES Y ADERE",
-"sub": "JUGO DE LIMON"
+"sub": "JUGO DE LIMON",
+"pb": 2668.43
 },
 {
 "cod": "5962",
@@ -6397,7 +7196,8 @@
 "p": 2727.61,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "JUGO DE LIMON"
+"sub": "JUGO DE LIMON",
+"pb": 2509.4
 },
 {
 "cod": "6109",
@@ -6405,7 +7205,8 @@
 "p": 2173.67,
 "uxb": 24,
 "top": "VINAGRES Y ADERE",
-"sub": "KETCHUP"
+"sub": "KETCHUP",
+"pb": 1999.78
 },
 {
 "cod": "6179",
@@ -6413,7 +7214,8 @@
 "p": 3952.81,
 "uxb": 15,
 "top": "VINAGRES Y ADERE",
-"sub": "KETCHUP"
+"sub": "KETCHUP",
+"pb": 3636.58
 },
 {
 "cod": "6039",
@@ -6421,7 +7223,8 @@
 "p": 3051.59,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "KETCHUP"
+"sub": "KETCHUP",
+"pb": 2807.46
 },
 {
 "cod": "6114",
@@ -6429,7 +7232,8 @@
 "p": 1427.14,
 "uxb": 24,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 1312.97
 },
 {
 "cod": "6115",
@@ -6437,7 +7241,8 @@
 "p": 2691.42,
 "uxb": 15,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 2476.11
 },
 {
 "cod": "6116",
@@ -6445,7 +7250,8 @@
 "p": 5382.61,
 "uxb": 8,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 4952.0
 },
 {
 "cod": "5699",
@@ -6453,7 +7259,8 @@
 "p": 407.78,
 "uxb": 80,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 375.16
 },
 {
 "cod": "5700",
@@ -6461,7 +7268,8 @@
 "p": 776.45,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 714.34
 },
 {
 "cod": "5701",
@@ -6469,7 +7277,8 @@
 "p": 1633.18,
 "uxb": 15,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 1502.53
 },
 {
 "cod": "6036",
@@ -6477,7 +7286,8 @@
 "p": 5364.41,
 "uxb": 8,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 4935.26
 },
 {
 "cod": "6035",
@@ -6485,7 +7295,8 @@
 "p": 2736.03,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 2517.15
 },
 {
 "cod": "1155",
@@ -6493,7 +7304,8 @@
 "p": 1920.9,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 1767.22
 },
 {
 "cod": "1595",
@@ -6501,7 +7313,8 @@
 "p": 912.24,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 839.26
 },
 {
 "cod": "1727",
@@ -6509,7 +7322,8 @@
 "p": 1810.49,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "MAYONESA"
+"sub": "MAYONESA",
+"pb": 1665.65
 },
 {
 "cod": "3486",
@@ -6517,7 +7331,8 @@
 "p": 5946.05,
 "uxb": 4,
 "top": "VINAGRES Y ADERE",
-"sub": "MOSTAZA"
+"sub": "MOSTAZA",
+"pb": 5470.36
 },
 {
 "cod": "5702",
@@ -6525,7 +7340,8 @@
 "p": 803.74,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "MOSTAZA"
+"sub": "MOSTAZA",
+"pb": 739.44
 },
 {
 "cod": "6042",
@@ -6533,7 +7349,8 @@
 "p": 1038.56,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "MOSTAZA"
+"sub": "MOSTAZA",
+"pb": 955.47
 },
 {
 "cod": "6043",
@@ -6541,7 +7358,8 @@
 "p": 2048.16,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "MOSTAZA"
+"sub": "MOSTAZA",
+"pb": 1884.31
 },
 {
 "cod": "6112",
@@ -6549,7 +7367,8 @@
 "p": 1422.33,
 "uxb": 24,
 "top": "VINAGRES Y ADERE",
-"sub": "MOSTAZA"
+"sub": "MOSTAZA",
+"pb": 1308.55
 },
 {
 "cod": "6113",
@@ -6557,7 +7376,8 @@
 "p": 2733.24,
 "uxb": 15,
 "top": "VINAGRES Y ADERE",
-"sub": "MOSTAZA"
+"sub": "MOSTAZA",
+"pb": 2514.58
 },
 {
 "cod": "1156",
@@ -6565,7 +7385,8 @@
 "p": 1792.32,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "MOSTAZA"
+"sub": "MOSTAZA",
+"pb": 1648.93
 },
 {
 "cod": "6111",
@@ -6573,7 +7394,8 @@
 "p": 2620.27,
 "uxb": 24,
 "top": "VINAGRES Y ADERE",
-"sub": "SALSA GOLF"
+"sub": "SALSA GOLF",
+"pb": 2410.64
 },
 {
 "cod": "1357",
@@ -6581,7 +7403,8 @@
 "p": 4218.41,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "SALSAS VARIAS"
+"sub": "SALSAS VARIAS",
+"pb": 3880.94
 },
 {
 "cod": "6085",
@@ -6589,7 +7412,8 @@
 "p": 1526.34,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "SALSAS VARIAS"
+"sub": "SALSAS VARIAS",
+"pb": 1404.24
 },
 {
 "cod": "1163",
@@ -6597,7 +7421,8 @@
 "p": 3216.84,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "SALSAS VARIAS"
+"sub": "SALSAS VARIAS",
+"pb": 2959.49
 },
 {
 "cod": "177",
@@ -6605,7 +7430,8 @@
 "p": 1294.73,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "VINAGRES"
+"sub": "VINAGRES",
+"pb": 1191.15
 },
 {
 "cod": "180",
@@ -6613,7 +7439,8 @@
 "p": 1097.7,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "VINAGRES"
+"sub": "VINAGRES",
+"pb": 1009.88
 },
 {
 "cod": "181",
@@ -6621,7 +7448,8 @@
 "p": 5471.65,
 "uxb": 3,
 "top": "VINAGRES Y ADERE",
-"sub": "VINAGRES"
+"sub": "VINAGRES",
+"pb": 5033.92
 },
 {
 "cod": "6194",
@@ -6629,7 +7457,8 @@
 "p": 1669.61,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "VINAGRES"
+"sub": "VINAGRES",
+"pb": 1536.04
 },
 {
 "cod": "6193",
@@ -6637,7 +7466,8 @@
 "p": 1177.6,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "VINAGRES"
+"sub": "VINAGRES",
+"pb": 1083.39
 },
 {
 "cod": "6074",
@@ -6645,7 +7475,8 @@
 "p": 1562.86,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "VINAGRES"
+"sub": "VINAGRES",
+"pb": 1437.83
 },
 {
 "cod": "5703",
@@ -6653,7 +7484,8 @@
 "p": 894.76,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "VINAGRES"
+"sub": "VINAGRES",
+"pb": 823.18
 },
 {
 "cod": "179",
@@ -6661,7 +7493,8 @@
 "p": 2150.38,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "VINAGRES"
+"sub": "VINAGRES",
+"pb": 1978.35
 },
 {
 "cod": "178",
@@ -6669,6 +7502,7 @@
 "p": 2716.12,
 "uxb": 12,
 "top": "VINAGRES Y ADERE",
-"sub": "VINAGRES"
+"sub": "VINAGRES",
+"pb": 2498.83
 }
 ]

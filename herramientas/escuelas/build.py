@@ -109,16 +109,25 @@ def lindo(n):
     return s[:1].upper() + s[1:]
 
 mb = json.load(open(os.path.join(AQUI, "muybarato.json"), encoding="utf-8"))
+# El panel calcula la ganancia como  precio de venta - (precio de lista x 0,85).  Para Muy Barato y Leoni
+# el costo real es otro, así que en DATA se guarda costo / 0,85 (así la cuenta del panel da el costo real)
+# y el precio que ve el cliente va en CAMBIOS.
+DESC_PANEL = 0.85
+MB_DESC = 0.97          # Muy Barato: precio promo bulto menos 3 %
+MB_RATIO = 1.087        # promo bulto ≈ precio / 1,087 cuando la lista no lo muestra (*,***.**)
 nuevos = []
 for r in mb:
-    nuevos.append({"id": "B-" + r["cod"], "n": lindo(r["n"]), "p": round(r["p"]), "c": rubro_mb(r)})
+    pid = "B-" + r["cod"]
+    costo = (r.get("pb") or r["p"] / MB_RATIO) * MB_DESC
+    nuevos.append({"id": pid, "n": lindo(r["n"]), "p": round(costo / DESC_PANEL), "c": rubro_mb(r)})
+    CAMBIOS.setdefault(pid, {})["p"] = round(r["p"])
 
-# ---------- 3) Bebidas (Leoni): DATA guarda el costo; CAMBIOS el precio de venta ----------
+# ---------- 3) Bebidas (Leoni): precio de la lista = costo; DATA guarda costo/0,85 y CAMBIOS el precio de venta ----------
 beb = json.load(open(os.path.join(AQUI, "bebidas.json"), encoding="utf-8"))
 for r in beb:
     pid = "V-" + r["cod"]
     n = lindo(r["n"]).replace("Agua mineral", "Agua mineral").replace("Bidon", "bidón")
-    nuevos.append({"id": pid, "n": n, "p": round(r["p"]), "c": "Jugos y aguas"})
+    nuevos.append({"id": pid, "n": n, "p": round(r["p"] / DESC_PANEL), "c": "Jugos y aguas"})
     CAMBIOS.setdefault(pid, {})["p"] = int(math.ceil(r["p"] * (1 + MARGEN_BEBIDAS) / 10) * 10)
 
 # ---------- 4) Repetidos: se ve el más caro; el panel avisa dónde comprar el más barato ----------
