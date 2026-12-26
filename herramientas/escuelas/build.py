@@ -145,6 +145,48 @@ for a, b in REPETIDOS:
                            "p": [x for x in items + nuevos if x["id"] == barato][0]["p"]}
     ALT.setdefault(caro, []).append(barato + "-E")
 
+# ---------- 5) Ajustes pedidos por Gonzalo (26/12) ----------
+SACAR = {"P-TP_000536", "P-NuevoA0156", "P-NuevoA0224", "P-NuevoA0155",   # aceites de oliva Peppino 1/2/5 L y extra virgen 500
+         "B-20",                                                          # jugo de limón Costa del Sol 500 ml (queda el de 960 ml)
+         # yerbas: solo la marca más barata (Rosamonte) y la más cara (Playadito), en 500 g y 1 kg
+         "B-281", "B-1954", "B-1953", "B-4853", "B-4544", "B-4851", "B-4850", "B-4848", "B-4849",
+         "B-5366", "B-4633", "B-3875", "B-4917", "B-4862",
+         # aguas: solo 1 a 2,25 L (salen 500/600/750 ml y el bidón)
+         "V-704", "V-718", "V-715", "V-713", "V-703"}
+ACEITES_MB_QUEDAN = {"B-6044", "B-6163"}                                  # Natura 900 cc y el más económico (Azize 900 cc)
+MARCAS_ADEREZOS = re.compile(r"hellmann|natura|savora", re.I)             # mayonesas, mostazas y ketchup: solo marcas conocidas
+RUBROS_FUERA = {"Limpieza"}
+def queda(i):
+    pid, n = i["id"], norm(i["n"])
+    if pid in SACAR or i["c"] in RUBROS_FUERA: return False
+    if pid.startswith("B-") and i["c"] == "Aceites y aderezos" and re.search(r"aceite|rocio vegetal|fritolim", n) and pid not in ACEITES_MB_QUEDAN:
+        return False
+    if re.search(r"^(mayonesa|mostaza|ketchup)", n) and not MARCAS_ADEREZOS.search(n): return False
+    return True
+todos = {k: v for k, v in todos.items() if queda(v)}
+# si salió el aceite Costa del Sol de Muy Barato, vuelve el de Peppino (900 ml)
+for a, b in REPETIDOS:
+    if b not in todos and a not in todos and a.startswith("P-TP_00053"):
+        orig = [x for x in items if x["id"] == a]
+        if orig: todos[a] = orig[0]; ALT.get(b, None)
+# aceites, aderezos y vinagres: si el mismo producto viene en varios tamaños, queda solo el más chico
+def base(n):
+    s = norm(n)
+    s = re.sub(r"\(.*?\)", " ", s)
+    s = re.sub(r"\bx?\s*\d+(?:[.,]\d+)?\s*(kg|kilo|k|l|lt|lts|g|gr|grs|ml|cc|un|unid|unidades)\b\.?", " ", s)
+    s = re.sub(r"\bx\b|\bdp\b|\bpet\b|\bpouch\b", " ", s)
+    return " ".join(s.replace('"', " ").split())
+grupos = {}
+for k, v in todos.items():
+    kg = kilos(CAMBIOS.get(k, {}).get("n", v["n"]))
+    if kg is None or k in SIEMPRE or v.get("f") or v["c"] != "Aceites y aderezos": continue   # solo aceites, aderezos y vinagres
+    grupos.setdefault((v["c"], base(CAMBIOS.get(k, {}).get("n", v["n"]))), []).append((kg, k))
+sacados_tam = []
+for g, lst in grupos.items():
+    if len(lst) < 2: continue
+    lst.sort()
+    for kg, k in lst[1:]:
+        sacados_tam.append((todos[k]["n"], lst[0][1])); todos.pop(k)
 final = list(todos.values())
 CATS = ["Almacén", "Aceites y aderezos", "Arroz, fideos y legumbres", "Harinas y féculas", "Azúcares y sales",
         "Lácteos", "Quesos", "Fiambres", "Paladini", "Latas y conservas", "Especias", "Dulces y untables",
@@ -211,5 +253,7 @@ json.dump(man, open(os.path.join(RAIZ, "escuelas", "manifest.webmanifest"), "w",
 
 from collections import Counter
 print(len(final), "productos:", dict(Counter(i["c"] for i in final)))
+print("sacados por tamaño (queda el más chico):", len(sacados_tam))
+json.dump(sacados_tam, open(os.path.join(AQUI, "sacados_tamano.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print("app principal:", len(items), "· Muy Barato:", sum(1 for i in final if i["id"].startswith("B-")),
       "· bebidas:", sum(1 for i in final if i["id"].startswith("V-")))
