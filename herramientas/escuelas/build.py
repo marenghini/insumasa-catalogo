@@ -164,6 +164,14 @@ def queda(i):
     if re.search(r"^(mayonesa|mostaza|ketchup)", n) and not MARCAS_ADEREZOS.search(n): return False
     return True
 todos = {k: v for k, v in todos.items() if queda(v)}
+# productos con muchas marcas (Muy Barato): queda la marca más barata y la más cara de cada tipo
+import sys; sys.path.insert(0, AQUI)
+from marcas import elegir
+mb_vivos = [r for r in mb if "B-" + r["cod"] in todos]
+fuera_marca, info_marcas = elegir(mb_vivos)
+for cod in fuera_marca: todos.pop("B-" + cod, None)
+json.dump([{"tipo": t, "marcas": n, "barata": b, "cara": c} for t, n, b, c, _ in sorted(info_marcas)],
+          open(os.path.join(AQUI, "marcas_elegidas.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 # si salió el aceite Costa del Sol de Muy Barato, vuelve el de Peppino (900 ml)
 for a, b in REPETIDOS:
     if b not in todos and a not in todos and a.startswith("P-TP_00053"):
@@ -253,7 +261,7 @@ json.dump(man, open(os.path.join(RAIZ, "escuelas", "manifest.webmanifest"), "w",
 
 from collections import Counter
 print(len(final), "productos:", dict(Counter(i["c"] for i in final)))
-print("sacados por tamaño (queda el más chico):", len(sacados_tam))
+print("sacados por tamaño (queda el más chico):", len(sacados_tam), "· por marca:", len(fuera_marca))
 json.dump(sacados_tam, open(os.path.join(AQUI, "sacados_tamano.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print("app principal:", len(items), "· Muy Barato:", sum(1 for i in final if i["id"].startswith("B-")),
       "· bebidas:", sum(1 for i in final if i["id"].startswith("V-")))

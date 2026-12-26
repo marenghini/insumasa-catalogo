@@ -1,0 +1,122 @@
+[
+{
+"tipo": "ACEITUNAS VERDES|aceitu verdes",
+"marcas": 3,
+"barata": "don nicanor",
+"cara": "del. riojanas"
+},
+{
+"tipo": "ARROZ|arroz largo",
+"marcas": 5,
+"barata": "okara",
+"cara": "mocovi"
+},
+{
+"tipo": "AZUCAR|azucar",
+"marcas": 3,
+"barata": "la principal",
+"cara": "ledesma"
+},
+{
+"tipo": "CAFÉ / MALTA|cafe torrado",
+"marcas": 3,
+"barata": "la planta",
+"cara": "morenita"
+},
+{
+"tipo": "CHOCOLATADA|leche chocolatada",
+"marcas": 3,
+"barata": "bonalatte",
+"cara": "cindor"
+},
+{
+"tipo": "DERIVADOS HARINA|mezcla p",
+"marcas": 3,
+"barata": "lucchetti",
+"cara": "exquisita"
+},
+{
+"tipo": "DULCE DE LECHE|dulce leche",
+"marcas": 3,
+"barata": "franz",
+"cara": "felicite"
+},
+{
+"tipo": "DULCES|galletita avena",
+"marcas": 3,
+"barata": "pamela",
+"cara": "okebon"
+},
+{
+"tipo": "DULCES|galletita chips",
+"marcas": 4,
+"barata": "kukina",
+"cara": "felicite"
+},
+{
+"tipo": "GUISEROS|fideos mostachol",
+"marcas": 4,
+"barata": "dente",
+"cara": "matarazzo"
+},
+{
+"tipo": "GUISEROS|fideos tirabuzon",
+"marcas": 3,
+"barata": "dente",
+"cara": "matarazzo"
+},
+{
+"tipo": "HARINAS DE TRIGO|harina leudante",
+"marcas": 3,
+"barata": "molino venado tuerto",
+"cara": "blancaflor"
+},
+{
+"tipo": "LARGOS|fideos spaguettis",
+"marcas": 3,
+"barata": "aldente",
+"cara": "sol pampeano"
+},
+{
+"tipo": "LECHE ENTERA|leche entera",
+"marcas": 3,
+"barata": "bonalatte",
+"cara": "apostoles"
+},
+{
+"tipo": "PAPELES HIGIENICO|papel higienico",
+"marcas": 4,
+"barata": "lamar",
+"cara": "chanita"
+},
+{
+"tipo": "QUESO CREMA|queso crema",
+"marcas": 3,
+"barata": "tremblay",
+"cara": "casancrem"
+},
+{
+"tipo": "RALLADOS|queso rallado",
+"marcas": 3,
+"barata": "la quesera",
+"cara": "ls"
+},
+{
+"tipo": "TOMATES CONSERV|pure tomate",
+"marcas": 5,
+"barata": "big c",
+"cara": "arcor"
+},
+{
+"tipo": "TOSTADAS|tostadas arroz",
+"marcas": 3,
+"barata": "risky - dit",
+"cara": "felicite"
+},
+{
+"tipo": "VINAGRES|vinagre alcohol",
+"marcas": 3,
+"barata": "halconero",
+"cara": "casalta"
+}
+]
