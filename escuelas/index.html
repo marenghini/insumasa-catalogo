@@ -1398,7 +1398,6 @@ $("#catBtn").onclick=()=>{
   $("#menu").innerHTML =
     b(`data-m="home"`,"Todo el catálogo",DATA.items.length,view==="home") +
     b(`data-m="fav"`,"♥ Mis favoritos",favs.size,view==="fav") +
-    b(`data-m="rec"`,"🧮 Calculadora de recetas","",false) +
     `<div class="sep">Rubros</div>` +
     CATS.filter(c=>cnt(c)>0).map(c=>b(`data-m="cat" data-c="${esc(c)}"`, catTitle(c), cnt(c), view==="cat"&&cat===c)).join("");
   openSheet("#catSheet");

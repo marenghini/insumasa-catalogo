@@ -238,6 +238,7 @@ sub('placeholder="Buscar: harina, levadura, dulce de leche…"', 'placeholder="B
 sub('<button class="chip" data-view="pur" aria-pressed="false">Puratos</button>\n', "")
 # sin calculadora de recetas Puratos
 e = re.sub(r"\n  h\+=`<div class=\"card calc\">.*?`;", "", e, count=1)
+sub('    b(`data-m="rec"`,"🧮 Calculadora de recetas","",false) +\n', "")
 # carrito, favoritos y datos aparte de la app principal
 for k in ["im-cart", "im-datos", "im-favs", "im-last", "im-inst-x"]:
     e = e.replace('"%s"' % k, '"ie-%s"' % k[3:])
