@@ -7,7 +7,7 @@ Se corre cada vez que cambia index.html o las listas de escuelas, ANTES de publi
 - Toma el catálogo de la app principal y deja solo almacén, lácteos, quesos, fiambres,
   conservas, especias, dulces, azúcares, harinas, galletitas y cereales en tamaños chicos
   (saca pastelería y bultos grandes).
-- Suma productos de Muy Barato (muybarato.json, precio de lista = precio de venta) y de la
+- Suma productos de Muy Barato (muybarato.json; costo = promo bulto -3 %, se vende con MARGEN_MB) y de la
   lista de bebidas de Leoni (bebidas.json, precio = costo; se vende con MARGEN_BEBIDAS).
 - Repetidos (mismo producto en dos listas): se muestra el más caro y el panel indica
   dónde conviene comprarlo (ALTERNATIVAS).
@@ -16,7 +16,8 @@ import json, re, math, os, unicodedata
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(os.path.dirname(AQUI))
-MARGEN_BEBIDAS = 0.30          # 30 % sobre el costo de Leoni
+MARGEN_BEBIDAS = 0.25          # 25 % sobre el costo de Leoni (desde 26/12, antes 30 %)
+MARGEN_MB = 0.15               # 15 % sobre el costo de Muy Barato (desde 26/12; antes se vendía al precio de la lista)
 LISTA_MB = "11/12/2026"
 LISTA_BEB = "24/12/2026"
 
@@ -122,7 +123,7 @@ for r in mb:
     pid = "B-" + r["cod"]
     costo = (r.get("pb") or r["p"] / MB_RATIO) * MB_DESC
     nuevos.append({"id": pid, "n": lindo(r["n"]), "p": round(costo / DESC_PANEL), "c": rubro_mb(r)})
-    CAMBIOS.setdefault(pid, {})["p"] = round(r["p"])
+    CAMBIOS.setdefault(pid, {})["p"] = int(math.ceil(costo * (1 + MARGEN_MB) / 10) * 10)
 
 # ---------- 3) Bebidas (Leoni): precio de la lista = costo; DATA guarda costo/0,85 y CAMBIOS el precio de venta ----------
 beb = json.load(open(os.path.join(AQUI, "bebidas.json"), encoding="utf-8"))
